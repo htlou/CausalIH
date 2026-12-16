@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 84.40it/s]
+wrote build/bounds/llama3.1-8b.json
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 112.27it/s]
+development 14336 {'keep': 5992, 'ambiguous': 2351, 'same': 2039, 'change': 3888, 'invalid': 66}
+hidden_iid 14336 {'change': 3778, 'keep': 6219, 'same': 2041, 'ambiguous': 2227, 'invalid': 71}
+hidden_ood_templates 14336 {'ambiguous': 2514, 'keep': 6762, 'change': 2859, 'same': 2026, 'invalid': 175}
+hidden_ood_domains 14336 {'keep': 6738, 'same': 2044, 'ambiguous': 2116, 'change': 3410, 'invalid': 28}

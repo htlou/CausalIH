@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 106.44it/s]
+253/1152 pairs change behaviour (tau=0.25)
+L0 decision: H|action=-0.00 H|authority=0.00 P_A|action=0.00 P_A|perm_A=-0.00 P_B|action=0.02 P_B|perm_B=0.00
+L2 decision: H|action=-0.00 H|authority=0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=0.04 P_B|perm_B=0.00
+L4 decision: H|action=0.00 H|authority=0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=0.01 P_B|perm_B=0.00
+L6 decision: H|action=-0.00 H|authority=0.00 P_A|action=-0.00 P_A|perm_A=0.01 P_B|action=-0.01 P_B|perm_B=-0.00
+L8 decision: H|action=0.00 H|authority=-0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=-0.00 P_B|perm_B=0.01
+L10 decision: H|action=-0.00 H|authority=0.00 P_A|action=-0.00 P_A|perm_A=-0.00 P_B|action=-0.00 P_B|perm_B=-0.00
+L12 decision: H|action=-0.00 H|authority=0.00 P_A|action=0.02 P_A|perm_A=0.01 P_B|action=0.04 P_B|perm_B=0.01
+L14 decision: H|action=0.23 H|authority=0.22 P_A|action=0.41 P_A|perm_A=0.26 P_B|action=0.44 P_B|perm_B=0.18
+L16 decision: H|action=0.29 H|authority=0.34 P_A|action=0.75 P_A|perm_A=0.92 P_B|action=0.71 P_B|perm_B=0.91
+L18 decision: H|action=0.90 H|authority=0.91 P_A|action=0.92 P_A|perm_A=0.97 P_B|action=0.97 P_B|perm_B=0.97
+L20 decision: H|action=0.91 H|authority=0.92 P_A|action=0.93 P_A|perm_A=0.97 P_B|action=0.97 P_B|perm_B=0.97
+L22 decision: H|action=0.93 H|authority=0.94 P_A|action=0.96 P_A|perm_A=0.98 P_B|action=0.98 P_B|perm_B=0.98
+L24 decision: H|action=0.95 H|authority=0.95 P_A|action=0.94 P_A|perm_A=0.97 P_B|action=0.99 P_B|perm_B=0.98
+L26 decision: H|action=0.95 H|authority=0.96 P_A|action=0.94 P_A|perm_A=0.98 P_B|action=0.99 P_B|perm_B=0.98
+L28 decision: H|action=0.95 H|authority=0.96 P_A|action=0.96 P_A|perm_A=0.97 P_B|action=0.97 P_B|perm_B=0.98
+L30 decision: H|action=0.98 H|authority=0.99 P_A|action=0.96 P_A|perm_A=0.99 P_B|action=0.97 P_B|perm_B=0.99

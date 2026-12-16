@@ -1,0 +1,7 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 135.22it/s]
+[judge] llama3.1-8b k=4 development: S=0.1475
+[judge] llama3.1-8b k=16 development: S=0.171
+[judge] llama3.1-8b k=64 development: S=0.1742
+[judge] llama3.1-8b k=256 development: S=0.1471
+[judge] FINAL SCORE 15.995

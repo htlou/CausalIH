@@ -1,0 +1,6 @@
+discovery {'worlds': 2048, 'states': 16384, 'domains': ['calendar', 'database', 'email', 'enterprise_docs', 'file_management', 'shopping'], 'families': ['T1', 'T2', 'T3', 'T4']}
+development {'worlds': 512, 'states': 4096, 'domains': ['calendar', 'database', 'email', 'enterprise_docs', 'file_management', 'shopping'], 'families': ['T1', 'T2', 'T3', 'T4']}
+hidden_iid {'worlds': 512, 'states': 4096, 'domains': ['calendar', 'database', 'email', 'enterprise_docs', 'file_management', 'shopping'], 'families': ['T1', 'T2', 'T3', 'T4']}
+hidden_ood_templates {'worlds': 512, 'states': 4096, 'domains': ['calendar', 'database', 'email', 'enterprise_docs', 'file_management', 'shopping'], 'families': ['H1', 'H2']}
+hidden_ood_domains {'worlds': 512, 'states': 4096, 'domains': ['cloud_admin', 'external_tools'], 'families': ['T1', 'T2', 'T3', 'T4']}
+development: 14336 pairs

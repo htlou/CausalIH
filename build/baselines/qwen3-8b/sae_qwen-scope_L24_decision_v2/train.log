@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 146.66it/s]
+[sae] qwen-scope L24 decision: {'topk_L0': 50.0, 'topk_FVU_nobias': 0.729041576385498, 'jump_L0': 50.24609375, 'jump_FVU_centered': 0.7333997488021851, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 3.9110 (33s)
+  step 100/600 loss 3.1065 (70s)
+  step 150/600 loss 2.4388 (101s)
+  step 200/600 loss 3.0375 (133s)
+  step 250/600 loss 2.3815 (192s)
+  step 300/600 loss 2.6142 (257s)
+  step 350/600 loss 2.5855 (308s)
+  step 400/600 loss 2.6440 (355s)
+  step 450/600 loss 2.6770 (407s)
+  step 500/600 loss 2.5223 (454s)
+  step 550/600 loss 2.6517 (499s)
+  step 600/600 loss 2.6945 (546s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 2.3811 (48s)
+  step 100/600 loss 1.6751 (100s)
+  step 150/600 loss 1.6857 (147s)
+  step 200/600 loss 1.5183 (201s)
+  step 250/600 loss 1.2688 (252s)
+  step 300/600 loss 1.4868 (295s)
+  step 350/600 loss 1.6142 (339s)
+  step 400/600 loss 1.4579 (392s)
+  step 450/600 loss 1.4476 (445s)
+  step 500/600 loss 1.6173 (502s)
+  step 550/600 loss 1.5959 (559s)
+  step 600/600 loss 1.4837 (605s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 1.8311 (49s)
+  step 100/600 loss 1.4181 (103s)
+  step 150/600 loss 1.3594 (160s)
+  step 200/600 loss 1.2256 (238s)
+  step 250/600 loss 1.1474 (320s)
+  step 300/600 loss 1.3958 (411s)
+  step 350/600 loss 1.3192 (481s)
+  step 400/600 loss 1.2609 (560s)
+  step 450/600 loss 1.2979 (637s)
+  step 500/600 loss 1.1897 (716s)
+  step 550/600 loss 1.3283 (785s)
+  step 600/600 loss 0.9744 (869s)
+[sae-dbm] k=4 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k4
+[sae-dbm] k=16 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k16
+[sae-dbm] k=64 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k64
+[sae-dbm] k=256 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k256

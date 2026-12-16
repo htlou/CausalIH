@@ -1,0 +1,7 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 129.93it/s]
+[judge] qwen3-8b k=4 hidden_iid: S=0.1304
+[judge] qwen3-8b k=4 hidden_ood_templates: S=0.1143
+[judge] qwen3-8b k=4 hidden_ood_domains: S=0.1429
+[judge] qwen3-8b k=16 hidden_iid: S=0.1776
+[judge] qwen3-8b k=16 hidden_ood_templates: S=0.1605

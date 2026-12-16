@@ -1,0 +1,20 @@
+{
+ "method": "joint_das",
+ "model": "qwen3-8b",
+ "layer": 24,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 642.4
+  },
+  "16": {
+   "seconds": 662.7
+  },
+  "64": {
+   "seconds": 782.9
+  },
+  "256": {
+   "seconds": 1207.1
+  }
+ }
+}

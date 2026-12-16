@@ -1,0 +1,20 @@
+{
+ "method": "joint_das",
+ "model": "llama3.1-8b",
+ "layer": 14,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 608.0
+  },
+  "16": {
+   "seconds": 629.8
+  },
+  "64": {
+   "seconds": 740.7
+  },
+  "256": {
+   "seconds": 1171.3
+  }
+ }
+}

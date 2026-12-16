@@ -1,0 +1,8 @@
+qwen3-8b/joint_das_L24_decision tight [judge] qwen3-8b k=16 development: S=0.1755
+qwen3-8b/mlp_L24_decision tight [judge] qwen3-8b k=16 development: S=0.1033
+qwen3-8b/mlp_L18_ctx_end_precb tight [judge] qwen3-8b k=16 development: S=0.0052
+qwen3-8b/joint_das_L18_ctx_end_precb tight [judge] qwen3-8b k=16 development: S=0.0031
+llama3.1-8b/joint_das_L14_decision tight [judge] llama3.1-8b k=16 development: S=0.144
+llama3.1-8b/mlp_L14_decision tight [judge] llama3.1-8b k=16 development: S=0.0857
+llama3.1-8b/joint_das_L14_ctx_end_precb tight [judge] llama3.1-8b k=16 development: S=0.0082
+TIGHT DONE

@@ -1,0 +1,13 @@
+[start] gpu2: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 1200 hidden_iid
+[start] gpu3: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 1200 hidden_
+[start] gpu5: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2multi BUDGETS=16,64,256 EXTRA=21 organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint
+[start] gpu7: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2multi BUDGETS=16,64,256 EXTRA=18 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b jo
+[done rc=0] gpu3: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 1200 hidden_
+[start] gpu3: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh qwen3-8b mlp 24 decision 1200 hidden_iid,hidde
+[done rc=0] gpu2: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 1200 hidden_iid
+[start] gpu2: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b mlp 14 decision 1200 hidden_iid,hi
+[done rc=0] gpu7: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2multi BUDGETS=16,64,256 EXTRA=18 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b jo
+[done rc=0] gpu5: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2multi BUDGETS=16,64,256 EXTRA=21 organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint
+[done rc=0] gpu2: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh llama3.1-8b mlp 14 decision 1200 hidden_iid,hi
+[done rc=0] gpu3: BOUNDS_DIR=build/bounds_v2 EVAL_DIR=build/eval_v2 OUT_SUFFIX=_v2 organizer/benchmark_runner/reference_baseline.sh qwen3-8b mlp 24 decision 1200 hidden_iid,hidde
+ALL DONE

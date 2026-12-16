@@ -1,0 +1,48 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 69.65it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 4.0936 (32s)
+  step 100/400 loss 4.4800 (62s)
+  step 150/400 loss 3.8260 (91s)
+  step 200/400 loss 3.7437 (121s)
+  step 250/400 loss 4.2556 (150s)
+  step 300/400 loss 3.8987 (179s)
+  step 350/400 loss 3.9626 (208s)
+  step 400/400 loss 3.4963 (237s)
+[joint_das] k=16 -> build/baselines/qwen3-8b/joint_das_L18_ctx_end_precb/artifacts/qwen3-8b/k16 (256s)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 135.77it/s]
+[judge] qwen3-8b k=16 development: S=0.0438
+[judge] FINAL SCORE 4.375
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 148.22it/s]
+training pairs: 21504 (0s)
+  step 50/400 loss 0.8684 (27s)
+  step 100/400 loss 0.7817 (55s)
+  step 150/400 loss 0.7729 (82s)
+  step 200/400 loss 0.8226 (109s)
+  step 250/400 loss 0.8421 (135s)
+  step 300/400 loss 0.7739 (162s)
+  step 350/400 loss 0.7444 (188s)
+  step 400/400 loss 0.8381 (215s)
+[joint_das] k=16 -> build/baselines/llama3.1-8b/joint_das_L14_ctx_end_precb/artifacts/llama3.1-8b/k16 (216s)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 152.41it/s]
+[judge] llama3.1-8b k=16 development: S=0.1448
+[judge] FINAL SCORE 14.484
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 153.31it/s]
+training pairs: 21504 (0s)
+  step 50/400 loss 3.8855 (28s)
+  step 100/400 loss 3.2831 (56s)
+  step 150/400 loss 2.6225 (84s)
+  step 200/400 loss 2.4817 (112s)
+  step 250/400 loss 3.0314 (139s)
+  step 300/400 loss 2.4165 (167s)
+  step 350/400 loss 2.4719 (194s)
+  step 400/400 loss 2.1667 (222s)
+[mlp] k=16 -> build/baselines/qwen3-8b/mlp_L18_ctx_end_precb/artifacts/qwen3-8b/k16 (222s)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 82.86it/s]
+[judge] qwen3-8b k=16 development: S=0.1566
+[judge] FINAL SCORE 15.659

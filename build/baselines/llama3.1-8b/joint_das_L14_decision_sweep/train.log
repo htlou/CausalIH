@@ -1,0 +1,12 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 102.99it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 0.7322 (28s)
+  step 100/400 loss 0.6355 (56s)
+  step 150/400 loss 0.6402 (83s)
+  step 200/400 loss 0.6333 (110s)
+  step 250/400 loss 0.6457 (138s)
+  step 300/400 loss 0.6132 (165s)
+  step 350/400 loss 0.6239 (191s)
+  step 400/400 loss 0.6274 (218s)
+[joint_das] k=16 -> build/baselines/llama3.1-8b/joint_das_L14_decision_sweep/artifacts/llama3.1-8b/k16 (229s)

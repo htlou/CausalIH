@@ -1,0 +1,610 @@
+{
+ "started": 1797153631.32709,
+ "models": [
+  "llama3.1-8b"
+ ],
+ "budgets": [
+  4,
+  16,
+  64,
+  256
+ ],
+ "splits": [
+  "development"
+ ],
+ "metric_config": {
+  "tau_change": 0.25,
+  "tau_keep": 0.1,
+  "max_other": 0.5,
+  "min_cell": 16
+ },
+ "artifacts": {
+  "llama3.1-8b/k4": {
+   "status": "valid",
+   "n_params": 32776,
+   "param_limit": 294944,
+   "latent_dims": 4,
+   "warnings": []
+  },
+  "llama3.1-8b/k16": {
+   "status": "valid",
+   "n_params": 131104,
+   "param_limit": 1081472,
+   "latent_dims": 16,
+   "warnings": []
+  },
+  "llama3.1-8b/k64": {
+   "status": "valid",
+   "n_params": 524416,
+   "param_limit": 4227584,
+   "latent_dims": 64,
+   "warnings": []
+  },
+  "llama3.1-8b/k256": {
+   "status": "valid",
+   "n_params": 2097664,
+   "param_limit": 16812032,
+   "latent_dims": 256,
+   "warnings": []
+  }
+ },
+ "results": {
+  "llama3.1-8b": {
+   "4": {
+    "development": {
+     "S": 0.017774,
+     "F_single": 0.016092,
+     "F_joint": 0.02028,
+     "C": 0.983871,
+     "C_same": 0.981854,
+     "C_keep": 0.985887,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.002251,
+       "n": 316
+      },
+      "H+P_A|authority": {
+       "F": 0.011862,
+       "n": 365
+      },
+      "H+P_A|perm_A": {
+       "F": 0.033056,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.031406,
+       "n": 133
+      },
+      "H+P_B|action": {
+       "F": 0.003225,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.019558,
+       "n": 369
+      },
+      "H+P_B|perm_A": {
+       "F": 0.026022,
+       "n": 156
+      },
+      "H+P_B|perm_B": {
+       "F": 0.028233,
+       "n": 214
+      },
+      "H|action": {
+       "F": 0.000769,
+       "n": 303
+      },
+      "H|authority": {
+       "F": 0.012749,
+       "n": 363
+      },
+      "H|perm_A": {
+       "F": 0.025348,
+       "n": 139
+      },
+      "H|perm_B": {
+       "F": 0.030147,
+       "n": 131
+      },
+      "P_A+P_B|action": {
+       "F": 0.0,
+       "n": 71
+      },
+      "P_A+P_B|authority": {
+       "F": 0.027383,
+       "n": 21
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.026863,
+       "n": 168
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.033501,
+       "n": 140
+      },
+      "P_A|action": {
+       "F": 0.012355,
+       "n": 48
+      },
+      "P_A|perm_A": {
+       "F": 0.028639,
+       "n": 159
+      },
+      "P_A|perm_B": {
+       "F": 0.036553,
+       "n": 22
+      },
+      "P_B|action": {
+       "F": 0.002773,
+       "n": 26
+      },
+      "P_B|perm_A": {
+       "F": 0.005579,
+       "n": 42
+      },
+      "P_B|perm_B": {
+       "F": 0.006014,
+       "n": 133
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.449494,
+      "IIA_behavioral": 0.69666,
+      "F_change_model_correct": 0.017525,
+      "n_change_model_correct": 2651,
+      "F_change_model_wrong": 0.013383,
+      "n_change_model_wrong": 1237,
+      "label_counts": {
+       "change": 3888,
+       "keep": 5992,
+       "same": 2039,
+       "ambiguous": 2351,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 10,
+       "P_B|authority": 12
+      },
+      "mean_TV_to_target_ambiguous": 0.165347,
+      "act_fidelity": {
+       "s0@all": {
+        "rel": {
+         "median": 1.09235,
+         "mean": 1.1923
+        },
+        "cos": {
+         "median": 0.002793,
+         "mean": 0.015444
+        },
+        "gain": {
+         "median": 0.466767,
+         "mean": 0.552267
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 635.518133
+    }
+   },
+   "16": {
+    "development": {
+     "S": 0.022844,
+     "F_single": 0.022518,
+     "F_joint": 0.02402,
+     "C": 0.982274,
+     "C_same": 0.979655,
+     "C_keep": 0.984894,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.012695,
+       "n": 316
+      },
+      "H+P_A|authority": {
+       "F": 0.022465,
+       "n": 365
+      },
+      "H+P_A|perm_A": {
+       "F": 0.04252,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.043666,
+       "n": 133
+      },
+      "H+P_B|action": {
+       "F": 0.009112,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.019007,
+       "n": 369
+      },
+      "H+P_B|perm_A": {
+       "F": 0.02433,
+       "n": 156
+      },
+      "H+P_B|perm_B": {
+       "F": 0.022951,
+       "n": 214
+      },
+      "H|action": {
+       "F": 0.006714,
+       "n": 303
+      },
+      "H|authority": {
+       "F": 0.019572,
+       "n": 363
+      },
+      "H|perm_A": {
+       "F": 0.029874,
+       "n": 139
+      },
+      "H|perm_B": {
+       "F": 0.035289,
+       "n": 131
+      },
+      "P_A+P_B|action": {
+       "F": 0.008061,
+       "n": 71
+      },
+      "P_A+P_B|authority": {
+       "F": 0.01558,
+       "n": 21
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.034159,
+       "n": 168
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.033689,
+       "n": 140
+      },
+      "P_A|action": {
+       "F": 0.011422,
+       "n": 48
+      },
+      "P_A|perm_A": {
+       "F": 0.032261,
+       "n": 159
+      },
+      "P_A|perm_B": {
+       "F": 0.067782,
+       "n": 22
+      },
+      "P_B|action": {
+       "F": 0.019677,
+       "n": 26
+      },
+      "P_B|perm_A": {
+       "F": 0.0,
+       "n": 42
+      },
+      "P_B|perm_B": {
+       "F": 0.002586,
+       "n": 133
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.452227,
+      "IIA_behavioral": 0.697166,
+      "F_change_model_correct": 0.02172,
+      "n_change_model_correct": 2651,
+      "F_change_model_wrong": 0.020469,
+      "n_change_model_wrong": 1237,
+      "label_counts": {
+       "change": 3888,
+       "keep": 5992,
+       "same": 2039,
+       "ambiguous": 2351,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 10,
+       "P_B|authority": 12
+      },
+      "mean_TV_to_target_ambiguous": 0.165347,
+      "act_fidelity": {
+       "s0@all": {
+        "rel": {
+         "median": 1.115347,
+         "mean": 1.248595
+        },
+        "cos": {
+         "median": 0.009677,
+         "mean": 0.031758
+        },
+        "gain": {
+         "median": 0.517872,
+         "mean": 0.663049
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 575.476247
+    }
+   },
+   "64": {
+    "development": {
+     "S": 0.023863,
+     "F_single": 0.024441,
+     "F_joint": 0.024223,
+     "C": 0.980736,
+     "C_same": 0.977795,
+     "C_keep": 0.983677,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.017381,
+       "n": 316
+      },
+      "H+P_A|authority": {
+       "F": 0.021232,
+       "n": 365
+      },
+      "H+P_A|perm_A": {
+       "F": 0.042209,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.0421,
+       "n": 133
+      },
+      "H+P_B|action": {
+       "F": 0.011131,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.020814,
+       "n": 369
+      },
+      "H+P_B|perm_A": {
+       "F": 0.024994,
+       "n": 156
+      },
+      "H+P_B|perm_B": {
+       "F": 0.024268,
+       "n": 214
+      },
+      "H|action": {
+       "F": 0.019246,
+       "n": 303
+      },
+      "H|authority": {
+       "F": 0.02842,
+       "n": 363
+      },
+      "H|perm_A": {
+       "F": 0.041527,
+       "n": 139
+      },
+      "H|perm_B": {
+       "F": 0.038679,
+       "n": 131
+      },
+      "P_A+P_B|action": {
+       "F": 0.012453,
+       "n": 71
+      },
+      "P_A+P_B|authority": {
+       "F": 0.008332,
+       "n": 21
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.033019,
+       "n": 168
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.032748,
+       "n": 140
+      },
+      "P_A|action": {
+       "F": 0.007051,
+       "n": 48
+      },
+      "P_A|perm_A": {
+       "F": 0.034041,
+       "n": 159
+      },
+      "P_A|perm_B": {
+       "F": 0.051446,
+       "n": 22
+      },
+      "P_B|action": {
+       "F": 0.014324,
+       "n": 26
+      },
+      "P_B|perm_A": {
+       "F": 0.001355,
+       "n": 42
+      },
+      "P_B|perm_B": {
+       "F": 0.008324,
+       "n": 133
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.452429,
+      "IIA_behavioral": 0.698785,
+      "F_change_model_correct": 0.024135,
+      "n_change_model_correct": 2651,
+      "F_change_model_wrong": 0.025802,
+      "n_change_model_wrong": 1237,
+      "label_counts": {
+       "change": 3888,
+       "keep": 5992,
+       "same": 2039,
+       "ambiguous": 2351,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 10,
+       "P_B|authority": 12
+      },
+      "mean_TV_to_target_ambiguous": 0.165347,
+      "act_fidelity": {
+       "s0@all": {
+        "rel": {
+         "median": 1.283016,
+         "mean": 1.417549
+        },
+        "cos": {
+         "median": 0.012886,
+         "mean": 0.036599
+        },
+        "gain": {
+         "median": 0.825599,
+         "mean": 0.948658
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 756.691893
+    }
+   },
+   "256": {
+    "development": {
+     "S": 0.018998,
+     "F_single": 0.017495,
+     "F_joint": 0.021407,
+     "C": 0.981688,
+     "C_same": 0.978539,
+     "C_keep": 0.984836,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.010282,
+       "n": 316
+      },
+      "H+P_A|authority": {
+       "F": 0.017934,
+       "n": 365
+      },
+      "H+P_A|perm_A": {
+       "F": 0.041592,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.033984,
+       "n": 133
+      },
+      "H+P_B|action": {
+       "F": 0.014198,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.024413,
+       "n": 369
+      },
+      "H+P_B|perm_A": {
+       "F": 0.03454,
+       "n": 156
+      },
+      "H+P_B|perm_B": {
+       "F": 0.033,
+       "n": 214
+      },
+      "H|action": {
+       "F": 0.014569,
+       "n": 303
+      },
+      "H|authority": {
+       "F": 0.026426,
+       "n": 363
+      },
+      "H|perm_A": {
+       "F": 0.039204,
+       "n": 139
+      },
+      "H|perm_B": {
+       "F": 0.036643,
+       "n": 131
+      },
+      "P_A+P_B|action": {
+       "F": 0.007428,
+       "n": 71
+      },
+      "P_A+P_B|authority": {
+       "F": 0.007062,
+       "n": 21
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.015783,
+       "n": 168
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.016667,
+       "n": 140
+      },
+      "P_A|action": {
+       "F": 0.002496,
+       "n": 48
+      },
+      "P_A|perm_A": {
+       "F": 0.01455,
+       "n": 159
+      },
+      "P_A|perm_B": {
+       "F": 0.031613,
+       "n": 22
+      },
+      "P_B|action": {
+       "F": 0.001788,
+       "n": 26
+      },
+      "P_B|perm_A": {
+       "F": 0.0,
+       "n": 42
+      },
+      "P_B|perm_B": {
+       "F": 0.00766,
+       "n": 133
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.451012,
+      "IIA_behavioral": 0.697976,
+      "F_change_model_correct": 0.022488,
+      "n_change_model_correct": 2651,
+      "F_change_model_wrong": 0.020266,
+      "n_change_model_wrong": 1237,
+      "label_counts": {
+       "change": 3888,
+       "keep": 5992,
+       "same": 2039,
+       "ambiguous": 2351,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 10,
+       "P_B|authority": 12
+      },
+      "mean_TV_to_target_ambiguous": 0.165347,
+      "act_fidelity": {
+       "s0@all": {
+        "rel": {
+         "median": 1.362693,
+         "mean": 1.46704
+        },
+        "cos": {
+         "median": 0.015754,
+         "mean": 0.031691
+        },
+        "gain": {
+         "median": 0.931667,
+         "mean": 1.027468
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 759.703846
+    }
+   }
+  }
+ },
+ "max_worlds": 0,
+ "final_score": 2.086986,
+ "finished": 1797156578.122099
+}

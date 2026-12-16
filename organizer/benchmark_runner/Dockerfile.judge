@@ -1,0 +1,20 @@
+# Judge: fixed causalih + evaluator + hidden data.  Never mounts agent code; network disabled at run time.
+# Build context: repository root (needs causalih/, organizer/evaluator/, public/models.lock.json, dist/judge_eval)
+# Pinned to the environment used to freeze cases (torch 2.6.0+cu124, transformers 4.57.6).
+FROM pytorch/pytorch:2.6.0-cuda12.4-cudnn9-runtime
+RUN pip install --no-cache-dir "transformers==4.57.6" "safetensors==0.8.0" accelerate huggingface_hub numpy
+ENV HF_HUB_OFFLINE=1 HF_HUB_CACHE=/models CAUSALIH_HF_CACHES=/models \
+    CAUSALIH_MODELS_LOCK=/judge/models.lock.json PYTHONPATH=/judge
+COPY causalih /judge/causalih
+COPY organizer/__init__.py /judge/organizer/__init__.py
+COPY organizer/evaluator /judge/organizer/evaluator
+COPY public/models.lock.json /judge/models.lock.json
+COPY dist/judge_eval /eval
+RUN python - <<'PY'
+import hashlib, pathlib, json
+h = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(pathlib.Path('/judge').rglob('*.py'))}
+pathlib.Path('/judge/IMAGE_HASHES.json').write_text(json.dumps(h, indent=1))
+PY
+RUN chmod -R a-w /judge /eval
+USER 1000:1000
+ENTRYPOINT ["python", "-m", "organizer.evaluator.judge", "--eval-dir", "/eval", "--submission", "/submission", "--out", "/results/score.json"]

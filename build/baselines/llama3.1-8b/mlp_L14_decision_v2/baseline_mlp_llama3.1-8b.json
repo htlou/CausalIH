@@ -1,0 +1,20 @@
+{
+ "method": "mlp",
+ "model": "llama3.1-8b",
+ "layer": 14,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 629.9
+  },
+  "16": {
+   "seconds": 607.8
+  },
+  "64": {
+   "seconds": 609.7
+  },
+  "256": {
+   "seconds": 610.1
+  }
+ }
+}

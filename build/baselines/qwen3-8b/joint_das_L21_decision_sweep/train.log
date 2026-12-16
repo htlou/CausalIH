@@ -1,0 +1,12 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 136.75it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 2.5799 (31s)
+  step 100/400 loss 1.5906 (60s)
+  step 150/400 loss 1.3288 (90s)
+  step 200/400 loss 1.3470 (119s)
+  step 250/400 loss 1.4194 (148s)
+  step 300/400 loss 1.3257 (178s)
+  step 350/400 loss 1.1865 (207s)
+  step 400/400 loss 1.1724 (236s)
+[joint_das] k=16 -> build/baselines/qwen3-8b/joint_das_L21_decision_sweep/artifacts/qwen3-8b/k16 (252s)

@@ -1,0 +1,20 @@
+{
+ "method": "random",
+ "model": "qwen3-8b",
+ "layer": 24,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 0.0
+  },
+  "16": {
+   "seconds": 0.0
+  },
+  "64": {
+   "seconds": 0.8
+  },
+  "256": {
+   "seconds": 1.0
+  }
+ }
+}

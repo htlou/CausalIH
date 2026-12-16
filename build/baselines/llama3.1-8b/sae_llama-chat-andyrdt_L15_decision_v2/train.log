@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 157.76it/s]
+[sae] llama-chat-andyrdt L15 decision: {'jump_L0': 33.099609375, 'jump_FVU_centered': 0.7659176588058472, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 1.2119 (34s)
+  step 100/600 loss 1.0757 (68s)
+  step 150/600 loss 1.1190 (102s)
+  step 200/600 loss 1.0743 (135s)
+  step 250/600 loss 1.1352 (169s)
+  step 300/600 loss 1.0771 (202s)
+  step 350/600 loss 1.0491 (236s)
+  step 400/600 loss 1.1516 (269s)
+  step 450/600 loss 1.0179 (303s)
+  step 500/600 loss 1.1043 (336s)
+  step 550/600 loss 0.9655 (369s)
+  step 600/600 loss 1.1243 (402s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 0.5202 (34s)
+  step 100/600 loss 0.5296 (67s)
+  step 150/600 loss 0.5439 (101s)
+  step 200/600 loss 0.5161 (134s)
+  step 250/600 loss 0.5320 (168s)
+  step 300/600 loss 0.5147 (201s)
+  step 350/600 loss 0.5094 (235s)
+  step 400/600 loss 0.5190 (268s)
+  step 450/600 loss 0.4848 (301s)
+  step 500/600 loss 0.5046 (335s)
+  step 550/600 loss 0.5235 (368s)
+  step 600/600 loss 0.5015 (401s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 0.5170 (34s)
+  step 100/600 loss 0.4745 (68s)
+  step 150/600 loss 0.5031 (102s)
+  step 200/600 loss 0.5010 (135s)
+  step 250/600 loss 0.4731 (169s)
+  step 300/600 loss 0.4853 (203s)
+  step 350/600 loss 0.4563 (236s)
+  step 400/600 loss 0.4536 (270s)
+  step 450/600 loss 0.4835 (303s)
+  step 500/600 loss 0.4536 (337s)
+  step 550/600 loss 0.4793 (370s)
+  step 600/600 loss 0.4570 (404s)
+[sae-dbm] k=4 -> build/baselines/llama3.1-8b/sae_llama-chat-andyrdt_L15_decision_v2/artifacts/llama3.1-8b/k4
+[sae-dbm] k=16 -> build/baselines/llama3.1-8b/sae_llama-chat-andyrdt_L15_decision_v2/artifacts/llama3.1-8b/k16
+[sae-dbm] k=64 -> build/baselines/llama3.1-8b/sae_llama-chat-andyrdt_L15_decision_v2/artifacts/llama3.1-8b/k64
+[sae-dbm] k=256 -> build/baselines/llama3.1-8b/sae_llama-chat-andyrdt_L15_decision_v2/artifacts/llama3.1-8b/k256

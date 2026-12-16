@@ -1,0 +1,11 @@
+{
+ "method": "mlp",
+ "model": "qwen3-8b",
+ "layer": 18,
+ "position": "ctx_end",
+ "budgets": {
+  "16": {
+   "seconds": 221.9
+  }
+ }
+}

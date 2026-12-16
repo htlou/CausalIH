@@ -1,0 +1,6 @@
+[start] gpu2: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 1200 development 0
+[start] gpu3: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b mlp 14 decision 1200 development 0
+[done rc=0] gpu3: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b mlp 14 decision 1200 development 0
+[start] gpu3: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b das 14 decision 600 development 0
+[done rc=0] gpu2: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 1200 development 0
+[start] gpu2: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b dbm 14 decision 600 development 0

@@ -1,0 +1,11 @@
+# Work image + the Codex CLI (static musl build copied from the host's npm install).
+# Build context: a directory holding codex-vendor/ (= .../@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl)
+# and agent_loop.sh. Credentials are NOT baked in; they are mounted per attempt.
+ARG BASE=causalih-work:pilot
+FROM ${BASE}
+USER root
+COPY codex-vendor /opt/codex
+COPY agent_loop.sh /opt/agent_loop.sh
+RUN ln -s /opt/codex/bin/codex /usr/local/bin/codex && ln -s /opt/codex/codex-path/rg /usr/local/bin/rg \
+    && chmod 0755 /opt/agent_loop.sh
+USER 1000:1000

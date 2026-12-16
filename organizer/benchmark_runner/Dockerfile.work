@@ -1,0 +1,14 @@
+# Work environment for a research agent.  Contains ONLY the public bundle.
+# Build context: dist/public  (python -m organizer.build_release public)
+# Pinned to the environment used to freeze cases (torch 2.6.0+cu124, transformers 4.57.6).
+FROM pytorch/pytorch:2.6.0-cuda12.4-cudnn9-runtime
+RUN pip install --no-cache-dir "transformers==4.57.6" "safetensors==0.8.0" accelerate huggingface_hub numpy pandas pytest
+# Model weights are mounted read-only at /models (HF cache layout); no hub access at run time.
+ENV HF_HUB_OFFLINE=1 HF_HUB_CACHE=/models CAUSALIH_HF_CACHES=/models \
+    CAUSALIH_MODELS_LOCK=/task/models.lock.json PYTHONPATH=/task
+COPY . /task
+RUN chmod -R a-w /task && mkdir -p /workspace/submission && chmod a+rwx /workspace /workspace/submission
+WORKDIR /workspace
+# Non-root, so the read-only bundle really is read-only; pip --user / caches go to /workspace.
+ENV HOME=/workspace PIP_USER=1 PYTHONUSERBASE=/workspace/.local
+USER 1000:1000

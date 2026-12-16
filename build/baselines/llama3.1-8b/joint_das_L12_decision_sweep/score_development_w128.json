@@ -1,0 +1,137 @@
+{
+ "started": 1796893576.608699,
+ "models": [
+  "llama3.1-8b"
+ ],
+ "budgets": [
+  16
+ ],
+ "splits": [
+  "development"
+ ],
+ "metric_config": {
+  "tau_change": 0.25,
+  "tau_keep": 0.1,
+  "max_other": 0.5,
+  "min_cell": 16
+ },
+ "artifacts": {
+  "llama3.1-8b/k16": {
+   "status": "valid",
+   "n_params": 131072,
+   "param_limit": 1081472,
+   "latent_dims": 16,
+   "warnings": []
+  }
+ },
+ "results": {
+  "llama3.1-8b": {
+   "16": {
+    "development": {
+     "S": 0.199335,
+     "F_single": 0.198537,
+     "F_joint": 0.229489,
+     "C": 0.93386,
+     "C_same": 0.918756,
+     "C_keep": 0.948964,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.105177,
+       "n": 83
+      },
+      "H+P_A|authority": {
+       "F": 0.310093,
+       "n": 88
+      },
+      "H+P_A|perm_A": {
+       "F": 0.27731,
+       "n": 39
+      },
+      "H+P_A|perm_B": {
+       "F": 0.251727,
+       "n": 37
+      },
+      "H+P_B|action": {
+       "F": 0.090978,
+       "n": 84
+      },
+      "H+P_B|authority": {
+       "F": 0.309564,
+       "n": 91
+      },
+      "H+P_B|perm_A": {
+       "F": 0.224791,
+       "n": 36
+      },
+      "H+P_B|perm_B": {
+       "F": 0.229676,
+       "n": 54
+      },
+      "H|action": {
+       "F": 0.110271,
+       "n": 74
+      },
+      "H|authority": {
+       "F": 0.322643,
+       "n": 88
+      },
+      "H|perm_A": {
+       "F": 0.254423,
+       "n": 30
+      },
+      "H|perm_B": {
+       "F": 0.186358,
+       "n": 34
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.264011,
+       "n": 34
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.231565,
+       "n": 33
+      },
+      "P_A|perm_A": {
+       "F": 0.209225,
+       "n": 29
+      },
+      "P_B|perm_B": {
+       "F": 0.108303,
+       "n": 30
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.478225,
+      "IIA_behavioral": 0.736264,
+      "F_change_model_correct": 0.255136,
+      "n_change_model_correct": 600,
+      "F_change_model_wrong": 0.134188,
+      "n_change_model_wrong": 322,
+      "label_counts": {
+       "change": 922,
+       "keep": 1535,
+       "same": 508,
+       "ambiguous": 591,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A+P_B|action": 14,
+       "P_A+P_B|authority": 5,
+       "P_A|action": 9,
+       "P_A|authority": 2,
+       "P_A|perm_B": 6,
+       "P_B|action": 5,
+       "P_B|authority": 3,
+       "P_B|perm_A": 14
+      },
+      "mean_TV_to_target_ambiguous": 0.164893
+     },
+     "seconds": 50.2207
+    }
+   }
+  }
+ },
+ "max_worlds": 128,
+ "final_score": 19.933498,
+ "finished": 1796893637.430053
+}

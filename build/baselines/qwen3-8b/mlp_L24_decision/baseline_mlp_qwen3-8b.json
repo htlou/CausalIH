@@ -1,0 +1,20 @@
+{
+ "method": "mlp",
+ "model": "qwen3-8b",
+ "layer": 24,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 645.9
+  },
+  "16": {
+   "seconds": 644.2
+  },
+  "64": {
+   "seconds": 642.3
+  },
+  "256": {
+   "seconds": 642.8
+  }
+ }
+}

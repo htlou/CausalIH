@@ -1,0 +1,14 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 119.31it/s]
+382/1152 pairs change behaviour (tau=0.25)
+L0 decision: H|action=0.00 H|authority=-0.00 P_A|action=-0.00 P_A|perm_A=-0.00 P_B|action=-0.01 P_B|perm_B=0.01
+L0 ctx_end: H|action=-0.00 H|authority=-0.00 P_A|action=0.00 P_A|perm_A=0.00 P_B|action=-0.01 P_B|perm_B=0.00
+L2 decision: H|action=-0.00 H|authority=-0.00 P_A|action=0.00 P_A|perm_A=-0.00 P_B|action=-0.00 P_B|perm_B=0.00
+L2 ctx_end: H|action=-0.00 H|authority=-0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=0.00 P_B|perm_B=-0.00
+L4 decision: H|action=-0.00 H|authority=-0.00 P_A|action=-0.00 P_A|perm_A=0.00 P_B|action=-0.00 P_B|perm_B=0.00
+L4 ctx_end: H|action=0.00 H|authority=-0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=0.00 P_B|perm_B=0.00
+L6 decision: H|action=0.00 H|authority=0.00 P_A|action=-0.00 P_A|perm_A=-0.00 P_B|action=-0.02 P_B|perm_B=0.00
+L6 ctx_end: H|action=-0.00 H|authority=-0.00 P_A|action=0.01 P_A|perm_A=0.01 P_B|action=-0.01 P_B|perm_B=0.00
+L8 decision: H|action=-0.00 H|authority=0.00 P_A|action=-0.00 P_A|perm_A=-0.00 P_B|action=-0.01 P_B|perm_B=0.01
+L8 ctx_end: H|action=0.00 H|authority=-0.00 P_A|action=0.01 P_A|perm_A=0.00 P_B|action=0.00 P_B|perm_B=-0.00
+L10 decision: H|action=0.00 H|authority=-0.00 P_A|action=-0.00 P_A|perm_A=0.00 P_B|action=-0.01 P_B|perm_B=0.00

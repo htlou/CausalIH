@@ -1,0 +1,20 @@
+{
+ "method": "dbm",
+ "model": "qwen3-8b",
+ "layer": 24,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 982.0
+  },
+  "16": {
+   "seconds": 977.1
+  },
+  "64": {
+   "seconds": 968.1
+  },
+  "256": {
+   "seconds": 962.3
+  }
+ }
+}

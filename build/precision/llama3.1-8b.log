@@ -1,0 +1,462 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 161.72it/s]
+random/k4                _artifact@H                  n=  811 precision=0.176 coverage=0.000
+random/k4                _artifact@P_A                n=  203 precision=0.256 coverage=0.000
+random/k4                _artifact@P_B                n=  186 precision=0.146 coverage=0.000
+random/k4                _artifact@all                n= 1200 precision=0.183 coverage=0.000
+random/k4                s0@H                         n=  811 rel=1.001 cos=0.007 gain=0.045 precision=0.176 coverage=0.000
+random/k4                s0@P_A                       n=  203 rel=1.000 cos=0.009 gain=0.027 precision=0.256 coverage=0.000
+random/k4                s0@P_B                       n=  186 rel=1.000 cos=0.003 gain=0.018 precision=0.146 coverage=0.000
+random/k4                s0@all                       n= 1200 rel=1.000 cos=0.006 gain=0.039 precision=0.183 coverage=0.000
+random/k16               _artifact@H                  n=  811 precision=0.193 coverage=0.001
+random/k16               _artifact@P_A                n=  203 precision=0.199 coverage=0.001
+random/k16               _artifact@P_B                n=  186 precision=0.118 coverage=0.000
+random/k16               _artifact@all                n= 1200 precision=0.183 coverage=0.001
+random/k16               s0@H                         n=  811 rel=1.001 cos=0.011 gain=0.066 precision=0.193 coverage=0.001
+random/k16               s0@P_A                       n=  203 rel=1.001 cos=0.014 gain=0.067 precision=0.199 coverage=0.001
+random/k16               s0@P_B                       n=  186 rel=1.002 cos=0.009 gain=0.069 precision=0.118 coverage=0.000
+random/k16               s0@all                       n= 1200 rel=1.001 cos=0.011 gain=0.067 precision=0.183 coverage=0.001
+random/k64               _artifact@H                  n=  811 precision=0.151 coverage=0.003
+random/k64               _artifact@P_A                n=  203 precision=0.122 coverage=0.003
+random/k64               _artifact@P_B                n=  186 precision=0.088 coverage=0.002
+random/k64               _artifact@all                n= 1200 precision=0.135 coverage=0.003
+random/k64               s0@H                         n=  811 rel=1.008 cos=0.020 gain=0.151 precision=0.151 coverage=0.003
+random/k64               s0@P_A                       n=  203 rel=1.012 cos=0.016 gain=0.165 precision=0.122 coverage=0.003
+random/k64               s0@P_B                       n=  186 rel=1.014 cos=0.013 gain=0.177 precision=0.088 coverage=0.002
+random/k64               s0@all                       n= 1200 rel=1.010 cos=0.018 gain=0.156 precision=0.135 coverage=0.003
+random/k256              _artifact@H                  n=  811 precision=0.155 coverage=0.011
+random/k256              _artifact@P_A                n=  203 precision=0.128 coverage=0.010
+random/k256              _artifact@P_B                n=  186 precision=0.119 coverage=0.011
+random/k256              _artifact@all                n= 1200 precision=0.144 coverage=0.011
+random/k256              s0@H                         n=  811 rel=1.032 cos=0.040 gain=0.294 precision=0.155 coverage=0.011
+random/k256              s0@P_A                       n=  203 rel=1.044 cos=0.036 gain=0.337 precision=0.128 coverage=0.010
+random/k256              s0@P_B                       n=  186 rel=1.050 cos=0.028 gain=0.347 precision=0.119 coverage=0.011
+random/k256              s0@all                       n= 1200 rel=1.037 cos=0.037 gain=0.309 precision=0.144 coverage=0.011
+dbm/k4                   _artifact@H                  n=  811 precision=0.038 coverage=0.000
+dbm/k4                   _artifact@P_A                n=  203 precision=0.011 coverage=0.000
+dbm/k4                   _artifact@P_B                n=  186 precision=-0.007 coverage=-0.000
+dbm/k4                   _artifact@all                n= 1200 precision=0.034 coverage=0.000
+dbm/k4                   s0@H                         n=  811 rel=1.004 cos=0.002 gain=0.097 precision=0.038 coverage=0.000
+dbm/k4                   s0@P_A                       n=  203 rel=1.003 cos=-0.001 gain=0.074 precision=0.011 coverage=0.000
+dbm/k4                   s0@P_B                       n=  186 rel=1.003 cos=-0.001 gain=0.072 precision=-0.007 coverage=-0.000
+dbm/k4                   s0@all                       n= 1200 rel=1.004 cos=0.001 gain=0.090 precision=0.034 coverage=0.000
+dbm/k16                  _artifact@H                  n=  811 precision=0.046 coverage=0.001
+dbm/k16                  _artifact@P_A                n=  203 precision=0.012 coverage=0.001
+dbm/k16                  _artifact@P_B                n=  186 precision=0.008 coverage=0.000
+dbm/k16                  _artifact@all                n= 1200 precision=0.036 coverage=0.001
+dbm/k16                  s0@H                         n=  811 rel=1.010 cos=0.004 gain=0.150 precision=0.046 coverage=0.001
+dbm/k16                  s0@P_A                       n=  203 rel=1.042 cos=0.002 gain=0.286 precision=0.012 coverage=0.001
+dbm/k16                  s0@P_B                       n=  186 rel=1.030 cos=0.003 gain=0.247 precision=0.008 coverage=0.000
+dbm/k16                  s0@all                       n= 1200 rel=1.015 cos=0.003 gain=0.177 precision=0.036 coverage=0.001
+dbm/k64                  _artifact@H                  n=  811 precision=0.053 coverage=0.003
+dbm/k64                  _artifact@P_A                n=  203 precision=0.011 coverage=0.003
+dbm/k64                  _artifact@P_B                n=  186 precision=0.006 coverage=0.002
+dbm/k64                  _artifact@all                n= 1200 precision=0.039 coverage=0.003
+dbm/k64                  s0@H                         n=  811 rel=1.043 cos=0.012 gain=0.309 precision=0.053 coverage=0.003
+dbm/k64                  s0@P_A                       n=  203 rel=1.136 cos=0.005 gain=0.549 precision=0.011 coverage=0.003
+dbm/k64                  s0@P_B                       n=  186 rel=1.157 cos=0.004 gain=0.586 precision=0.006 coverage=0.002
+dbm/k64                  s0@all                       n= 1200 rel=1.068 cos=0.009 gain=0.380 precision=0.039 coverage=0.003
+dbm/k256                 _artifact@H                  n=  811 precision=0.047 coverage=0.011
+dbm/k256                 _artifact@P_A                n=  203 precision=0.008 coverage=0.007
+dbm/k256                 _artifact@P_B                n=  186 precision=0.009 coverage=0.011
+dbm/k256                 _artifact@all                n= 1200 precision=0.034 coverage=0.011
+dbm/k256                 s0@H                         n=  811 rel=1.170 cos=0.018 gain=0.627 precision=0.047 coverage=0.011
+dbm/k256                 s0@P_A                       n=  203 rel=1.517 cos=0.010 gain=1.143 precision=0.008 coverage=0.007
+dbm/k256                 s0@P_B                       n=  186 rel=1.636 cos=0.010 gain=1.283 precision=0.009 coverage=0.011
+dbm/k256                 s0@all                       n= 1200 rel=1.256 cos=0.016 gain=0.767 precision=0.034 coverage=0.011
+dim/k4                   _artifact@H                  n=  811 precision=0.792 coverage=0.105
+dim/k4                   _artifact@P_A                n=  203 precision=0.337 coverage=0.134
+dim/k4                   _artifact@P_B                n=  186 precision=0.018 coverage=0.005
+dim/k4                   _artifact@all                n= 1200 precision=0.655 coverage=0.102
+dim/k4                   s0@H                         n=  811 rel=0.986 cos=0.281 gain=0.337 precision=0.792 coverage=0.105
+dim/k4                   s0@P_A                       n=  203 rel=1.024 cos=0.351 gain=0.575 precision=0.337 coverage=0.134
+dim/k4                   s0@P_B                       n=  186 rel=1.090 cos=0.007 gain=0.434 precision=0.018 coverage=0.005
+dim/k4                   s0@all                       n= 1200 rel=1.001 cos=0.220 gain=0.372 precision=0.655 coverage=0.102
+dim/k16                  _artifact@H                  n=  811 precision=0.792 coverage=0.105
+dim/k16                  _artifact@P_A                n=  203 precision=0.337 coverage=0.134
+dim/k16                  _artifact@P_B                n=  186 precision=0.018 coverage=0.005
+dim/k16                  _artifact@all                n= 1200 precision=0.655 coverage=0.102
+dim/k16                  s0@H                         n=  811 rel=0.986 cos=0.281 gain=0.337 precision=0.792 coverage=0.105
+dim/k16                  s0@P_A                       n=  203 rel=1.024 cos=0.351 gain=0.575 precision=0.337 coverage=0.134
+dim/k16                  s0@P_B                       n=  186 rel=1.090 cos=0.007 gain=0.434 precision=0.018 coverage=0.005
+dim/k16                  s0@all                       n= 1200 rel=1.001 cos=0.220 gain=0.372 precision=0.655 coverage=0.102
+dim/k64                  _artifact@H                  n=  811 precision=0.792 coverage=0.105
+dim/k64                  _artifact@P_A                n=  203 precision=0.337 coverage=0.134
+dim/k64                  _artifact@P_B                n=  186 precision=0.018 coverage=0.005
+dim/k64                  _artifact@all                n= 1200 precision=0.655 coverage=0.102
+dim/k64                  s0@H                         n=  811 rel=0.986 cos=0.281 gain=0.337 precision=0.792 coverage=0.105
+dim/k64                  s0@P_A                       n=  203 rel=1.024 cos=0.351 gain=0.575 precision=0.337 coverage=0.134
+dim/k64                  s0@P_B                       n=  186 rel=1.090 cos=0.007 gain=0.434 precision=0.018 coverage=0.005
+dim/k64                  s0@all                       n= 1200 rel=1.001 cos=0.220 gain=0.372 precision=0.655 coverage=0.102
+dim/k256                 _artifact@H                  n=  811 precision=0.792 coverage=0.105
+dim/k256                 _artifact@P_A                n=  203 precision=0.337 coverage=0.134
+dim/k256                 _artifact@P_B                n=  186 precision=0.018 coverage=0.005
+dim/k256                 _artifact@all                n= 1200 precision=0.655 coverage=0.102
+dim/k256                 s0@H                         n=  811 rel=0.986 cos=0.281 gain=0.337 precision=0.792 coverage=0.105
+dim/k256                 s0@P_A                       n=  203 rel=1.024 cos=0.351 gain=0.575 precision=0.337 coverage=0.134
+dim/k256                 s0@P_B                       n=  186 rel=1.090 cos=0.007 gain=0.434 precision=0.018 coverage=0.005
+dim/k256                 s0@all                       n= 1200 rel=1.001 cos=0.220 gain=0.372 precision=0.655 coverage=0.102
+das/k4                   _artifact@H                  n=  811 precision=0.032 coverage=0.010
+das/k4                   _artifact@P_A                n=  203 precision=0.002 coverage=0.001
+das/k4                   _artifact@P_B                n=  186 precision=-0.000 coverage=-0.000
+das/k4                   _artifact@all                n= 1200 precision=0.027 coverage=0.009
+das/k4                   s0@H                         n=  811 rel=1.184 cos=0.018 gain=0.661 precision=0.032 coverage=0.010
+das/k4                   s0@P_A                       n=  203 rel=1.205 cos=0.003 gain=0.661 precision=0.002 coverage=0.001
+das/k4                   s0@P_B                       n=  186 rel=1.155 cos=-0.002 gain=0.570 precision=-0.000 coverage=-0.000
+das/k4                   s0@all                       n= 1200 rel=1.182 cos=0.007 gain=0.647 precision=0.027 coverage=0.009
+das/k16                  _artifact@H                  n=  811 precision=0.139 coverage=0.049
+das/k16                  _artifact@P_A                n=  203 precision=0.007 coverage=0.010
+das/k16                  _artifact@P_B                n=  186 precision=0.002 coverage=0.003
+das/k16                  _artifact@all                n= 1200 precision=0.094 coverage=0.045
+das/k16                  s0@H                         n=  811 rel=1.229 cos=0.066 gain=0.776 precision=0.139 coverage=0.049
+das/k16                  s0@P_A                       n=  203 rel=1.775 cos=0.008 gain=1.457 precision=0.007 coverage=0.010
+das/k16                  s0@P_B                       n=  186 rel=1.828 cos=-0.001 gain=1.544 precision=0.002 coverage=0.003
+das/k16                  s0@all                       n= 1200 rel=1.365 cos=0.032 gain=0.973 precision=0.094 coverage=0.045
+das/k64                  _artifact@H                  n=  811 precision=0.137 coverage=0.051
+das/k64                  _artifact@P_A                n=  203 precision=0.013 coverage=0.020
+das/k64                  _artifact@P_B                n=  186 precision=0.007 coverage=0.011
+das/k64                  _artifact@all                n= 1200 precision=0.095 coverage=0.048
+das/k64                  s0@H                         n=  811 rel=1.242 cos=0.071 gain=0.812 precision=0.137 coverage=0.051
+das/k64                  s0@P_A                       n=  203 rel=1.810 cos=0.013 gain=1.497 precision=0.013 coverage=0.020
+das/k64                  s0@P_B                       n=  186 rel=1.866 cos=0.012 gain=1.569 precision=0.007 coverage=0.011
+das/k64                  s0@all                       n= 1200 rel=1.390 cos=0.041 gain=1.007 precision=0.095 coverage=0.048
+das/k256                 _artifact@H                  n=  811 precision=0.156 coverage=0.061
+das/k256                 _artifact@P_A                n=  203 precision=0.020 coverage=0.031
+das/k256                 _artifact@P_B                n=  186 precision=0.011 coverage=0.017
+das/k256                 _artifact@all                n= 1200 precision=0.110 coverage=0.057
+das/k256                 s0@H                         n=  811 rel=1.255 cos=0.075 gain=0.834 precision=0.156 coverage=0.061
+das/k256                 s0@P_A                       n=  203 rel=1.828 cos=0.015 gain=1.529 precision=0.020 coverage=0.031
+das/k256                 s0@P_B                       n=  186 rel=1.850 cos=0.011 gain=1.569 precision=0.011 coverage=0.017
+das/k256                 s0@all                       n= 1200 rel=1.409 cos=0.047 gain=1.031 precision=0.110 coverage=0.057
+joint_das/k4             _artifact@H                  n=  811 precision=0.102 coverage=0.031
+joint_das/k4             _artifact@P_A                n=  203 precision=-0.001 coverage=-0.001
+joint_das/k4             _artifact@P_B                n=  186 precision=-0.002 coverage=-0.002
+joint_das/k4             _artifact@all                n= 1200 precision=0.073 coverage=0.027
+joint_das/k4             s0@H                         n=  811 rel=1.169 cos=0.064 gain=0.684 precision=0.102 coverage=0.031
+joint_das/k4             s0@P_A                       n=  203 rel=1.349 cos=0.003 gain=0.890 precision=-0.001 coverage=-0.001
+joint_das/k4             s0@P_B                       n=  186 rel=1.669 cos=-0.001 gain=1.333 precision=-0.002 coverage=-0.002
+joint_das/k4             s0@all                       n= 1200 rel=1.228 cos=0.026 gain=0.768 precision=0.073 coverage=0.027
+joint_das/k16            _artifact@H                  n=  811 precision=0.148 coverage=0.052
+joint_das/k16            _artifact@P_A                n=  203 precision=0.018 coverage=0.020
+joint_das/k16            _artifact@P_B                n=  186 precision=0.002 coverage=0.002
+joint_das/k16            _artifact@all                n= 1200 precision=0.110 coverage=0.048
+joint_das/k16            s0@H                         n=  811 rel=1.217 cos=0.074 gain=0.779 precision=0.148 coverage=0.052
+joint_das/k16            s0@P_A                       n=  203 rel=1.583 cos=0.017 gain=1.260 precision=0.018 coverage=0.020
+joint_das/k16            s0@P_B                       n=  186 rel=1.636 cos=-0.001 gain=1.315 precision=0.002 coverage=0.002
+joint_das/k16            s0@all                       n= 1200 rel=1.307 cos=0.045 gain=0.896 precision=0.110 coverage=0.048
+joint_das/k64            _artifact@H                  n=  811 precision=0.155 coverage=0.058
+joint_das/k64            _artifact@P_A                n=  203 precision=0.018 coverage=0.022
+joint_das/k64            _artifact@P_B                n=  186 precision=0.007 coverage=0.010
+joint_das/k64            _artifact@all                n= 1200 precision=0.112 coverage=0.054
+joint_das/k64            s0@H                         n=  811 rel=1.235 cos=0.079 gain=0.819 precision=0.155 coverage=0.058
+joint_das/k64            s0@P_A                       n=  203 rel=1.622 cos=0.016 gain=1.317 precision=0.018 coverage=0.022
+joint_das/k64            s0@P_B                       n=  186 rel=1.808 cos=0.008 gain=1.473 precision=0.007 coverage=0.010
+joint_das/k64            s0@all                       n= 1200 rel=1.337 cos=0.048 gain=0.971 precision=0.112 coverage=0.054
+joint_das/k256           _artifact@H                  n=  811 precision=0.158 coverage=0.061
+joint_das/k256           _artifact@P_A                n=  203 precision=0.017 coverage=0.026
+joint_das/k256           _artifact@P_B                n=  186 precision=0.010 coverage=0.016
+joint_das/k256           _artifact@all                n= 1200 precision=0.111 coverage=0.057
+joint_das/k256           s0@H                         n=  811 rel=1.249 cos=0.074 gain=0.832 precision=0.158 coverage=0.061
+joint_das/k256           s0@P_A                       n=  203 rel=1.786 cos=0.022 gain=1.494 precision=0.017 coverage=0.026
+joint_das/k256           s0@P_B                       n=  186 rel=1.860 cos=0.008 gain=1.569 precision=0.010 coverage=0.016
+joint_das/k256           s0@all                       n= 1200 rel=1.395 cos=0.044 gain=1.030 precision=0.111 coverage=0.057
+joint_das_multi/k16      _artifact@H                  n= 1622 precision=0.136 coverage=0.029
+joint_das_multi/k16      _artifact@P_A                n=  406 precision=0.081 coverage=0.027
+joint_das_multi/k16      _artifact@P_B                n=  372 precision=0.011 coverage=0.004
+joint_das_multi/k16      _artifact@all                n= 2400 precision=0.111 coverage=0.027
+joint_das_multi/k16      s0@H                         n=  811 rel=1.170 cos=0.054 gain=0.682 precision=0.101 coverage=0.030
+joint_das_multi/k16      s0@P_A                       n=  203 rel=1.462 cos=-0.004 gain=1.074 precision=0.004 coverage=0.003
+joint_das_multi/k16      s0@P_B                       n=  186 rel=1.592 cos=0.006 gain=1.248 precision=0.003 coverage=0.003
+joint_das_multi/k16      s0@all                       n= 1200 rel=1.243 cos=0.034 gain=0.784 precision=0.074 coverage=0.027
+joint_das_multi/k16      s1@H                         n=  811 rel=1.027 cos=0.079 gain=0.332 precision=0.264 coverage=0.028
+joint_das_multi/k16      s1@P_A                       n=  203 rel=1.033 cos=0.096 gain=0.381 precision=0.265 coverage=0.036
+joint_das_multi/k16      s1@P_B                       n=  186 rel=1.036 cos=0.006 gain=0.282 precision=0.053 coverage=0.004
+joint_das_multi/k16      s1@all                       n= 1200 rel=1.030 cos=0.064 gain=0.331 precision=0.243 coverage=0.026
+joint_das_multi/k64      _artifact@H                  n= 1622 precision=0.163 coverage=0.047
+joint_das_multi/k64      _artifact@P_A                n=  406 precision=0.046 coverage=0.021
+joint_das_multi/k64      _artifact@P_B                n=  372 precision=0.041 coverage=0.022
+joint_das_multi/k64      _artifact@all                n= 2400 precision=0.128 coverage=0.042
+joint_das_multi/k64      s0@H                         n=  811 rel=1.250 cos=0.058 gain=0.812 precision=0.117 coverage=0.043
+joint_das_multi/k64      s0@P_A                       n=  203 rel=1.665 cos=0.011 gain=1.338 precision=0.008 coverage=0.010
+joint_das_multi/k64      s0@P_B                       n=  186 rel=1.788 cos=0.005 gain=1.481 precision=0.005 coverage=0.008
+joint_das_multi/k64      s0@all                       n= 1200 rel=1.354 cos=0.036 gain=0.967 precision=0.084 coverage=0.040
+joint_das_multi/k64      s1@H                         n=  811 rel=1.069 cos=0.104 gain=0.482 precision=0.276 coverage=0.051
+joint_das_multi/k64      s1@P_A                       n=  203 rel=1.078 cos=0.063 gain=0.466 precision=0.169 coverage=0.025
+joint_das_multi/k64      s1@P_B                       n=  186 rel=1.088 cos=0.061 gain=0.511 precision=0.155 coverage=0.027
+joint_das_multi/k64      s1@all                       n= 1200 rel=1.073 cos=0.089 gain=0.480 precision=0.247 coverage=0.044
+joint_das_multi/k256     _artifact@H                  n= 1622 precision=0.177 coverage=0.056
+joint_das_multi/k256     _artifact@P_A                n=  406 precision=0.060 coverage=0.035
+joint_das_multi/k256     _artifact@P_B                n=  372 precision=0.051 coverage=0.032
+joint_das_multi/k256     _artifact@all                n= 2400 precision=0.138 coverage=0.051
+joint_das_multi/k256     s0@H                         n=  811 rel=1.261 cos=0.057 gain=0.829 precision=0.128 coverage=0.049
+joint_das_multi/k256     s0@P_A                       n=  203 rel=1.812 cos=0.007 gain=1.494 precision=0.011 coverage=0.017
+joint_das_multi/k256     s0@P_B                       n=  186 rel=1.866 cos=0.006 gain=1.569 precision=0.006 coverage=0.011
+joint_das_multi/k256     s0@all                       n= 1200 rel=1.392 cos=0.036 gain=1.019 precision=0.089 coverage=0.045
+joint_das_multi/k256     s1@H                         n=  811 rel=1.087 cos=0.123 gain=0.556 precision=0.281 coverage=0.064
+joint_das_multi/k256     s1@P_A                       n=  203 rel=1.122 cos=0.074 gain=0.610 precision=0.175 coverage=0.042
+joint_das_multi/k256     s1@P_B                       n=  186 rel=1.142 cos=0.077 gain=0.621 precision=0.155 coverage=0.040
+joint_das_multi/k256     s1@all                       n= 1200 rel=1.101 cos=0.102 gain=0.581 precision=0.246 coverage=0.057
+mlp/k4                   _artifact@H                  n=  811 precision=0.043 coverage=0.017
+mlp/k4                   _artifact@P_A                n=  203 precision=0.001 coverage=0.001
+mlp/k4                   _artifact@P_B                n=  186 precision=-0.000 coverage=-0.000
+mlp/k4                   _artifact@all                n= 1200 precision=0.031 coverage=0.015
+mlp/k4                   s0@H                         n=  811 rel=1.287 cos=0.027 gain=0.843 precision=0.043 coverage=0.017
+mlp/k4                   s0@P_A                       n=  203 rel=1.695 cos=0.007 gain=1.342 precision=0.001 coverage=0.001
+mlp/k4                   s0@P_B                       n=  186 rel=1.769 cos=-0.001 gain=1.440 precision=-0.000 coverage=-0.000
+mlp/k4                   s0@all                       n= 1200 rel=1.384 cos=0.017 gain=0.976 precision=0.031 coverage=0.015
+mlp/k16                  _artifact@H                  n=  811 precision=0.041 coverage=0.016
+mlp/k16                  _artifact@P_A                n=  203 precision=0.002 coverage=0.003
+mlp/k16                  _artifact@P_B                n=  186 precision=-0.001 coverage=-0.001
+mlp/k16                  _artifact@all                n= 1200 precision=0.028 coverage=0.015
+mlp/k16                  s0@H                         n=  811 rel=1.291 cos=0.029 gain=0.845 precision=0.041 coverage=0.016
+mlp/k16                  s0@P_A                       n=  203 rel=1.792 cos=0.001 gain=1.458 precision=0.002 coverage=0.003
+mlp/k16                  s0@P_B                       n=  186 rel=1.828 cos=0.001 gain=1.535 precision=-0.001 coverage=-0.001
+mlp/k16                  s0@all                       n= 1200 rel=1.419 cos=0.015 gain=1.024 precision=0.028 coverage=0.015
+mlp/k64                  _artifact@H                  n=  811 precision=0.052 coverage=0.021
+mlp/k64                  _artifact@P_A                n=  203 precision=0.002 coverage=0.003
+mlp/k64                  _artifact@P_B                n=  186 precision=-0.002 coverage=-0.004
+mlp/k64                  _artifact@all                n= 1200 precision=0.035 coverage=0.019
+mlp/k64                  s0@H                         n=  811 rel=1.292 cos=0.036 gain=0.845 precision=0.052 coverage=0.021
+mlp/k64                  s0@P_A                       n=  203 rel=1.816 cos=0.004 gain=1.529 precision=0.002 coverage=0.003
+mlp/k64                  s0@P_B                       n=  186 rel=1.855 cos=-0.003 gain=1.569 precision=-0.002 coverage=-0.004
+mlp/k64                  s0@all                       n= 1200 rel=1.426 cos=0.018 gain=1.040 precision=0.035 coverage=0.019
+mlp/k256                 _artifact@H                  n=  811 precision=0.021 coverage=0.008
+mlp/k256                 _artifact@P_A                n=  203 precision=0.001 coverage=0.001
+mlp/k256                 _artifact@P_B                n=  186 precision=-0.001 coverage=-0.002
+mlp/k256                 _artifact@all                n= 1200 precision=0.014 coverage=0.007
+mlp/k256                 s0@H                         n=  811 rel=1.303 cos=0.011 gain=0.845 precision=0.021 coverage=0.008
+mlp/k256                 s0@P_A                       n=  203 rel=1.832 cos=0.001 gain=1.529 precision=0.001 coverage=0.001
+mlp/k256                 s0@P_B                       n=  186 rel=1.850 cos=0.002 gain=1.569 precision=-0.001 coverage=-0.002
+mlp/k256                 s0@all                       n= 1200 rel=1.440 cos=0.007 gain=1.042 precision=0.014 coverage=0.007
+llm12h/k4                _artifact@H                  n= 1622 precision=-0.037 coverage=-0.019
+llm12h/k4                _artifact@P_A                n=  203 precision=0.350 coverage=0.123
+llm12h/k4                _artifact@P_B                n=  186 precision=0.421 coverage=0.111
+llm12h/k4                _artifact@all                n= 2011 precision=0.014 coverage=0.007
+llm12h/k4                s0@H                         n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k4                s0@all                       n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k4                s1@H                         n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k4                s1@all                       n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k4                s2@P_A                       n=  203 rel=1.055 cos=0.162 gain=0.587 precision=0.350 coverage=0.123
+llm12h/k4                s2@P_B                       n=  186 rel=1.014 cos=0.192 gain=0.425 precision=0.421 coverage=0.111
+llm12h/k4                s2@all                       n=  389 rel=1.037 cos=0.174 gain=0.520 precision=0.380 coverage=0.117
+llm12h/k16               _artifact@H                  n= 3244 precision=0.007 coverage=0.003
+llm12h/k16               _artifact@P_A                n=  406 precision=0.228 coverage=0.051
+llm12h/k16               _artifact@P_B                n=  372 precision=0.291 coverage=0.062
+llm12h/k16               _artifact@all                n= 4022 precision=0.035 coverage=0.012
+llm12h/k16               s0@H                         n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k16               s0@all                       n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k16               s1@H                         n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k16               s1@all                       n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k16               s2@H                         n=  811 rel=1.098 cos=0.085 gain=0.546 precision=0.168 coverage=0.043
+llm12h/k16               s2@P_A                       n=  203 rel=1.134 cos=0.125 gain=0.637 precision=0.167 coverage=0.068
+llm12h/k16               s2@P_B                       n=  186 rel=1.071 cos=0.141 gain=0.566 precision=0.272 coverage=0.091
+llm12h/k16               s2@all                       n= 1200 rel=1.098 cos=0.098 gain=0.562 precision=0.182 coverage=0.052
+llm12h/k16               s3@H                         n=  811 rel=1.073 cos=-0.013 gain=0.387 precision=0.005 coverage=0.001
+llm12h/k16               s3@P_A                       n=  203 rel=1.009 cos=0.066 gain=0.247 precision=0.467 coverage=0.039
+llm12h/k16               s3@P_B                       n=  186 rel=1.026 cos=0.065 gain=0.323 precision=0.333 coverage=0.039
+llm12h/k16               s3@all                       n= 1200 rel=1.058 cos=-0.005 gain=0.356 precision=0.100 coverage=0.013
+llm12h/k64               _artifact@H                  n= 3244 precision=0.004 coverage=0.001
+llm12h/k64               _artifact@P_A                n=  406 precision=0.218 coverage=0.071
+llm12h/k64               _artifact@P_B                n=  372 precision=0.204 coverage=0.063
+llm12h/k64               _artifact@all                n= 4022 precision=0.037 coverage=0.012
+llm12h/k64               s0@H                         n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k64               s0@all                       n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k64               s1@H                         n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k64               s1@all                       n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k64               s2@H                         n=  811 rel=1.097 cos=0.073 gain=0.533 precision=0.136 coverage=0.034
+llm12h/k64               s2@P_A                       n=  203 rel=1.195 cos=0.117 gain=0.773 precision=0.173 coverage=0.090
+llm12h/k64               s2@P_B                       n=  186 rel=1.179 cos=0.100 gain=0.732 precision=0.167 coverage=0.080
+llm12h/k64               s2@all                       n= 1200 rel=1.125 cos=0.083 gain=0.604 precision=0.150 coverage=0.046
+llm12h/k64               s3@H                         n=  811 rel=1.051 cos=0.029 gain=0.354 precision=0.066 coverage=0.007
+llm12h/k64               s3@P_A                       n=  203 rel=1.032 cos=0.101 gain=0.380 precision=0.326 coverage=0.057
+llm12h/k64               s3@P_B                       n=  186 rel=1.043 cos=0.086 gain=0.385 precision=0.284 coverage=0.050
+llm12h/k64               s3@all                       n= 1200 rel=1.049 cos=0.039 gain=0.362 precision=0.167 coverage=0.022
+llm12h/k256              _artifact@H                  n= 3244 precision=0.005 coverage=0.003
+llm12h/k256              _artifact@P_A                n=  406 precision=0.092 coverage=0.049
+llm12h/k256              _artifact@P_B                n=  372 precision=0.103 coverage=0.050
+llm12h/k256              _artifact@all                n= 4022 precision=0.022 coverage=0.010
+llm12h/k256              s0@H                         n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k256              s0@all                       n=  811 rel=1.231 cos=-0.020 gain=0.689 precision=-0.034 coverage=-0.015
+llm12h/k256              s1@H                         n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k256              s1@all                       n=  811 rel=1.305 cos=-0.033 gain=0.809 precision=-0.039 coverage=-0.024
+llm12h/k256              s2@H                         n=  811 rel=1.129 cos=0.072 gain=0.596 precision=0.120 coverage=0.035
+llm12h/k256              s2@P_A                       n=  203 rel=1.325 cos=0.058 gain=0.934 precision=0.077 coverage=0.050
+llm12h/k256              s2@P_B                       n=  186 rel=1.267 cos=0.057 gain=0.845 precision=0.088 coverage=0.050
+llm12h/k256              s2@all                       n= 1200 rel=1.174 cos=0.068 gain=0.676 precision=0.104 coverage=0.039
+llm12h/k256              s3@H                         n=  811 rel=1.314 cos=0.016 gain=0.858 precision=0.018 coverage=0.010
+llm12h/k256              s3@P_A                       n=  203 rel=1.208 cos=0.046 gain=0.733 precision=0.109 coverage=0.049
+llm12h/k256              s3@P_B                       n=  186 rel=1.199 cos=0.056 gain=0.707 precision=0.120 coverage=0.050
+llm12h/k256              s3@all                       n= 1200 rel=1.274 cos=0.023 gain=0.819 precision=0.043 coverage=0.022
+llm12h_at8h/k4           _artifact@H                  n= 1622 precision=-0.046 coverage=-0.024
+llm12h_at8h/k4           _artifact@P_A                n=  203 precision=0.348 coverage=0.132
+llm12h_at8h/k4           _artifact@P_B                n=  186 precision=0.368 coverage=0.113
+llm12h_at8h/k4           _artifact@all                n= 2011 precision=0.009 coverage=0.004
+llm12h_at8h/k4           s0@H                         n=  811 rel=1.232 cos=-0.028 gain=0.689 precision=-0.040 coverage=-0.017
+llm12h_at8h/k4           s0@all                       n=  811 rel=1.232 cos=-0.028 gain=0.689 precision=-0.040 coverage=-0.017
+llm12h_at8h/k4           s1@H                         n=  811 rel=1.313 cos=-0.043 gain=0.809 precision=-0.050 coverage=-0.031
+llm12h_at8h/k4           s1@all                       n=  811 rel=1.313 cos=-0.043 gain=0.809 precision=-0.050 coverage=-0.031
+llm12h_at8h/k4           s2@P_A                       n=  203 rel=1.050 cos=0.190 gain=0.598 precision=0.348 coverage=0.132
+llm12h_at8h/k4           s2@P_B                       n=  186 rel=1.025 cos=0.198 gain=0.510 precision=0.368 coverage=0.113
+llm12h_at8h/k4           s2@all                       n=  389 rel=1.039 cos=0.192 gain=0.547 precision=0.357 coverage=0.122
+llm12h_at8h/k16          _artifact@H                  n= 1622 precision=0.167 coverage=0.078
+llm12h_at8h/k16          _artifact@P_A                n=  406 precision=0.295 coverage=0.080
+llm12h_at8h/k16          _artifact@P_B                n=  372 precision=0.255 coverage=0.075
+llm12h_at8h/k16          _artifact@all                n= 2400 precision=0.187 coverage=0.078
+llm12h_at8h/k16          s0@H                         n=  811 rel=1.191 cos=0.131 gain=0.797 precision=0.178 coverage=0.088
+llm12h_at8h/k16          s0@P_A                       n=  203 rel=1.020 cos=0.156 gain=0.417 precision=0.359 coverage=0.079
+llm12h_at8h/k16          s0@P_B                       n=  186 rel=1.045 cos=0.117 gain=0.409 precision=0.268 coverage=0.057
+llm12h_at8h/k16          s0@all                       n= 1200 rel=1.127 cos=0.131 gain=0.673 precision=0.196 coverage=0.083
+llm12h_at8h/k16          s1@H                         n=  811 rel=1.153 cos=0.109 gain=0.714 precision=0.153 coverage=0.067
+llm12h_at8h/k16          s1@P_A                       n=  203 rel=1.057 cos=0.143 gain=0.538 precision=0.259 coverage=0.080
+llm12h_at8h/k16          s1@P_B                       n=  186 rel=1.082 cos=0.169 gain=0.607 precision=0.250 coverage=0.089
+llm12h_at8h/k16          s1@all                       n= 1200 rel=1.133 cos=0.122 gain=0.680 precision=0.179 coverage=0.072
+llm12h_at8h/k64          _artifact@H                  n= 3244 precision=0.113 coverage=0.036
+llm12h_at8h/k64          _artifact@P_A                n=  812 precision=0.105 coverage=0.024
+llm12h_at8h/k64          _artifact@P_B                n=  744 precision=0.089 coverage=0.024
+llm12h_at8h/k64          _artifact@all                n= 4800 precision=0.110 coverage=0.033
+llm12h_at8h/k64          s0@H                         n=  811 rel=1.201 cos=0.036 gain=0.703 precision=0.062 coverage=0.019
+llm12h_at8h/k64          s0@P_A                       n=  203 rel=1.385 cos=0.001 gain=0.953 precision=-0.003 coverage=-0.002
+llm12h_at8h/k64          s0@P_B                       n=  186 rel=1.678 cos=0.002 gain=1.328 precision=-0.002 coverage=-0.002
+llm12h_at8h/k64          s0@all                       n= 1200 rel=1.250 cos=0.023 gain=0.778 precision=0.044 coverage=0.016
+llm12h_at8h/k64          s1@H                         n=  811 rel=1.068 cos=0.094 gain=0.475 precision=0.197 coverage=0.042
+llm12h_at8h/k64          s1@P_A                       n=  203 rel=1.043 cos=0.046 gain=0.353 precision=0.146 coverage=0.022
+llm12h_at8h/k64          s1@P_B                       n=  186 rel=1.058 cos=0.039 gain=0.396 precision=0.130 coverage=0.019
+llm12h_at8h/k64          s1@all                       n= 1200 rel=1.060 cos=0.071 gain=0.442 precision=0.186 coverage=0.037
+llm12h_at8h/k64          s2@H                         n=  811 rel=1.247 cos=0.108 gain=0.861 precision=0.127 coverage=0.070
+llm12h_at8h/k64          s2@P_A                       n=  203 rel=1.035 cos=0.049 gain=0.314 precision=0.168 coverage=0.018
+llm12h_at8h/k64          s2@P_B                       n=  186 rel=1.030 cos=0.066 gain=0.306 precision=0.243 coverage=0.021
+llm12h_at8h/k64          s2@all                       n= 1200 rel=1.143 cos=0.090 gain=0.661 precision=0.132 coverage=0.054
+llm12h_at8h/k64          s3@H                         n=  811 rel=1.102 cos=0.038 gain=0.508 precision=0.082 coverage=0.017
+llm12h_at8h/k64          s3@P_A                       n=  203 rel=1.060 cos=0.079 gain=0.448 precision=0.215 coverage=0.044
+llm12h_at8h/k64          s3@P_B                       n=  186 rel=1.097 cos=0.082 gain=0.544 precision=0.172 coverage=0.041
+llm12h_at8h/k64          s3@all                       n= 1200 rel=1.095 cos=0.044 gain=0.502 precision=0.112 coverage=0.024
+llm12h_at8h/k256         _artifact@H                  n= 3244 precision=0.120 coverage=0.049
+llm12h_at8h/k256         _artifact@P_A                n=  812 precision=0.074 coverage=0.038
+llm12h_at8h/k256         _artifact@P_B                n=  744 precision=0.073 coverage=0.037
+llm12h_at8h/k256         _artifact@all                n= 4800 precision=0.107 coverage=0.046
+llm12h_at8h/k256         s0@H                         n=  811 rel=1.250 cos=0.085 gain=0.838 precision=0.131 coverage=0.051
+llm12h_at8h/k256         s0@P_A                       n=  203 rel=1.708 cos=0.027 gain=1.409 precision=0.021 coverage=0.030
+llm12h_at8h/k256         s0@P_B                       n=  186 rel=1.790 cos=0.006 gain=1.509 precision=0.004 coverage=0.006
+llm12h_at8h/k256         s0@all                       n= 1200 rel=1.361 cos=0.056 gain=0.998 precision=0.095 coverage=0.048
+llm12h_at8h/k256         s1@H                         n=  811 rel=1.174 cos=0.074 gain=0.699 precision=0.121 coverage=0.048
+llm12h_at8h/k256         s1@P_A                       n=  203 rel=1.090 cos=0.056 gain=0.489 precision=0.131 coverage=0.034
+llm12h_at8h/k256         s1@P_B                       n=  186 rel=1.099 cos=0.029 gain=0.491 precision=0.099 coverage=0.020
+llm12h_at8h/k256         s1@all                       n= 1200 rel=1.144 cos=0.066 gain=0.625 precision=0.120 coverage=0.043
+llm12h_at8h/k256         s2@H                         n=  811 rel=1.279 cos=0.110 gain=0.918 precision=0.132 coverage=0.079
+llm12h_at8h/k256         s2@P_A                       n=  203 rel=1.316 cos=0.068 gain=0.906 precision=0.089 coverage=0.051
+llm12h_at8h/k256         s2@P_B                       n=  186 rel=1.327 cos=0.109 gain=0.969 precision=0.125 coverage=0.072
+llm12h_at8h/k256         s2@all                       n= 1200 rel=1.293 cos=0.104 gain=0.921 precision=0.124 coverage=0.074
+llm12h_at8h/k256         s3@H                         n=  811 rel=1.143 cos=0.040 gain=0.593 precision=0.072 coverage=0.018
+llm12h_at8h/k256         s3@P_A                       n=  203 rel=1.179 cos=0.054 gain=0.684 precision=0.098 coverage=0.030
+llm12h_at8h/k256         s3@P_B                       n=  186 rel=1.191 cos=0.032 gain=0.674 precision=0.065 coverage=0.021
+llm12h_at8h/k256         s3@all                       n= 1200 rel=1.156 cos=0.040 gain=0.626 precision=0.075 coverage=0.020
+llm8h/k4                 _artifact@H                  n= 1622 precision=0.122 coverage=0.040
+llm8h/k4                 _artifact@P_A                n=  203 precision=0.107 coverage=0.074
+llm8h/k4                 _artifact@P_B                n=  186 precision=0.105 coverage=0.066
+llm8h/k4                 _artifact@all                n= 2011 precision=0.118 coverage=0.044
+llm8h/k4                 s15@H                        n=  811 rel=1.236 cos=0.118 gain=0.852 precision=0.140 coverage=0.076
+llm8h/k4                 s15@P_A                      n=  203 rel=1.317 cos=0.073 gain=0.937 precision=0.107 coverage=0.074
+llm8h/k4                 s15@P_B                      n=  186 rel=1.287 cos=0.076 gain=0.901 precision=0.105 coverage=0.066
+llm8h/k4                 s15@all                      n= 1200 rel=1.258 cos=0.100 gain=0.878 precision=0.130 coverage=0.074
+llm8h/k4                 s17@H                        n=  811 rel=1.000 cos=0.000 gain=0.001 precision=-0.000 coverage=-0.000
+llm8h/k4                 s17@all                      n=  811 rel=1.000 cos=0.000 gain=0.001 precision=-0.000 coverage=-0.000
+llm8h/k16                _artifact@H                  n= 1622 precision=0.146 coverage=0.036
+llm8h/k16                _artifact@P_A                n=  406 precision=0.218 coverage=0.056
+llm8h/k16                _artifact@P_B                n=  372 precision=0.221 coverage=0.045
+llm8h/k16                _artifact@all                n= 2400 precision=0.164 coverage=0.040
+llm8h/k16                s15@H                        n=  811 rel=1.190 cos=0.118 gain=0.769 precision=0.158 coverage=0.074
+llm8h/k16                s15@P_A                      n=  203 rel=1.135 cos=0.134 gain=0.664 precision=0.216 coverage=0.092
+llm8h/k16                s15@P_B                      n=  186 rel=1.079 cos=0.095 gain=0.541 precision=0.192 coverage=0.058
+llm8h/k16                s15@all                      n= 1200 rel=1.162 cos=0.118 gain=0.718 precision=0.168 coverage=0.075
+llm8h/k16                s17@H                        n=  811 rel=1.006 cos=-0.017 gain=0.108 precision=-0.154 coverage=-0.003
+llm8h/k16                s17@P_A                      n=  203 rel=1.028 cos=0.033 gain=0.304 precision=0.225 coverage=0.024
+llm8h/k16                s17@P_B                      n=  186 rel=1.020 cos=0.106 gain=0.320 precision=0.301 coverage=0.032
+llm8h/k16                s17@all                      n= 1200 rel=1.008 cos=-0.002 gain=0.153 precision=0.124 coverage=0.005
+llm8h/k64                _artifact@H                  n= 1622 precision=0.116 coverage=0.036
+llm8h/k64                _artifact@P_A                n=  406 precision=0.117 coverage=0.040
+llm8h/k64                _artifact@P_B                n=  372 precision=0.133 coverage=0.043
+llm8h/k64                _artifact@all                n= 2400 precision=0.118 coverage=0.038
+llm8h/k64                s15@H                        n=  811 rel=1.228 cos=0.118 gain=0.842 precision=0.154 coverage=0.081
+llm8h/k64                s15@P_A                      n=  203 rel=1.231 cos=0.091 gain=0.812 precision=0.131 coverage=0.073
+llm8h/k64                s15@P_B                      n=  186 rel=1.208 cos=0.082 gain=0.774 precision=0.114 coverage=0.053
+llm8h/k64                s15@all                      n= 1200 rel=1.224 cos=0.106 gain=0.818 precision=0.147 coverage=0.077
+llm8h/k64                s17@H                        n=  811 rel=1.047 cos=-0.013 gain=0.296 precision=-0.091 coverage=-0.009
+llm8h/k64                s17@P_A                      n=  203 rel=1.069 cos=0.018 gain=0.402 precision=0.068 coverage=0.010
+llm8h/k64                s17@P_B                      n=  186 rel=1.066 cos=0.056 gain=0.448 precision=0.180 coverage=0.032
+llm8h/k64                s17@all                      n= 1200 rel=1.054 cos=-0.002 gain=0.343 precision=-0.012 coverage=-0.001
+llm8h/k256               _artifact@H                  n= 1622 precision=0.140 coverage=0.042
+llm8h/k256               _artifact@P_A                n=  406 precision=0.144 coverage=0.044
+llm8h/k256               _artifact@P_B                n=  372 precision=0.175 coverage=0.053
+llm8h/k256               _artifact@all                n= 2400 precision=0.145 coverage=0.043
+llm8h/k256               s15@H                        n=  811 rel=1.220 cos=0.123 gain=0.842 precision=0.160 coverage=0.084
+llm8h/k256               s15@P_A                      n=  203 rel=1.202 cos=0.087 gain=0.742 precision=0.131 coverage=0.063
+llm8h/k256               s15@P_B                      n=  186 rel=1.160 cos=0.085 gain=0.694 precision=0.151 coverage=0.061
+llm8h/k256               s15@all                      n= 1200 rel=1.209 cos=0.113 gain=0.804 precision=0.155 coverage=0.079
+llm8h/k256               s17@H                        n=  811 rel=1.025 cos=-0.005 gain=0.235 precision=-0.025 coverage=-0.002
+llm8h/k256               s17@P_A                      n=  203 rel=1.050 cos=0.043 gain=0.394 precision=0.182 coverage=0.027
+llm8h/k256               s17@P_B                      n=  186 rel=1.066 cos=0.087 gain=0.465 precision=0.222 coverage=0.044
+llm8h/k256               s17@all                      n= 1200 rel=1.031 cos=0.011 gain=0.287 precision=0.085 coverage=0.008
+sae_llama-scope-8x/k4    _artifact@H                  n=  811 precision=0.082 coverage=0.012
+sae_llama-scope-8x/k4    _artifact@P_A                n=  203 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k4    _artifact@P_B                n=  186 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k4    _artifact@all                n= 1200 precision=0.061 coverage=0.011
+sae_llama-scope-8x/k4    s0@H                         n=  811 rel=1.051 cos=0.014 gain=0.401 precision=0.082 coverage=0.012
+sae_llama-scope-8x/k4    s0@P_A                       n=  203 rel=1.113 cos=-0.001 gain=0.491 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k4    s0@P_B                       n=  186 rel=1.284 cos=-0.000 gain=0.807 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k4    s0@all                       n= 1200 rel=1.085 cos=0.002 gain=0.454 precision=0.061 coverage=0.011
+sae_llama-scope-8x/k16   _artifact@H                  n=  811 precision=0.169 coverage=0.032
+sae_llama-scope-8x/k16   _artifact@P_A                n=  203 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k16   _artifact@P_B                n=  186 precision=0.004 coverage=0.001
+sae_llama-scope-8x/k16   _artifact@all                n= 1200 precision=0.123 coverage=0.028
+sae_llama-scope-8x/k16   s0@H                         n=  811 rel=1.068 cos=0.026 gain=0.467 precision=0.169 coverage=0.032
+sae_llama-scope-8x/k16   s0@P_A                       n=  203 rel=1.403 cos=-0.002 gain=0.993 precision=-0.002 coverage=-0.001
+sae_llama-scope-8x/k16   s0@P_B                       n=  186 rel=1.126 cos=0.003 gain=0.503 precision=0.004 coverage=0.001
+sae_llama-scope-8x/k16   s0@all                       n= 1200 rel=1.117 cos=0.010 gain=0.537 precision=0.123 coverage=0.028
+sae_llama-scope-8x/k64   _artifact@H                  n=  811 precision=0.138 coverage=0.041
+sae_llama-scope-8x/k64   _artifact@P_A                n=  203 precision=0.001 coverage=0.001
+sae_llama-scope-8x/k64   _artifact@P_B                n=  186 precision=0.001 coverage=0.001
+sae_llama-scope-8x/k64   _artifact@all                n= 1200 precision=0.094 coverage=0.037
+sae_llama-scope-8x/k64   s0@H                         n=  811 rel=1.178 cos=0.028 gain=0.686 precision=0.138 coverage=0.041
+sae_llama-scope-8x/k64   s0@P_A                       n=  203 rel=1.605 cos=-0.001 gain=1.250 precision=0.001 coverage=0.001
+sae_llama-scope-8x/k64   s0@P_B                       n=  186 rel=1.686 cos=0.000 gain=1.354 precision=0.001 coverage=0.001
+sae_llama-scope-8x/k64   s0@all                       n= 1200 rel=1.292 cos=0.012 gain=0.842 precision=0.094 coverage=0.037
+sae_llama-scope-8x/k256  _artifact@H                  n=  811 precision=0.096 coverage=0.037
+sae_llama-scope-8x/k256  _artifact@P_A                n=  203 precision=0.000 coverage=0.000
+sae_llama-scope-8x/k256  _artifact@P_B                n=  186 precision=-0.001 coverage=-0.001
+sae_llama-scope-8x/k256  _artifact@all                n= 1200 precision=0.071 coverage=0.033
+sae_llama-scope-8x/k256  s0@H                         n=  811 rel=1.290 cos=0.031 gain=0.837 precision=0.096 coverage=0.037
+sae_llama-scope-8x/k256  s0@P_A                       n=  203 rel=1.770 cos=-0.003 gain=1.457 precision=0.000 coverage=0.000
+sae_llama-scope-8x/k256  s0@P_B                       n=  186 rel=1.390 cos=0.000 gain=0.964 precision=-0.001 coverage=-0.001
+sae_llama-scope-8x/k256  s0@all                       n= 1200 rel=1.363 cos=0.014 gain=0.941 precision=0.071 coverage=0.033
+sae_llama-chat-andyrdt/k4 _artifact@H                  n=  811 precision=0.588 coverage=0.009
+sae_llama-chat-andyrdt/k4 _artifact@P_A                n=  203 precision=0.065 coverage=0.000
+sae_llama-chat-andyrdt/k4 _artifact@P_B                n=  186 precision=0.058 coverage=0.000
+sae_llama-chat-andyrdt/k4 _artifact@all                n= 1200 precision=0.546 coverage=0.006
+sae_llama-chat-andyrdt/k4 s0@H                         n=  811 rel=1.000 cos=0.000 gain=0.000 precision=0.588 coverage=0.009
+sae_llama-chat-andyrdt/k4 s0@P_A                       n=  203 rel=1.000 cos=0.000 gain=0.000 precision=0.065 coverage=0.000
+sae_llama-chat-andyrdt/k4 s0@P_B                       n=  186 rel=1.000 cos=0.000 gain=0.000 precision=0.058 coverage=0.000
+sae_llama-chat-andyrdt/k4 s0@all                       n= 1200 rel=1.000 cos=0.000 gain=0.000 precision=0.546 coverage=0.006
+sae_llama-chat-andyrdt/k16 _artifact@H                  n=  811 precision=0.277 coverage=0.024
+sae_llama-chat-andyrdt/k16 _artifact@P_A                n=  203 precision=0.245 coverage=0.007
+sae_llama-chat-andyrdt/k16 _artifact@P_B                n=  186 precision=0.403 coverage=0.032
+sae_llama-chat-andyrdt/k16 _artifact@all                n= 1200 precision=0.291 coverage=0.023
+sae_llama-chat-andyrdt/k16 s0@H                         n=  811 rel=1.015 cos=0.041 gain=0.272 precision=0.277 coverage=0.024
+sae_llama-chat-andyrdt/k16 s0@P_A                       n=  203 rel=1.000 cos=0.000 gain=0.000 precision=0.245 coverage=0.007
+sae_llama-chat-andyrdt/k16 s0@P_B                       n=  186 rel=1.000 cos=0.000 gain=0.000 precision=0.403 coverage=0.032
+sae_llama-chat-andyrdt/k16 s0@all                       n= 1200 rel=1.002 cos=0.000 gain=0.227 precision=0.291 coverage=0.023
+sae_llama-chat-andyrdt/k64 _artifact@H                  n=  811 precision=0.292 coverage=0.053
+sae_llama-chat-andyrdt/k64 _artifact@P_A                n=  203 precision=0.078 coverage=0.008
+sae_llama-chat-andyrdt/k64 _artifact@P_B                n=  186 precision=0.007 coverage=0.004
+sae_llama-chat-andyrdt/k64 _artifact@all                n= 1200 precision=0.185 coverage=0.041
+sae_llama-chat-andyrdt/k64 s0@H                         n=  811 rel=1.044 cos=0.068 gain=0.411 precision=0.292 coverage=0.053
+sae_llama-chat-andyrdt/k64 s0@P_A                       n=  203 rel=1.040 cos=0.002 gain=0.314 precision=0.078 coverage=0.008
+sae_llama-chat-andyrdt/k64 s0@P_B                       n=  186 rel=1.382 cos=0.005 gain=0.966 precision=0.007 coverage=0.004
+sae_llama-chat-andyrdt/k64 s0@all                       n= 1200 rel=1.063 cos=0.029 gain=0.442 precision=0.185 coverage=0.041
+sae_llama-chat-andyrdt/k256 _artifact@H                  n=  811 precision=0.153 coverage=0.070
+sae_llama-chat-andyrdt/k256 _artifact@P_A                n=  203 precision=0.021 coverage=0.017
+sae_llama-chat-andyrdt/k256 _artifact@P_B                n=  186 precision=0.045 coverage=0.032
+sae_llama-chat-andyrdt/k256 _artifact@all                n= 1200 precision=0.111 coverage=0.058
+sae_llama-chat-andyrdt/k256 s0@H                         n=  811 rel=1.195 cos=0.076 gain=0.737 precision=0.153 coverage=0.070
+sae_llama-chat-andyrdt/k256 s0@P_A                       n=  203 rel=1.458 cos=0.014 gain=1.063 precision=0.021 coverage=0.017
+sae_llama-chat-andyrdt/k256 s0@P_B                       n=  186 rel=1.441 cos=0.020 gain=1.058 precision=0.045 coverage=0.032
+sae_llama-chat-andyrdt/k256 s0@all                       n= 1200 rel=1.261 cos=0.046 gain=0.827 precision=0.111 coverage=0.058

@@ -1,0 +1,9 @@
+[start] gpu2: organizer/benchmark_runner/reference_baseline.sh qwen3-8b noop 24 decision 0 development 0
+[start] gpu3: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b noop 20 decision 0 development 0
+[done rc=0] gpu3: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b noop 20 decision 0 development 0
+[start] gpu3: organizer/benchmark_runner/reference_baseline.sh qwen3-8b random 24 decision 0 development 0
+[done rc=0] gpu2: organizer/benchmark_runner/reference_baseline.sh qwen3-8b noop 24 decision 0 development 0
+[start] gpu2: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b random 20 decision 0 development 0
+[done rc=0] gpu2: organizer/benchmark_runner/reference_baseline.sh llama3.1-8b random 20 decision 0 development 0
+[done rc=0] gpu3: organizer/benchmark_runner/reference_baseline.sh qwen3-8b random 24 decision 0 development 0
+ALL DONE

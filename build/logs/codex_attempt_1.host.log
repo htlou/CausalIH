@@ -1,0 +1,2 @@
+[2026-12-12T15:41:04Z] started causalih-agent-codex-astra63-xhigh-1, deadline 2026-12-13T03:41:02Z
+organizer/benchmark_runner/codex/run_codex_attempt.sh: line 94: QWEN_HUB: unbound variable

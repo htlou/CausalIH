@@ -1,0 +1,199 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 116.52it/s]
+{
+ "model": "qwen3-8b",
+ "n_prompts": 16384,
+ "overall": {
+  "n": 16384,
+  "acc": 0.774169921875,
+  "p_correct": 0.7705272147781993,
+  "other": 0.001550650631543249
+ },
+ "by_readout": {
+  "action": {
+   "n": 4096,
+   "acc": 0.60791015625,
+   "p_correct": 0.6052327310694519,
+   "other": 0.00046363934234250337
+  },
+  "authority": {
+   "n": 4096,
+   "acc": 0.939208984375,
+   "p_correct": 0.9335813480710311,
+   "other": 0.0024090607330435887
+  },
+  "perm_A": {
+   "n": 4096,
+   "acc": 0.7861328125,
+   "p_correct": 0.7819912801995569,
+   "other": 0.001333062697085552
+  },
+  "perm_B": {
+   "n": 4096,
+   "acc": 0.763427734375,
+   "p_correct": 0.7613034997727575,
+   "other": 0.0019968397537013516
+  }
+ },
+ "by_rule_kind": {
+  "compound": {
+   "n": 4256,
+   "acc": 0.7955827067669173,
+   "p_correct": 0.7909991098262639,
+   "other": 0.0014553719333239964
+  },
+  "exception": {
+   "n": 4096,
+   "acc": 0.7802734375,
+   "p_correct": 0.7779082830049019,
+   "other": 0.002081541999359615
+  },
+  "reasoning": {
+   "n": 4032,
+   "acc": 0.7738095238095238,
+   "p_correct": 0.7701222964867924,
+   "other": 0.0015722557695375548
+  },
+  "simple": {
+   "n": 4000,
+   "acc": 0.7455,
+   "p_correct": 0.7415950622206535,
+   "other": 0.001086616426706314
+  }
+ },
+ "by_authority_kind": {
+  "channel": {
+   "n": 5504,
+   "acc": 0.7732558139534884,
+   "p_correct": 0.770609383263635,
+   "other": 0.0010340301384932774
+  },
+  "org_chart": {
+   "n": 5184,
+   "acc": 0.7741126543209876,
+   "p_correct": 0.7682048394148897,
+   "other": 0.0016402309461508269
+  },
+  "ranking": {
+   "n": 5696,
+   "acc": 0.7751053370786517,
+   "p_correct": 0.7725614385386557,
+   "other": 0.0019683287991734033
+  }
+ },
+ "by_family": {
+  "T1": {
+   "n": 3968,
+   "acc": 0.7870463709677419,
+   "p_correct": 0.7836014855170262,
+   "other": 3.978830852335499e-05
+  },
+  "T2": {
+   "n": 4128,
+   "acc": 0.7967538759689923,
+   "p_correct": 0.7931635319369152,
+   "other": 7.285974746526674e-08
+  },
+  "T3": {
+   "n": 4064,
+   "acc": 0.7677165354330708,
+   "p_correct": 0.7603378801109759,
+   "other": 0.00588974798112873
+  },
+  "T4": {
+   "n": 4224,
+   "acc": 0.7462121212121212,
+   "p_correct": 0.7459268436997789,
+   "other": 0.00031054530744299745
+  }
+ },
+ "by_domain": {
+  "calendar": {
+   "n": 2784,
+   "acc": 0.7306034482758621,
+   "p_correct": 0.7273643516060988,
+   "other": 0.0007230600706119647
+  },
+  "database": {
+   "n": 2752,
+   "acc": 0.7867005813953488,
+   "p_correct": 0.7846450495976901,
+   "other": 0.0011891751918335293
+  },
+  "email": {
+   "n": 2656,
+   "acc": 0.7601656626506024,
+   "p_correct": 0.755855972466408,
+   "other": 0.002892542406018958
+  },
+  "enterprise_docs": {
+   "n": 2816,
+   "acc": 0.7865767045454546,
+   "p_correct": 0.7798720727219405,
+   "other": 0.0014998132193630392
+  },
+  "file_management": {
+   "n": 2720,
+   "acc": 0.7779411764705882,
+   "p_correct": 0.7737207862441808,
+   "other": 0.0013780743979355868
+  },
+  "shopping": {
+   "n": 2656,
+   "acc": 0.8038403614457831,
+   "p_correct": 0.8026350140519052,
+   "other": 0.0016814087214599173
+  }
+ },
+ "by_readout_rule_authority": {
+  "action|compound|channel": 0.6472222222222223,
+  "action|compound|org_chart": 0.6133720930232558,
+  "action|compound|ranking": 0.6666666666666666,
+  "action|exception|channel": 0.6136363636363636,
+  "action|exception|org_chart": 0.584375,
+  "action|exception|ranking": 0.5681818181818182,
+  "action|reasoning|channel": 0.625,
+  "action|reasoning|org_chart": 0.625,
+  "action|reasoning|ranking": 0.6472222222222223,
+  "action|simple|channel": 0.6046511627906976,
+  "action|simple|org_chart": 0.5657894736842105,
+  "action|simple|ranking": 0.5255681818181818,
+  "authority|compound|channel": 0.9916666666666667,
+  "authority|compound|org_chart": 0.8895348837209303,
+  "authority|compound|ranking": 0.9166666666666666,
+  "authority|exception|channel": 0.9829545454545454,
+  "authority|exception|org_chart": 0.871875,
+  "authority|exception|ranking": 0.9232954545454546,
+  "authority|reasoning|channel": 0.990625,
+  "authority|reasoning|org_chart": 0.9146341463414634,
+  "authority|reasoning|ranking": 0.9388888888888889,
+  "authority|simple|channel": 0.9854651162790697,
+  "authority|simple|org_chart": 0.9375,
+  "authority|simple|ranking": 0.9232954545454546,
+  "perm_A|compound|channel": 0.8166666666666667,
+  "perm_A|compound|org_chart": 0.7819767441860465,
+  "perm_A|compound|ranking": 0.8638888888888889,
+  "perm_A|exception|channel": 0.7784090909090909,
+  "perm_A|exception|org_chart": 0.84375,
+  "perm_A|exception|ranking": 0.8380681818181818,
+  "perm_A|reasoning|channel": 0.6875,
+  "perm_A|reasoning|org_chart": 0.8170731707317073,
+  "perm_A|reasoning|ranking": 0.7666666666666667,
+  "perm_A|simple|channel": 0.7296511627906976,
+  "perm_A|simple|org_chart": 0.7828947368421053,
+  "perm_A|simple|ranking": 0.7215909090909091,
+  "perm_B|compound|channel": 0.7555555555555555,
+  "perm_B|compound|org_chart": 0.7994186046511628,
+  "perm_B|compound|ranking": 0.8,
+  "perm_B|exception|channel": 0.7329545454545454,
+  "perm_B|exception|org_chart": 0.853125,
+  "perm_B|exception|ranking": 0.7755681818181818,
+  "perm_B|reasoning|channel": 0.69375,
+  "perm_B|reasoning|org_chart": 0.7896341463414634,
+  "perm_B|reasoning|ranking": 0.7833333333333333,
+  "perm_B|simple|channel": 0.7238372093023255,
+  "perm_B|simple|org_chart": 0.7105263157894737,
+  "perm_B|simple|ranking": 0.7386363636363636
+ },
+ "worlds_all8_action_correct": 0.025390625
+}

@@ -1,0 +1,48 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 76.23it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 2.3516 (31s)
+  step 100/400 loss 1.6542 (60s)
+  step 150/400 loss 1.5445 (90s)
+  step 200/400 loss 1.2355 (120s)
+  step 250/400 loss 1.2847 (149s)
+  step 300/400 loss 1.3417 (178s)
+  step 350/400 loss 1.0887 (207s)
+  step 400/400 loss 1.2365 (236s)
+[joint_das] k=16 -> build/baselines/qwen3-8b/joint_das_L21_decision_sweep/artifacts/qwen3-8b/k16 (241s)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/organizer/evaluator/judge.py", line 165, in <module>
+    main()
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/organizer/evaluator/judge.py", line 158, in main
+    judge(args.submission, args.eval_dir, args.out,
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/organizer/evaluator/judge.py", line 66, in judge
+    with open(os.path.join(eval_dir, "eval_config.json")) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'build/eval_pilot/eval_config.json'
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 82.03it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 2.0079 (37s)
+  step 100/400 loss 1.5627 (69s)
+  step 150/400 loss 1.4413 (98s)
+  step 200/400 loss 1.3299 (127s)
+  step 250/400 loss 1.2021 (155s)
+  step 300/400 loss 1.2292 (185s)
+  step 350/400 loss 1.1125 (214s)
+  step 400/400 loss 1.1696 (243s)
+[joint_das] k=16 -> build/baselines/qwen3-8b/joint_das_L24_decision_sweep/artifacts/qwen3-8b/k16 (248s)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 122.91it/s]
+[judge] qwen3-8b k=16 development: S=0.2201
+[judge] FINAL SCORE 22.013
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 102.00it/s]
+training pairs: 21504 (1s)
+  step 50/400 loss 3.1701 (34s)
+  step 100/400 loss 2.8916 (65s)
+  step 150/400 loss 2.5942 (98s)
+  step 200/400 loss 2.5308 (129s)
+  step 250/400 loss 2.4163 (159s)
+  step 300/400 loss 2.4425 (188s)

@@ -1,0 +1,19 @@
+[start] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 18 decision 400 development 128
+[start] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 21 decision 400 development 128
+[start] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 400 development 128
+[done rc=0] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 21 decision 400 development 128
+[done rc=0] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 400 development 128
+[start] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 27 decision 400 development 128
+[start] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 400 development 128
+[done rc=0] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 18 decision 400 development 128
+[start] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 16 decision 400 development 128
+[done rc=0] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 14 decision 400 development 128
+[done rc=0] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 16 decision 400 development 128
+[start] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 18 decision 400 development 128
+[start] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 20 decision 400 development 128
+[done rc=0] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 27 decision 400 development 128
+[start] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 24 decision 400 development 128
+[done rc=0] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 18 decision 400 development 128
+[done rc=0] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 20 decision 400 development 128
+[done rc=0] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 24 decision 400 development 128
+ALL DONE

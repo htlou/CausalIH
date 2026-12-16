@@ -1,0 +1,20 @@
+{
+ "method": "noop",
+ "model": "qwen3-8b",
+ "layer": 24,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 0.0
+  },
+  "16": {
+   "seconds": 0.1
+  },
+  "64": {
+   "seconds": 0.1
+  },
+  "256": {
+   "seconds": 0.1
+  }
+ }
+}

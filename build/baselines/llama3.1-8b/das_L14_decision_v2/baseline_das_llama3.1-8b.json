@@ -1,0 +1,20 @@
+{
+ "method": "das",
+ "model": "llama3.1-8b",
+ "layer": 14,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 930.2
+  },
+  "16": {
+   "seconds": 945.3
+  },
+  "64": {
+   "seconds": 976.9
+  },
+  "256": {
+   "seconds": 1176.1
+  }
+ }
+}

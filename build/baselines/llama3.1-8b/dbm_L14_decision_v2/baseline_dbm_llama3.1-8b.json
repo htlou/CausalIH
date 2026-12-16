@@ -1,0 +1,20 @@
+{
+ "method": "dbm",
+ "model": "llama3.1-8b",
+ "layer": 14,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 891.2
+  },
+  "16": {
+   "seconds": 887.3
+  },
+  "64": {
+   "seconds": 887.8
+  },
+  "256": {
+   "seconds": 886.8
+  }
+ }
+}

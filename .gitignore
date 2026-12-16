@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Agent attempts: method.md, prompts, grader records and logs are kept.
+# Credentials, workspaces and codec tensors stay local.
+attempts/*/codex_home/
+attempts/*/workspace/
+attempts/_invalid-*/
+attempts/*/submission_*/artifacts/
+
+# Build outputs that are superseded, vendored or large.
+build/codex_ctx/
+build/pilot/
+build/*_v0/
+build/bounds_v1_loose/
+build/logs/*.lock
+build/baselines/*/*_v0*/
+build/baselines/*/*_v1*/
+build/baselines/*/*_loose*/
+
+# Baseline codec tensors: only the joint DAS reference artifacts are versioned.
+build/baselines/*/*/artifacts/
+!build/baselines/*/joint_das_L*_decision_v2/artifacts/

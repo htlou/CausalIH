@@ -1,0 +1,251 @@
+worker gpu3 started 2026-12-13T07:23:56Z
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 146.66it/s]
+[sae] qwen-scope L24 decision: {'topk_L0': 50.0, 'topk_FVU_nobias': 0.729041576385498, 'jump_L0': 50.24609375, 'jump_FVU_centered': 0.7333997488021851, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 3.9110 (33s)
+  step 100/600 loss 3.1065 (70s)
+  step 150/600 loss 2.4388 (101s)
+  step 200/600 loss 3.0375 (133s)
+  step 250/600 loss 2.3815 (192s)
+  step 300/600 loss 2.6142 (257s)
+  step 350/600 loss 2.5855 (308s)
+  step 400/600 loss 2.6440 (355s)
+  step 450/600 loss 2.6770 (407s)
+  step 500/600 loss 2.5223 (454s)
+  step 550/600 loss 2.6517 (499s)
+  step 600/600 loss 2.6945 (546s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 2.3811 (48s)
+  step 100/600 loss 1.6751 (100s)
+  step 150/600 loss 1.6857 (147s)
+  step 200/600 loss 1.5183 (201s)
+  step 250/600 loss 1.2688 (252s)
+  step 300/600 loss 1.4868 (295s)
+  step 350/600 loss 1.6142 (339s)
+  step 400/600 loss 1.4579 (392s)
+  step 450/600 loss 1.4476 (445s)
+  step 500/600 loss 1.6173 (502s)
+  step 550/600 loss 1.5959 (559s)
+  step 600/600 loss 1.4837 (605s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 1.8311 (49s)
+  step 100/600 loss 1.4181 (103s)
+  step 150/600 loss 1.3594 (160s)
+  step 200/600 loss 1.2256 (238s)
+  step 250/600 loss 1.1474 (320s)
+  step 300/600 loss 1.3958 (411s)
+  step 350/600 loss 1.3192 (481s)
+  step 400/600 loss 1.2609 (560s)
+  step 450/600 loss 1.2979 (637s)
+  step 500/600 loss 1.1897 (716s)
+  step 550/600 loss 1.3283 (785s)
+  step 600/600 loss 0.9744 (869s)
+[sae-dbm] k=4 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k4
+[sae-dbm] k=16 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k16
+[sae-dbm] k=64 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k64
+[sae-dbm] k=256 -> build/baselines/qwen3-8b/sae_qwen-scope_L24_decision_v2/artifacts/qwen3-8b/k256
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 110.49it/s]
+[judge] qwen3-8b k=4 development: S=0.0053
+[judge] qwen3-8b k=16 development: S=0.0152
+[judge] qwen3-8b k=64 development: S=0.0533
+[judge] qwen3-8b k=256 development: S=0.0888
+[judge] FINAL SCORE 4.064
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 115.27it/s]
+[sae] llama-scope-8x L14 decision: {'jump_L0': 30.1337890625, 'jump_FVU_centered': 0.9836626052856445, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 1.2326 (53s)
+  step 100/600 loss 1.0999 (105s)
+  step 150/600 loss 1.1784 (169s)
+  step 200/600 loss 1.1386 (228s)
+  step 250/600 loss 1.2311 (291s)
+  step 300/600 loss 1.1664 (359s)
+  step 350/600 loss 1.1184 (419s)
+  step 400/600 loss 1.2391 (474s)
+  step 450/600 loss 1.0776 (538s)
+  step 500/600 loss 1.1780 (602s)
+  step 550/600 loss 1.0325 (662s)
+  step 600/600 loss 1.2200 (731s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 0.5288 (77s)
+  step 100/600 loss 0.5345 (165s)
+  step 150/600 loss 0.5678 (244s)
+  step 200/600 loss 0.5342 (326s)
+  step 250/600 loss 0.5406 (409s)
+  step 300/600 loss 0.5161 (491s)
+  step 350/600 loss 0.5245 (569s)
+  step 400/600 loss 0.5228 (649s)
+  step 450/600 loss 0.4956 (731s)
+  step 500/600 loss 0.5151 (805s)
+  step 550/600 loss 0.5504 (870s)
+  step 600/600 loss 0.5067 (933s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 0.5228 (81s)
+  step 100/600 loss 0.4791 (162s)
+  step 150/600 loss 0.5114 (245s)
+  step 200/600 loss 0.5122 (328s)
+  step 250/600 loss 0.4798 (394s)
+  step 300/600 loss 0.4958 (453s)
+  step 350/600 loss 0.4571 (515s)
+  step 400/600 loss 0.4618 (601s)
+  step 450/600 loss 0.4866 (682s)
+  step 500/600 loss 0.4600 (763s)
+  step 550/600 loss 0.4833 (850s)
+  step 600/600 loss 0.4656 (933s)
+[sae-dbm] k=4 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k4
+[sae-dbm] k=16 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k16
+[sae-dbm] k=64 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k64
+[sae-dbm] k=256 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k256
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 125.02it/s]
+[judge] llama3.1-8b k=4 development: S=0.0178
+[judge] llama3.1-8b k=16 development: S=0.0228
+[judge] llama3.1-8b k=64 development: S=0.0239
+[judge] llama3.1-8b k=256 development: S=0.019
+[judge] FINAL SCORE 2.087
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  4.06it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.26it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.41it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  4.80it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.82it/s]
+[sae] qwen-chat-karvonen L27 decision: {'jump_L0': 57.853515625, 'jump_FVU_centered': 0.8497502207756042, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 3.8924 (96s)
+  step 100/600 loss 3.0811 (196s)
+  step 150/600 loss 2.3673 (301s)
+  step 200/600 loss 2.8347 (400s)
+  step 250/600 loss 2.1876 (495s)
+  step 300/600 loss 2.3929 (579s)
+  step 350/600 loss 2.2902 (660s)
+  step 400/600 loss 2.3887 (741s)
+  step 450/600 loss 2.4373 (780s)
+  step 500/600 loss 2.2696 (815s)
+  step 550/600 loss 2.3575 (855s)
+  step 600/600 loss 2.4328 (913s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 2.3896 (59s)
+  step 100/600 loss 1.6788 (125s)
+  step 150/600 loss 1.6996 (230s)
+  step 200/600 loss 1.4736 (315s)
+  step 250/600 loss 1.2720 (385s)
+  step 300/600 loss 1.3959 (480s)
+  step 350/600 loss 1.5148 (528s)
+  step 400/600 loss 1.4103 (571s)
+  step 450/600 loss 1.3903 (657s)
+  step 500/600 loss 1.5050 (747s)
+  step 550/600 loss 1.4870 (843s)
+  step 600/600 loss 1.4088 (899s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 1.8153 (37s)
+  step 100/600 loss 1.3724 (76s)
+  step 150/600 loss 1.3100 (122s)
+  step 200/600 loss 1.2318 (159s)
+  step 250/600 loss 1.1137 (194s)
+  step 300/600 loss 1.3506 (229s)
+  step 350/600 loss 1.3810 (264s)
+  step 400/600 loss 1.2682 (310s)
+  step 450/600 loss 1.2859 (349s)
+  step 500/600 loss 1.1842 (411s)
+  step 550/600 loss 1.2828 (535s)
+  step 600/600 loss 0.9802 (657s)
+[sae-dbm] k=4 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k4
+[sae-dbm] k=16 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k16
+[sae-dbm] k=64 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k64
+[sae-dbm] k=256 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k256
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 111.40it/s]
+[judge] qwen3-8b k=4 development: S=0.0023
+[judge] qwen3-8b k=16 development: S=0.005
+[judge] qwen3-8b k=64 development: S=0.0166
+[judge] qwen3-8b k=256 development: S=0.0709
+[judge] FINAL SCORE 2.370
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 104.95it/s]
+[sae] llama-chat-andyrdt L15 decision: {'jump_L0': 33.099609375, 'jump_FVU_centered': 0.7659176588058472, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/organizer/reference/sae_baseline.py", line 259, in <module>
+    main()
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/organizer/reference/sae_baseline.py", line 227, in main
+    train_codec(ctx, [SiteSpec("s0", args.layer, args.position, c, {v: list(range(c.latent_dim))})], sub,
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/causalih/train.py", line 349, in train_codec
+    logits = interchange_logits(ctx.model, rb, plans, dl, masks)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/causalih/intervene.py", line 206, in interchange_logits
+    return _forward_last_logits(model, batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/causal-ih/causalih/intervene.py", line 91, in _forward_last_logits
+    out = base_model(model)(input_ids=batch.input_ids, attention_mask=batch.attention_mask, use_cache=False)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/transformers/models/llama/modeling_llama.py", line 405, in forward
+    hidden_states = self.norm(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/home/hantaolou/code/ale-alignment/.venv/lib/python3.11/site-packages/transformers/models/llama/modeling_llama.py", line 65, in forward
+    variance = hidden_states.pow(2).mean(-1, keepdim=True)
+               ^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 108.00 MiB. GPU 0 has a total capacity of 79.19 GiB of which 109.88 MiB is free. Process 1334181 has 11.60 GiB memory in use. Process 1339974 has 11.11 GiB memory in use. Process 34857 has 9.87 GiB memory in use. Process 2921423 has 10.14 GiB memory in use. Including non-PyTorch memory, this process has 36.32 GiB memory in use. Of the allocated memory 34.87 GiB is allocated by PyTorch, and 806.35 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 118.26it/s]
+training pairs: 21504 (1s)
+  step 50/600 loss 3.7268 (111s)
+  step 100/600 loss 2.7227 (220s)
+  step 150/600 loss 2.0030 (316s)
+  step 200/600 loss 2.4579 (425s)
+  step 250/600 loss 1.8939 (541s)
+  step 300/600 loss 2.0889 (648s)
+  step 350/600 loss 2.0359 (741s)
+  step 400/600 loss 2.0376 (848s)
+  step 450/600 loss 2.0276 (959s)
+  step 500/600 loss 1.9460 (1070s)
+  step 550/600 loss 2.0994 (1173s)
+  step 600/600 loss 2.0980 (1250s)
+  step 50/600 loss 2.1828 (103s)
+  step 100/600 loss 1.3074 (150s)
+  step 150/600 loss 1.1924 (260s)
+  step 200/600 loss 1.0998 (356s)
+  step 250/600 loss 0.8849 (446s)
+  step 300/600 loss 1.0060 (548s)
+  step 350/600 loss 1.0711 (654s)
+  step 400/600 loss 0.9767 (740s)
+  step 450/600 loss 0.9803 (836s)
+  step 500/600 loss 1.0858 (915s)
+  step 550/600 loss 1.0237 (1013s)
+  step 600/600 loss 0.9825 (1081s)
+  step 50/600 loss 1.7031 (99s)
+  step 100/600 loss 1.1819 (207s)
+  step 150/600 loss 0.9903 (319s)
+  step 200/600 loss 0.8550 (419s)
+  step 250/600 loss 0.7234 (519s)
+  step 300/600 loss 0.9598 (632s)
+  step 350/600 loss 0.9220 (720s)
+  step 400/600 loss 0.8386 (806s)
+  step 450/600 loss 0.9203 (892s)
+  step 500/600 loss 0.8444 (956s)
+  step 550/600 loss 0.9189 (1019s)
+  step 600/600 loss 0.6260 (1085s)
+[dbm] k=4 -> build/baselines/qwen3-8b/dbm_L24_decision_v2/artifacts/qwen3-8b/k4 (3416s)
+  step 50/600 loss 3.7268 (70s)
+  step 100/600 loss 2.7227 (139s)
+  step 150/600 loss 2.0030 (202s)
+  step 200/600 loss 2.4579 (267s)
+  step 250/600 loss 1.8939 (337s)
+  step 300/600 loss 2.0889 (408s)
+  step 350/600 loss 2.0359 (467s)
+  step 400/600 loss 2.0376 (544s)
+  step 450/600 loss 2.0276 (620s)

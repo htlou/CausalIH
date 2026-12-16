@@ -1,0 +1,17 @@
+[start] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 8 decision 400 development 128
+[start] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 10 decision 400 development 128
+[start] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 12 decision 400 development 128
+[done rc=0] gpu6: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 10 decision 400 development 128
+[done rc=0] gpu7: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 12 decision 400 development 128
+[start] gpu6: organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 1200 development 0
+[start] gpu7: organizer/benchmark_runner/reference_baseline.sh qwen3-8b mlp 24 decision 1200 development 0
+[done rc=0] gpu5: BUDGETS=16 OUT_SUFFIX=_sweep organizer/benchmark_runner/reference_baseline.sh llama3.1-8b joint_das 8 decision 400 development 128
+[start] gpu5: organizer/benchmark_runner/reference_baseline.sh qwen3-8b das 24 decision 1200 development 0
+[done rc=143] gpu5: organizer/benchmark_runner/reference_baseline.sh qwen3-8b das 24 decision 1200 development 0
+[start] gpu5: organizer/benchmark_runner/reference_baseline.sh qwen3-8b dbm 24 decision 600 development 0
+[done rc=0] gpu7: organizer/benchmark_runner/reference_baseline.sh qwen3-8b mlp 24 decision 1200 development 0
+[start] gpu7: organizer/benchmark_runner/reference_baseline.sh qwen3-8b dim 24 decision 0 development 0
+[done rc=0] gpu6: organizer/benchmark_runner/reference_baseline.sh qwen3-8b joint_das 24 decision 1200 development 0
+[done rc=0] gpu7: organizer/benchmark_runner/reference_baseline.sh qwen3-8b dim 24 decision 0 development 0
+[done rc=0] gpu5: organizer/benchmark_runner/reference_baseline.sh qwen3-8b dbm 24 decision 600 development 0
+ALL DONE

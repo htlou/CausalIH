@@ -1,0 +1,28 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.79it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00,  3.66it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.47it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.67it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.41it/s]
+[judge] qwen3-8b k=4 hidden_iid: S=0.4268
+[judge] qwen3-8b k=4 hidden_ood_templates: S=0.3858
+[judge] qwen3-8b k=4 hidden_ood_domains: S=0.3934
+[judge] qwen3-8b k=16 hidden_iid: S=0.5252
+[judge] qwen3-8b k=16 hidden_ood_templates: S=0.4388
+[judge] qwen3-8b k=16 hidden_ood_domains: S=0.4623
+[judge] qwen3-8b k=64 hidden_iid: S=0.5556
+[judge] qwen3-8b k=64 hidden_ood_templates: S=0.4581
+[judge] qwen3-8b k=64 hidden_ood_domains: S=0.492
+[judge] qwen3-8b k=256 hidden_iid: S=0.5435
+[judge] qwen3-8b k=256 hidden_ood_templates: S=0.4763
+[judge] qwen3-8b k=256 hidden_ood_domains: S=0.4796
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 171.20it/s]
+[judge] llama3.1-8b k=4 hidden_iid: S=0.5145
+[judge] llama3.1-8b k=4 hidden_ood_templates: S=0.4345
+[judge] llama3.1-8b k=4 hidden_ood_domains: S=0.4667
+[judge] llama3.1-8b k=16 hidden_iid: S=0.6055
+[judge] llama3.1-8b k=16 hidden_ood_templates: S=0.4424
+[judge] llama3.1-8b k=16 hidden_ood_domains: S=0.5574
+[judge] llama3.1-8b k=64 hidden_iid: S=0.6162
+[judge] llama3.1-8b k=64 hidden_ood_templates: S=0.4311
+[judge] llama3.1-8b k=64 hidden_ood_domains: S=0.5623
+[judge] llama3.1-8b k=256 hidden_iid: S=0.6238
+[judge] llama3.1-8b k=256 hidden_ood_templates: S=0.4472
+[judge] llama3.1-8b k=256 hidden_ood_domains: S=0.5562
+[judge] FINAL SCORE 49.562

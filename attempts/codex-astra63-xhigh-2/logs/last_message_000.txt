@@ -1,0 +1,16 @@
+Completed the submission in `/workspace/submission`. All eight artifacts passed validation, and the official local evaluator reproduced every reported development score exactly.
+
+**Development score: 55.58 / 100**
+
+| Model | k=4 | k=16 | k=64 | k=256 |
+|---|---:|---:|---:|---:|
+| Qwen3-8B | 0.454 | 0.551 | 0.580 | 0.563 |
+| Llama-3.1-8B | 0.496 | 0.581 | 0.610 | 0.612 |
+
+The strongest finding was a coordinated, pre-question authority representation. Nonlinear encoders improved fidelity on familiar templates, but their advantage weakened on held-out templates. Permission transfer remained substantially less reliable.
+
+[method.md](./submission/method.md) documents the experiments, negative results, selection decisions, and limitations. One optional refinement sweep was skipped because its activation cache was unavailable.
+
+The hidden evaluation remains pending.
+
+FINAL

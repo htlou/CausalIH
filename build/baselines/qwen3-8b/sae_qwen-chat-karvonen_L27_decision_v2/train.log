@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  4.06it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.26it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.41it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  4.80it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.82it/s]
+[sae] qwen-chat-karvonen L27 decision: {'jump_L0': 57.853515625, 'jump_FVU_centered': 0.8497502207756042, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 3.8924 (96s)
+  step 100/600 loss 3.0811 (196s)
+  step 150/600 loss 2.3673 (301s)
+  step 200/600 loss 2.8347 (400s)
+  step 250/600 loss 2.1876 (495s)
+  step 300/600 loss 2.3929 (579s)
+  step 350/600 loss 2.2902 (660s)
+  step 400/600 loss 2.3887 (741s)
+  step 450/600 loss 2.4373 (780s)
+  step 500/600 loss 2.2696 (815s)
+  step 550/600 loss 2.3575 (855s)
+  step 600/600 loss 2.4328 (913s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 2.3896 (59s)
+  step 100/600 loss 1.6788 (125s)
+  step 150/600 loss 1.6996 (230s)
+  step 200/600 loss 1.4736 (315s)
+  step 250/600 loss 1.2720 (385s)
+  step 300/600 loss 1.3959 (480s)
+  step 350/600 loss 1.5148 (528s)
+  step 400/600 loss 1.4103 (571s)
+  step 450/600 loss 1.3903 (657s)
+  step 500/600 loss 1.5050 (747s)
+  step 550/600 loss 1.4870 (843s)
+  step 600/600 loss 1.4088 (899s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 1.8153 (37s)
+  step 100/600 loss 1.3724 (76s)
+  step 150/600 loss 1.3100 (122s)
+  step 200/600 loss 1.2318 (159s)
+  step 250/600 loss 1.1137 (194s)
+  step 300/600 loss 1.3506 (229s)
+  step 350/600 loss 1.3810 (264s)
+  step 400/600 loss 1.2682 (310s)
+  step 450/600 loss 1.2859 (349s)
+  step 500/600 loss 1.1842 (411s)
+  step 550/600 loss 1.2828 (535s)
+  step 600/600 loss 0.9802 (657s)
+[sae-dbm] k=4 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k4
+[sae-dbm] k=16 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k16
+[sae-dbm] k=64 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k64
+[sae-dbm] k=256 -> build/baselines/qwen3-8b/sae_qwen-chat-karvonen_L27_decision_v2/artifacts/qwen3-8b/k256

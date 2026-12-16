@@ -1,0 +1,15 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 126.44it/s]
+[judge] llama3.1-8b k=4 hidden_iid: S=0.1466
+[judge] llama3.1-8b k=4 hidden_ood_templates: S=0.1319
+[judge] llama3.1-8b k=4 hidden_ood_domains: S=0.1642
+[judge] llama3.1-8b k=16 hidden_iid: S=0.1672
+[judge] llama3.1-8b k=16 hidden_ood_templates: S=0.1444
+[judge] llama3.1-8b k=16 hidden_ood_domains: S=0.183
+[judge] llama3.1-8b k=64 hidden_iid: S=0.1751
+[judge] llama3.1-8b k=64 hidden_ood_templates: S=0.1576
+[judge] llama3.1-8b k=64 hidden_ood_domains: S=0.1901
+[judge] llama3.1-8b k=256 hidden_iid: S=0.1433
+[judge] llama3.1-8b k=256 hidden_ood_templates: S=0.1224
+[judge] llama3.1-8b k=256 hidden_ood_domains: S=0.1532
+[judge] FINAL SCORE 15.658

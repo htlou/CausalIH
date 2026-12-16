@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 116.47it/s]
+qwen3-8b 21504 Counter({'keep': 9890, 'change': 7891, 'same': 3070, 'ambiguous': 619, 'invalid': 34})
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 103.27it/s]
+llama3.1-8b 21504 Counter({'keep': 8990, 'change': 5914, 'ambiguous': 3445, 'same': 3060, 'invalid': 95})

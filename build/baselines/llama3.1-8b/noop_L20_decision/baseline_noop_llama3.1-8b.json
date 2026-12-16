@@ -1,0 +1,20 @@
+{
+ "method": "noop",
+ "model": "llama3.1-8b",
+ "layer": 20,
+ "position": "decision",
+ "budgets": {
+  "4": {
+   "seconds": 0.0
+  },
+  "16": {
+   "seconds": 0.1
+  },
+  "64": {
+   "seconds": 0.1
+  },
+  "256": {
+   "seconds": 0.0
+  }
+ }
+}

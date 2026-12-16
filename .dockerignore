@@ -1,0 +1,9 @@
+build/
+dist/public/
+tests/
+submission_example/
+.pytest_cache/
+**/__pycache__/
+organizer/generators/
+organizer/hidden_templates/
+PILOT_REPORT.md

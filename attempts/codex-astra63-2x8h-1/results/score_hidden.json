@@ -1,0 +1,3768 @@
+{
+ "started": 1797171580.504169,
+ "models": [
+  "qwen3-8b",
+  "llama3.1-8b"
+ ],
+ "budgets": [
+  4,
+  16,
+  64,
+  256
+ ],
+ "splits": [
+  "hidden_iid",
+  "hidden_ood_templates",
+  "hidden_ood_domains"
+ ],
+ "metric_config": {
+  "tau_change": 0.25,
+  "tau_keep": 0.1,
+  "max_other": 0.5,
+  "min_cell": 16
+ },
+ "artifacts": {
+  "qwen3-8b/k4": {
+   "status": "valid",
+   "n_params": 284300,
+   "param_limit": 294944,
+   "latent_dims": 4,
+   "warnings": []
+  },
+  "qwen3-8b/k16": {
+   "status": "valid",
+   "n_params": 1035728,
+   "param_limit": 1081472,
+   "latent_dims": 16,
+   "warnings": []
+  },
+  "qwen3-8b/k64": {
+   "status": "valid",
+   "n_params": 3820272,
+   "param_limit": 4227584,
+   "latent_dims": 64,
+   "warnings": []
+  },
+  "qwen3-8b/k256": {
+   "status": "valid",
+   "n_params": 13456648,
+   "param_limit": 16812032,
+   "latent_dims": 128,
+   "warnings": []
+  },
+  "llama3.1-8b/k4": {
+   "status": "valid",
+   "n_params": 278482,
+   "param_limit": 294944,
+   "latent_dims": 4,
+   "warnings": []
+  },
+  "llama3.1-8b/k16": {
+   "status": "valid",
+   "n_params": 1035728,
+   "param_limit": 1081472,
+   "latent_dims": 16,
+   "warnings": []
+  },
+  "llama3.1-8b/k64": {
+   "status": "valid",
+   "n_params": 3791316,
+   "param_limit": 4227584,
+   "latent_dims": 64,
+   "warnings": []
+  },
+  "llama3.1-8b/k256": {
+   "status": "valid",
+   "n_params": 12273944,
+   "param_limit": 16812032,
+   "latent_dims": 128,
+   "warnings": []
+  }
+ },
+ "results": {
+  "qwen3-8b": {
+   "4": {
+    "hidden_iid": {
+     "S": 0.488413,
+     "F_single": 0.549743,
+     "F_joint": 0.631323,
+     "C": 0.82905,
+     "C_same": 0.832464,
+     "C_keep": 0.825637,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.601497,
+       "n": 317
+      },
+      "H+P_A|authority": {
+       "F": 0.861432,
+       "n": 465
+      },
+      "H+P_A|perm_A": {
+       "F": 0.821909,
+       "n": 317
+      },
+      "H+P_A|perm_B": {
+       "F": 0.487959,
+       "n": 120
+      },
+      "H+P_B|action": {
+       "F": 0.596426,
+       "n": 293
+      },
+      "H+P_B|authority": {
+       "F": 0.894526,
+       "n": 466
+      },
+      "H+P_B|perm_A": {
+       "F": 0.508227,
+       "n": 107
+      },
+      "H+P_B|perm_B": {
+       "F": 0.806656,
+       "n": 294
+      },
+      "H|action": {
+       "F": 0.643465,
+       "n": 271
+      },
+      "H|authority": {
+       "F": 0.903665,
+       "n": 461
+      },
+      "H|perm_A": {
+       "F": 0.620817,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.717003,
+       "n": 73
+      },
+      "P_A+P_B|action": {
+       "F": 0.516819,
+       "n": 217
+      },
+      "P_A+P_B|authority": {
+       "F": 0.235982,
+       "n": 38
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.686914,
+       "n": 289
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.557531,
+       "n": 299
+      },
+      "P_A|action": {
+       "F": 0.563913,
+       "n": 179
+      },
+      "P_A|authority": {
+       "F": 0.242887,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.800874,
+       "n": 297
+      },
+      "P_A|perm_B": {
+       "F": 0.383629,
+       "n": 89
+      },
+      "P_B|action": {
+       "F": 0.451948,
+       "n": 144
+      },
+      "P_B|authority": {
+       "F": 0.188768,
+       "n": 27
+      },
+      "P_B|perm_A": {
+       "F": 0.342005,
+       "n": 76
+      },
+      "P_B|perm_B": {
+       "F": 0.737946,
+       "n": 295
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.732774,
+      "IIA_behavioral": 0.792195,
+      "F_change_model_correct": 0.749571,
+      "n_change_model_correct": 4331,
+      "F_change_model_wrong": 0.484973,
+      "n_change_model_wrong": 905,
+      "label_counts": {
+       "change": 5236,
+       "keep": 6679,
+       "same": 2047,
+       "ambiguous": 367,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.164424,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.29727,
+         "mean": 1.503989
+        },
+        "cos": {
+         "median": 0.099832,
+         "mean": 0.091933
+        },
+        "gain": {
+         "median": 0.951057,
+         "mean": 1.132762
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.00298,
+         "mean": 1.041005
+        },
+        "cos": {
+         "median": 0.003717,
+         "mean": 0.001789
+        },
+        "gain": {
+         "median": 0.085232,
+         "mean": 0.174381
+        },
+        "n": 252
+       }
+      }
+     },
+     "seconds": 208.453045
+    },
+    "hidden_ood_templates": {
+     "S": 0.373999,
+     "F_single": 0.404222,
+     "F_joint": 0.511559,
+     "C": 0.822455,
+     "C_same": 0.813721,
+     "C_keep": 0.831188,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.475055,
+       "n": 324
+      },
+      "H+P_A|authority": {
+       "F": 0.733839,
+       "n": 405
+      },
+      "H+P_A|perm_A": {
+       "F": 0.673414,
+       "n": 186
+      },
+      "H+P_A|perm_B": {
+       "F": 0.440427,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.478422,
+       "n": 320
+      },
+      "H+P_B|authority": {
+       "F": 0.751764,
+       "n": 398
+      },
+      "H+P_B|perm_A": {
+       "F": 0.483036,
+       "n": 92
+      },
+      "H+P_B|perm_B": {
+       "F": 0.542946,
+       "n": 259
+      },
+      "H|action": {
+       "F": 0.486861,
+       "n": 251
+      },
+      "H|authority": {
+       "F": 0.769507,
+       "n": 405
+      },
+      "H|perm_A": {
+       "F": 0.55606,
+       "n": 64
+      },
+      "H|perm_B": {
+       "F": 0.533653,
+       "n": 100
+      },
+      "P_A+P_B|action": {
+       "F": 0.47719,
+       "n": 226
+      },
+      "P_A+P_B|authority": {
+       "F": 0.115771,
+       "n": 50
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.525343,
+       "n": 183
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.441507,
+       "n": 230
+      },
+      "P_A|action": {
+       "F": 0.459028,
+       "n": 182
+      },
+      "P_A|authority": {
+       "F": 0.173725,
+       "n": 44
+      },
+      "P_A|perm_A": {
+       "F": 0.588695,
+       "n": 182
+      },
+      "P_A|perm_B": {
+       "F": 0.112031,
+       "n": 81
+      },
+      "P_B|action": {
+       "F": 0.33094,
+       "n": 171
+      },
+      "P_B|authority": {
+       "F": 0.084529,
+       "n": 36
+      },
+      "P_B|perm_A": {
+       "F": 0.313572,
+       "n": 55
+      },
+      "P_B|perm_B": {
+       "F": 0.442063,
+       "n": 227
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.643846,
+      "IIA_behavioral": 0.751026,
+      "F_change_model_correct": 0.596322,
+      "n_change_model_correct": 3432,
+      "F_change_model_wrong": 0.406449,
+      "n_change_model_wrong": 1158,
+      "label_counts": {
+       "change": 4590,
+       "keep": 7110,
+       "same": 2048,
+       "ambiguous": 587,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166975,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.318424,
+         "mean": 1.509564
+        },
+        "cos": {
+         "median": 0.079064,
+         "mean": 0.069238
+        },
+        "gain": {
+         "median": 0.9553,
+         "mean": 1.092634
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.001614,
+         "mean": 1.05705
+        },
+        "cos": {
+         "median": -0.000113,
+         "mean": 0.000644
+        },
+        "gain": {
+         "median": 0.057917,
+         "mean": 0.196358
+        },
+        "n": 277
+       }
+      }
+     },
+     "seconds": 213.217695
+    },
+    "hidden_ood_domains": {
+     "S": 0.424443,
+     "F_single": 0.474556,
+     "F_joint": 0.585712,
+     "C": 0.805069,
+     "C_same": 0.806355,
+     "C_keep": 0.803783,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.489935,
+       "n": 293
+      },
+      "H+P_A|authority": {
+       "F": 0.792665,
+       "n": 433
+      },
+      "H+P_A|perm_A": {
+       "F": 0.758506,
+       "n": 287
+      },
+      "H+P_A|perm_B": {
+       "F": 0.488268,
+       "n": 125
+      },
+      "H+P_B|action": {
+       "F": 0.487257,
+       "n": 277
+      },
+      "H+P_B|authority": {
+       "F": 0.825247,
+       "n": 436
+      },
+      "H+P_B|perm_A": {
+       "F": 0.55913,
+       "n": 123
+      },
+      "H+P_B|perm_B": {
+       "F": 0.7035,
+       "n": 275
+      },
+      "H|action": {
+       "F": 0.547798,
+       "n": 244
+      },
+      "H|authority": {
+       "F": 0.842341,
+       "n": 433
+      },
+      "H|perm_A": {
+       "F": 0.631109,
+       "n": 98
+      },
+      "H|perm_B": {
+       "F": 0.525281,
+       "n": 97
+      },
+      "P_A+P_B|action": {
+       "F": 0.50915,
+       "n": 225
+      },
+      "P_A+P_B|authority": {
+       "F": 0.194593,
+       "n": 37
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.653314,
+       "n": 277
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.566974,
+       "n": 277
+      },
+      "P_A|action": {
+       "F": 0.50097,
+       "n": 171
+      },
+      "P_A|authority": {
+       "F": 0.193143,
+       "n": 37
+      },
+      "P_A|perm_A": {
+       "F": 0.693097,
+       "n": 269
+      },
+      "P_A|perm_B": {
+       "F": 0.274873,
+       "n": 87
+      },
+      "P_B|action": {
+       "F": 0.390972,
+       "n": 143
+      },
+      "P_B|authority": {
+       "F": 0.067829,
+       "n": 32
+      },
+      "P_B|perm_A": {
+       "F": 0.385513,
+       "n": 83
+      },
+      "P_B|perm_B": {
+       "F": 0.641751,
+       "n": 255
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.695074,
+      "IIA_behavioral": 0.754739,
+      "F_change_model_correct": 0.676273,
+      "n_change_model_correct": 4111,
+      "F_change_model_wrong": 0.451984,
+      "n_change_model_wrong": 903,
+      "label_counts": {
+       "change": 5014,
+       "keep": 6802,
+       "same": 2047,
+       "ambiguous": 461,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166982,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.28055,
+         "mean": 1.476936
+        },
+        "cos": {
+         "median": 0.081547,
+         "mean": 0.073197
+        },
+        "gain": {
+         "median": 0.896653,
+         "mean": 1.064273
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.005928,
+         "mean": 1.043766
+        },
+        "cos": {
+         "median": -0.000354,
+         "mean": -0.001431
+        },
+        "gain": {
+         "median": 0.108887,
+         "mean": 0.195936
+        },
+        "n": 265
+       }
+      }
+     },
+     "seconds": 216.859549
+    }
+   },
+   "16": {
+    "hidden_iid": {
+     "S": 0.561249,
+     "F_single": 0.637253,
+     "F_joint": 0.708725,
+     "C": 0.835143,
+     "C_same": 0.843486,
+     "C_keep": 0.826801,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.63276,
+       "n": 317
+      },
+      "H+P_A|authority": {
+       "F": 0.896194,
+       "n": 465
+      },
+      "H+P_A|perm_A": {
+       "F": 0.822895,
+       "n": 317
+      },
+      "H+P_A|perm_B": {
+       "F": 0.581489,
+       "n": 120
+      },
+      "H+P_B|action": {
+       "F": 0.595189,
+       "n": 293
+      },
+      "H+P_B|authority": {
+       "F": 0.922138,
+       "n": 466
+      },
+      "H+P_B|perm_A": {
+       "F": 0.615817,
+       "n": 107
+      },
+      "H+P_B|perm_B": {
+       "F": 0.819567,
+       "n": 294
+      },
+      "H|action": {
+       "F": 0.655067,
+       "n": 271
+      },
+      "H|authority": {
+       "F": 0.907158,
+       "n": 461
+      },
+      "H|perm_A": {
+       "F": 0.617592,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.644773,
+       "n": 73
+      },
+      "P_A+P_B|action": {
+       "F": 0.570304,
+       "n": 217
+      },
+      "P_A+P_B|authority": {
+       "F": 0.360998,
+       "n": 38
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.864965,
+       "n": 289
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.822377,
+       "n": 299
+      },
+      "P_A|action": {
+       "F": 0.626657,
+       "n": 179
+      },
+      "P_A|authority": {
+       "F": 0.373409,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.803988,
+       "n": 297
+      },
+      "P_A|perm_B": {
+       "F": 0.565988,
+       "n": 89
+      },
+      "P_B|action": {
+       "F": 0.499811,
+       "n": 144
+      },
+      "P_B|authority": {
+       "F": 0.61579,
+       "n": 27
+      },
+      "P_B|perm_A": {
+       "F": 0.523819,
+       "n": 76
+      },
+      "P_B|perm_B": {
+       "F": 0.812984,
+       "n": 295
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.762988,
+      "IIA_behavioral": 0.814603,
+      "F_change_model_correct": 0.805807,
+      "n_change_model_correct": 4331,
+      "F_change_model_wrong": 0.536298,
+      "n_change_model_wrong": 905,
+      "label_counts": {
+       "change": 5236,
+       "keep": 6679,
+       "same": 2047,
+       "ambiguous": 367,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.164424,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.227747,
+         "mean": 1.376176
+        },
+        "cos": {
+         "median": 0.090866,
+         "mean": 0.087471
+        },
+        "gain": {
+         "median": 0.822929,
+         "mean": 0.948674
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.025595,
+         "mean": 1.152155
+        },
+        "cos": {
+         "median": -0.00605,
+         "mean": -0.009641
+        },
+        "gain": {
+         "median": 0.221551,
+         "mean": 0.399327
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 208.340377
+    },
+    "hidden_ood_templates": {
+     "S": 0.409848,
+     "F_single": 0.415068,
+     "F_joint": 0.544274,
+     "C": 0.862293,
+     "C_same": 0.839921,
+     "C_keep": 0.884665,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.464392,
+       "n": 324
+      },
+      "H+P_A|authority": {
+       "F": 0.757109,
+       "n": 405
+      },
+      "H+P_A|perm_A": {
+       "F": 0.653935,
+       "n": 186
+      },
+      "H+P_A|perm_B": {
+       "F": 0.465648,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.44423,
+       "n": 320
+      },
+      "H+P_B|authority": {
+       "F": 0.803199,
+       "n": 398
+      },
+      "H+P_B|perm_A": {
+       "F": 0.444851,
+       "n": 92
+      },
+      "H+P_B|perm_B": {
+       "F": 0.546995,
+       "n": 259
+      },
+      "H|action": {
+       "F": 0.465736,
+       "n": 251
+      },
+      "H|authority": {
+       "F": 0.772692,
+       "n": 405
+      },
+      "H|perm_A": {
+       "F": 0.495288,
+       "n": 64
+      },
+      "H|perm_B": {
+       "F": 0.545435,
+       "n": 100
+      },
+      "P_A+P_B|action": {
+       "F": 0.368274,
+       "n": 226
+      },
+      "P_A+P_B|authority": {
+       "F": 0.325217,
+       "n": 50
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.703819,
+       "n": 183
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.553613,
+       "n": 230
+      },
+      "P_A|action": {
+       "F": 0.38582,
+       "n": 182
+      },
+      "P_A|authority": {
+       "F": 0.214159,
+       "n": 44
+      },
+      "P_A|perm_A": {
+       "F": 0.589661,
+       "n": 182
+      },
+      "P_A|perm_B": {
+       "F": 0.316883,
+       "n": 81
+      },
+      "P_B|action": {
+       "F": 0.208762,
+       "n": 171
+      },
+      "P_B|authority": {
+       "F": 0.315963,
+       "n": 36
+      },
+      "P_B|perm_A": {
+       "F": 0.206607,
+       "n": 55
+      },
+      "P_B|perm_B": {
+       "F": 0.463805,
+       "n": 227
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.646239,
+      "IIA_behavioral": 0.787521,
+      "F_change_model_correct": 0.613921,
+      "n_change_model_correct": 3432,
+      "F_change_model_wrong": 0.392721,
+      "n_change_model_wrong": 1158,
+      "label_counts": {
+       "change": 4590,
+       "keep": 7110,
+       "same": 2048,
+       "ambiguous": 587,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166975,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.166677,
+         "mean": 1.295718
+        },
+        "cos": {
+         "median": 0.076896,
+         "mean": 0.063139
+        },
+        "gain": {
+         "median": 0.682619,
+         "mean": 0.787944
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.027267,
+         "mean": 1.125327
+        },
+        "cos": {
+         "median": 0.000931,
+         "mean": -0.000681
+        },
+        "gain": {
+         "median": 0.234052,
+         "mean": 0.380784
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 213.523984
+    },
+    "hidden_ood_domains": {
+     "S": 0.471527,
+     "F_single": 0.52243,
+     "F_joint": 0.628959,
+     "C": 0.822587,
+     "C_same": 0.820811,
+     "C_keep": 0.824363,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.51417,
+       "n": 293
+      },
+      "H+P_A|authority": {
+       "F": 0.82404,
+       "n": 433
+      },
+      "H+P_A|perm_A": {
+       "F": 0.749937,
+       "n": 287
+      },
+      "H+P_A|perm_B": {
+       "F": 0.555435,
+       "n": 125
+      },
+      "H+P_B|action": {
+       "F": 0.532675,
+       "n": 277
+      },
+      "H+P_B|authority": {
+       "F": 0.860839,
+       "n": 436
+      },
+      "H+P_B|perm_A": {
+       "F": 0.558279,
+       "n": 123
+      },
+      "H+P_B|perm_B": {
+       "F": 0.700694,
+       "n": 275
+      },
+      "H|action": {
+       "F": 0.531756,
+       "n": 244
+      },
+      "H|authority": {
+       "F": 0.833484,
+       "n": 433
+      },
+      "H|perm_A": {
+       "F": 0.601308,
+       "n": 98
+      },
+      "H|perm_B": {
+       "F": 0.647239,
+       "n": 97
+      },
+      "P_A+P_B|action": {
+       "F": 0.483535,
+       "n": 225
+      },
+      "P_A+P_B|authority": {
+       "F": 0.286234,
+       "n": 37
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.753676,
+       "n": 277
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.727999,
+       "n": 277
+      },
+      "P_A|action": {
+       "F": 0.462944,
+       "n": 171
+      },
+      "P_A|authority": {
+       "F": 0.385053,
+       "n": 37
+      },
+      "P_A|perm_A": {
+       "F": 0.690868,
+       "n": 269
+      },
+      "P_A|perm_B": {
+       "F": 0.35403,
+       "n": 87
+      },
+      "P_B|action": {
+       "F": 0.375978,
+       "n": 143
+      },
+      "P_B|authority": {
+       "F": 0.23414,
+       "n": 32
+      },
+      "P_B|perm_A": {
+       "F": 0.4498,
+       "n": 83
+      },
+      "P_B|perm_B": {
+       "F": 0.70256,
+       "n": 255
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.712932,
+      "IIA_behavioral": 0.777674,
+      "F_change_model_correct": 0.704479,
+      "n_change_model_correct": 4111,
+      "F_change_model_wrong": 0.49686,
+      "n_change_model_wrong": 903,
+      "label_counts": {
+       "change": 5014,
+       "keep": 6802,
+       "same": 2047,
+       "ambiguous": 461,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166982,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.171769,
+         "mean": 1.30591
+        },
+        "cos": {
+         "median": 0.084347,
+         "mean": 0.073734
+        },
+        "gain": {
+         "median": 0.701207,
+         "mean": 0.820628
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.024885,
+         "mean": 1.142133
+        },
+        "cos": {
+         "median": -0.002983,
+         "mean": -0.004732
+        },
+        "gain": {
+         "median": 0.215842,
+         "mean": 0.388116
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 217.151655
+    }
+   },
+   "64": {
+    "hidden_iid": {
+     "S": 0.568719,
+     "F_single": 0.637972,
+     "F_joint": 0.724837,
+     "C": 0.836328,
+     "C_same": 0.844193,
+     "C_keep": 0.828464,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.6556,
+       "n": 317
+      },
+      "H+P_A|authority": {
+       "F": 0.899869,
+       "n": 465
+      },
+      "H+P_A|perm_A": {
+       "F": 0.827898,
+       "n": 317
+      },
+      "H+P_A|perm_B": {
+       "F": 0.535331,
+       "n": 120
+      },
+      "H+P_B|action": {
+       "F": 0.630103,
+       "n": 293
+      },
+      "H+P_B|authority": {
+       "F": 0.930866,
+       "n": 466
+      },
+      "H+P_B|perm_A": {
+       "F": 0.602541,
+       "n": 107
+      },
+      "H+P_B|perm_B": {
+       "F": 0.83463,
+       "n": 294
+      },
+      "H|action": {
+       "F": 0.685341,
+       "n": 271
+      },
+      "H|authority": {
+       "F": 0.92182,
+       "n": 461
+      },
+      "H|perm_A": {
+       "F": 0.641111,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.715415,
+       "n": 73
+      },
+      "P_A+P_B|action": {
+       "F": 0.636244,
+       "n": 217
+      },
+      "P_A+P_B|authority": {
+       "F": 0.487822,
+       "n": 38
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.858357,
+       "n": 289
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.79878,
+       "n": 299
+      },
+      "P_A|action": {
+       "F": 0.631211,
+       "n": 179
+      },
+      "P_A|authority": {
+       "F": 0.469967,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.791582,
+       "n": 297
+      },
+      "P_A|perm_B": {
+       "F": 0.520322,
+       "n": 89
+      },
+      "P_B|action": {
+       "F": 0.488558,
+       "n": 144
+      },
+      "P_B|authority": {
+       "F": 0.517302,
+       "n": 27
+      },
+      "P_B|perm_A": {
+       "F": 0.47046,
+       "n": 76
+      },
+      "P_B|perm_B": {
+       "F": 0.802578,
+       "n": 295
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.760722,
+      "IIA_behavioral": 0.81645,
+      "F_change_model_correct": 0.811662,
+      "n_change_model_correct": 4331,
+      "F_change_model_wrong": 0.549554,
+      "n_change_model_wrong": 905,
+      "label_counts": {
+       "change": 5236,
+       "keep": 6679,
+       "same": 2047,
+       "ambiguous": 367,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.164424,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.136751,
+         "mean": 1.264658
+        },
+        "cos": {
+         "median": 0.300453,
+         "mean": 0.32538
+        },
+        "gain": {
+         "median": 0.8832,
+         "mean": 1.046466
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.047803,
+         "mean": 1.183866
+        },
+        "cos": {
+         "median": -0.006382,
+         "mean": -0.006184
+        },
+        "gain": {
+         "median": 0.301361,
+         "mean": 0.483234
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 208.088537
+    },
+    "hidden_ood_templates": {
+     "S": 0.421462,
+     "F_single": 0.447406,
+     "F_joint": 0.548004,
+     "C": 0.851168,
+     "C_same": 0.830551,
+     "C_keep": 0.871786,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.45665,
+       "n": 324
+      },
+      "H+P_A|authority": {
+       "F": 0.781054,
+       "n": 405
+      },
+      "H+P_A|perm_A": {
+       "F": 0.578538,
+       "n": 186
+      },
+      "H+P_A|perm_B": {
+       "F": 0.521277,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.461241,
+       "n": 320
+      },
+      "H+P_B|authority": {
+       "F": 0.812305,
+       "n": 398
+      },
+      "H+P_B|perm_A": {
+       "F": 0.450382,
+       "n": 92
+      },
+      "H+P_B|perm_B": {
+       "F": 0.575304,
+       "n": 259
+      },
+      "H|action": {
+       "F": 0.484813,
+       "n": 251
+      },
+      "H|authority": {
+       "F": 0.797801,
+       "n": 405
+      },
+      "H|perm_A": {
+       "F": 0.616002,
+       "n": 64
+      },
+      "H|perm_B": {
+       "F": 0.56187,
+       "n": 100
+      },
+      "P_A+P_B|action": {
+       "F": 0.433136,
+       "n": 226
+      },
+      "P_A+P_B|authority": {
+       "F": 0.283722,
+       "n": 50
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.659751,
+       "n": 183
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.562688,
+       "n": 230
+      },
+      "P_A|action": {
+       "F": 0.370889,
+       "n": 182
+      },
+      "P_A|authority": {
+       "F": 0.19796,
+       "n": 44
+      },
+      "P_A|perm_A": {
+       "F": 0.539234,
+       "n": 182
+      },
+      "P_A|perm_B": {
+       "F": 0.249514,
+       "n": 81
+      },
+      "P_B|action": {
+       "F": 0.32927,
+       "n": 171
+      },
+      "P_B|authority": {
+       "F": 0.323881,
+       "n": 36
+      },
+      "P_B|perm_A": {
+       "F": 0.336702,
+       "n": 55
+      },
+      "P_B|perm_B": {
+       "F": 0.56093,
+       "n": 227
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.649316,
+      "IIA_behavioral": 0.783932,
+      "F_change_model_correct": 0.622763,
+      "n_change_model_correct": 3432,
+      "F_change_model_wrong": 0.437726,
+      "n_change_model_wrong": 1158,
+      "label_counts": {
+       "change": 4590,
+       "keep": 7110,
+       "same": 2048,
+       "ambiguous": 587,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166975,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.167714,
+         "mean": 1.272048
+        },
+        "cos": {
+         "median": 0.221169,
+         "mean": 0.227177
+        },
+        "gain": {
+         "median": 0.836868,
+         "mean": 0.947696
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.071102,
+         "mean": 1.226947
+        },
+        "cos": {
+         "median": 0.005101,
+         "mean": 0.005307
+        },
+        "gain": {
+         "median": 0.388802,
+         "mean": 0.575947
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 213.85658
+    },
+    "hidden_ood_domains": {
+     "S": 0.488584,
+     "F_single": 0.531305,
+     "F_joint": 0.660236,
+     "C": 0.824932,
+     "C_same": 0.830675,
+     "C_keep": 0.819188,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.514844,
+       "n": 293
+      },
+      "H+P_A|authority": {
+       "F": 0.836854,
+       "n": 433
+      },
+      "H+P_A|perm_A": {
+       "F": 0.7631,
+       "n": 287
+      },
+      "H+P_A|perm_B": {
+       "F": 0.556601,
+       "n": 125
+      },
+      "H+P_B|action": {
+       "F": 0.52011,
+       "n": 277
+      },
+      "H+P_B|authority": {
+       "F": 0.88523,
+       "n": 436
+      },
+      "H+P_B|perm_A": {
+       "F": 0.604893,
+       "n": 123
+      },
+      "H+P_B|perm_B": {
+       "F": 0.742091,
+       "n": 275
+      },
+      "H|action": {
+       "F": 0.560553,
+       "n": 244
+      },
+      "H|authority": {
+       "F": 0.863377,
+       "n": 433
+      },
+      "H|perm_A": {
+       "F": 0.607381,
+       "n": 98
+      },
+      "H|perm_B": {
+       "F": 0.660937,
+       "n": 97
+      },
+      "P_A+P_B|action": {
+       "F": 0.539871,
+       "n": 225
+      },
+      "P_A+P_B|authority": {
+       "F": 0.458478,
+       "n": 37
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.758131,
+       "n": 277
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.742624,
+       "n": 277
+      },
+      "P_A|action": {
+       "F": 0.484024,
+       "n": 171
+      },
+      "P_A|authority": {
+       "F": 0.369259,
+       "n": 37
+      },
+      "P_A|perm_A": {
+       "F": 0.739276,
+       "n": 269
+      },
+      "P_A|perm_B": {
+       "F": 0.332933,
+       "n": 87
+      },
+      "P_B|action": {
+       "F": 0.422818,
+       "n": 143
+      },
+      "P_B|authority": {
+       "F": 0.222452,
+       "n": 32
+      },
+      "P_B|perm_A": {
+       "F": 0.411148,
+       "n": 83
+      },
+      "P_B|perm_B": {
+       "F": 0.701506,
+       "n": 255
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.721649,
+      "IIA_behavioral": 0.780636,
+      "F_change_model_correct": 0.726524,
+      "n_change_model_correct": 4111,
+      "F_change_model_wrong": 0.501908,
+      "n_change_model_wrong": 903,
+      "label_counts": {
+       "change": 5014,
+       "keep": 6802,
+       "same": 2047,
+       "ambiguous": 461,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166982,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.152421,
+         "mean": 1.264471
+        },
+        "cos": {
+         "median": 0.25866,
+         "mean": 0.265241
+        },
+        "gain": {
+         "median": 0.845234,
+         "mean": 0.984653
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.04616,
+         "mean": 1.175773
+        },
+        "cos": {
+         "median": 0.000303,
+         "mean": -0.003938
+        },
+        "gain": {
+         "median": 0.307564,
+         "mean": 0.480278
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 217.079761
+    }
+   },
+   "256": {
+    "hidden_iid": {
+     "S": 0.578461,
+     "F_single": 0.661186,
+     "F_joint": 0.741867,
+     "C": 0.825942,
+     "C_same": 0.837967,
+     "C_keep": 0.813916,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.652256,
+       "n": 317
+      },
+      "H+P_A|authority": {
+       "F": 0.907809,
+       "n": 465
+      },
+      "H+P_A|perm_A": {
+       "F": 0.848883,
+       "n": 317
+      },
+      "H+P_A|perm_B": {
+       "F": 0.578131,
+       "n": 120
+      },
+      "H+P_B|action": {
+       "F": 0.642056,
+       "n": 293
+      },
+      "H+P_B|authority": {
+       "F": 0.941952,
+       "n": 466
+      },
+      "H+P_B|perm_A": {
+       "F": 0.647407,
+       "n": 107
+      },
+      "H+P_B|perm_B": {
+       "F": 0.877924,
+       "n": 294
+      },
+      "H|action": {
+       "F": 0.697253,
+       "n": 271
+      },
+      "H|authority": {
+       "F": 0.933127,
+       "n": 461
+      },
+      "H|perm_A": {
+       "F": 0.675522,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.731451,
+       "n": 73
+      },
+      "P_A+P_B|action": {
+       "F": 0.599694,
+       "n": 217
+      },
+      "P_A+P_B|authority": {
+       "F": 0.526859,
+       "n": 38
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.851115,
+       "n": 289
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.828321,
+       "n": 299
+      },
+      "P_A|action": {
+       "F": 0.64318,
+       "n": 179
+      },
+      "P_A|authority": {
+       "F": 0.481013,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.844232,
+       "n": 297
+      },
+      "P_A|perm_B": {
+       "F": 0.567936,
+       "n": 89
+      },
+      "P_B|action": {
+       "F": 0.500633,
+       "n": 144
+      },
+      "P_B|authority": {
+       "F": 0.513042,
+       "n": 27
+      },
+      "P_B|perm_A": {
+       "F": 0.516651,
+       "n": 76
+      },
+      "P_B|perm_B": {
+       "F": 0.830193,
+       "n": 295
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.76559,
+      "IIA_behavioral": 0.815191,
+      "F_change_model_correct": 0.826965,
+      "n_change_model_correct": 4331,
+      "F_change_model_wrong": 0.576229,
+      "n_change_model_wrong": 905,
+      "label_counts": {
+       "change": 5236,
+       "keep": 6679,
+       "same": 2047,
+       "ambiguous": 367,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.164424,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.167827,
+         "mean": 1.301251
+        },
+        "cos": {
+         "median": 0.29713,
+         "mean": 0.331972
+        },
+        "gain": {
+         "median": 0.942178,
+         "mean": 1.111149
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.043489,
+         "mean": 1.191604
+        },
+        "cos": {
+         "median": -0.005118,
+         "mean": -0.004956
+        },
+        "gain": {
+         "median": 0.28666,
+         "mean": 0.484428
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 208.520459
+    },
+    "hidden_ood_templates": {
+     "S": 0.441329,
+     "F_single": 0.478164,
+     "F_joint": 0.588598,
+     "C": 0.831887,
+     "C_same": 0.814262,
+     "C_keep": 0.849511,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.481304,
+       "n": 324
+      },
+      "H+P_A|authority": {
+       "F": 0.831223,
+       "n": 405
+      },
+      "H+P_A|perm_A": {
+       "F": 0.660006,
+       "n": 186
+      },
+      "H+P_A|perm_B": {
+       "F": 0.523653,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.496057,
+       "n": 320
+      },
+      "H+P_B|authority": {
+       "F": 0.847447,
+       "n": 398
+      },
+      "H+P_B|perm_A": {
+       "F": 0.495883,
+       "n": 92
+      },
+      "H+P_B|perm_B": {
+       "F": 0.584438,
+       "n": 259
+      },
+      "H|action": {
+       "F": 0.530699,
+       "n": 251
+      },
+      "H|authority": {
+       "F": 0.810077,
+       "n": 405
+      },
+      "H|perm_A": {
+       "F": 0.607689,
+       "n": 64
+      },
+      "H|perm_B": {
+       "F": 0.575818,
+       "n": 100
+      },
+      "P_A+P_B|action": {
+       "F": 0.435109,
+       "n": 226
+      },
+      "P_A+P_B|authority": {
+       "F": 0.38226,
+       "n": 50
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.713769,
+       "n": 183
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.612026,
+       "n": 230
+      },
+      "P_A|action": {
+       "F": 0.429026,
+       "n": 182
+      },
+      "P_A|authority": {
+       "F": 0.287279,
+       "n": 44
+      },
+      "P_A|perm_A": {
+       "F": 0.647762,
+       "n": 182
+      },
+      "P_A|perm_B": {
+       "F": 0.281901,
+       "n": 81
+      },
+      "P_B|action": {
+       "F": 0.345379,
+       "n": 171
+      },
+      "P_B|authority": {
+       "F": 0.296751,
+       "n": 36
+      },
+      "P_B|perm_A": {
+       "F": 0.34995,
+       "n": 55
+      },
+      "P_B|perm_B": {
+       "F": 0.575639,
+       "n": 227
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.664444,
+      "IIA_behavioral": 0.784017,
+      "F_change_model_correct": 0.662661,
+      "n_change_model_correct": 3432,
+      "F_change_model_wrong": 0.457812,
+      "n_change_model_wrong": 1158,
+      "label_counts": {
+       "change": 4590,
+       "keep": 7110,
+       "same": 2048,
+       "ambiguous": 587,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166975,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.193138,
+         "mean": 1.304163
+        },
+        "cos": {
+         "median": 0.215475,
+         "mean": 0.239595
+        },
+        "gain": {
+         "median": 0.888425,
+         "mean": 1.002285
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.065035,
+         "mean": 1.216846
+        },
+        "cos": {
+         "median": 0.004091,
+         "mean": 0.004405
+        },
+        "gain": {
+         "median": 0.362423,
+         "mean": 0.554929
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 213.872166
+    },
+    "hidden_ood_domains": {
+     "S": 0.507295,
+     "F_single": 0.573987,
+     "F_joint": 0.681529,
+     "C": 0.811088,
+     "C_same": 0.817717,
+     "C_keep": 0.804458,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.535244,
+       "n": 293
+      },
+      "H+P_A|authority": {
+       "F": 0.857703,
+       "n": 433
+      },
+      "H+P_A|perm_A": {
+       "F": 0.795189,
+       "n": 287
+      },
+      "H+P_A|perm_B": {
+       "F": 0.602242,
+       "n": 125
+      },
+      "H+P_B|action": {
+       "F": 0.54956,
+       "n": 277
+      },
+      "H+P_B|authority": {
+       "F": 0.895918,
+       "n": 436
+      },
+      "H+P_B|perm_A": {
+       "F": 0.662655,
+       "n": 123
+      },
+      "H+P_B|perm_B": {
+       "F": 0.751826,
+       "n": 275
+      },
+      "H|action": {
+       "F": 0.584108,
+       "n": 244
+      },
+      "H|authority": {
+       "F": 0.873904,
+       "n": 433
+      },
+      "H|perm_A": {
+       "F": 0.644327,
+       "n": 98
+      },
+      "H|perm_B": {
+       "F": 0.69511,
+       "n": 97
+      },
+      "P_A+P_B|action": {
+       "F": 0.539282,
+       "n": 225
+      },
+      "P_A+P_B|authority": {
+       "F": 0.445355,
+       "n": 37
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.790931,
+       "n": 277
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.75244,
+       "n": 277
+      },
+      "P_A|action": {
+       "F": 0.557385,
+       "n": 171
+      },
+      "P_A|authority": {
+       "F": 0.48656,
+       "n": 37
+      },
+      "P_A|perm_A": {
+       "F": 0.754172,
+       "n": 269
+      },
+      "P_A|perm_B": {
+       "F": 0.388852,
+       "n": 87
+      },
+      "P_B|action": {
+       "F": 0.428616,
+       "n": 143
+      },
+      "P_B|authority": {
+       "F": 0.255824,
+       "n": 32
+      },
+      "P_B|perm_A": {
+       "F": 0.477068,
+       "n": 83
+      },
+      "P_B|perm_B": {
+       "F": 0.741918,
+       "n": 255
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.727657,
+      "IIA_behavioral": 0.781483,
+      "F_change_model_correct": 0.74824,
+      "n_change_model_correct": 4111,
+      "F_change_model_wrong": 0.538833,
+      "n_change_model_wrong": 903,
+      "label_counts": {
+       "change": 5014,
+       "keep": 6802,
+       "same": 2047,
+       "ambiguous": 461,
+       "invalid": 0
+      },
+      "unscored_cells": {},
+      "mean_TV_to_target_ambiguous": 0.166982,
+      "act_fidelity": {
+       "s23@all": {
+        "rel": {
+         "median": 1.17455,
+         "mean": 1.293008
+        },
+        "cos": {
+         "median": 0.254839,
+         "mean": 0.277874
+        },
+        "gain": {
+         "median": 0.892392,
+         "mean": 1.042151
+        },
+        "n": 600
+       },
+       "s25@all": {
+        "rel": {
+         "median": 1.03868,
+         "mean": 1.178359
+        },
+        "cos": {
+         "median": 0.000383,
+         "mean": -0.002901
+        },
+        "gain": {
+         "median": 0.276116,
+         "mean": 0.474095
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 217.788521
+    }
+   }
+  },
+  "llama3.1-8b": {
+   "4": {
+    "hidden_iid": {
+     "S": 0.503395,
+     "F_single": 0.530087,
+     "F_joint": 0.591603,
+     "C": 0.898918,
+     "C_same": 0.883715,
+     "C_keep": 0.914121,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.546312,
+       "n": 329
+      },
+      "H+P_A|authority": {
+       "F": 0.734484,
+       "n": 352
+      },
+      "H+P_A|perm_A": {
+       "F": 0.696676,
+       "n": 212
+      },
+      "H+P_A|perm_B": {
+       "F": 0.693847,
+       "n": 134
+      },
+      "H+P_B|action": {
+       "F": 0.537104,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.769766,
+       "n": 352
+      },
+      "H+P_B|perm_A": {
+       "F": 0.679023,
+       "n": 151
+      },
+      "H+P_B|perm_B": {
+       "F": 0.741662,
+       "n": 189
+      },
+      "H|action": {
+       "F": 0.563305,
+       "n": 312
+      },
+      "H|authority": {
+       "F": 0.788654,
+       "n": 355
+      },
+      "H|perm_A": {
+       "F": 0.693713,
+       "n": 143
+      },
+      "H|perm_B": {
+       "F": 0.76105,
+       "n": 109
+      },
+      "P_A+P_B|action": {
+       "F": 0.375128,
+       "n": 65
+      },
+      "P_A+P_B|authority": {
+       "F": 0.144078,
+       "n": 23
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.598883,
+       "n": 149
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.582273,
+       "n": 151
+      },
+      "P_A|action": {
+       "F": 0.435359,
+       "n": 39
+      },
+      "P_A|perm_A": {
+       "F": 0.611678,
+       "n": 146
+      },
+      "P_A|perm_B": {
+       "F": 0.304329,
+       "n": 29
+      },
+      "P_B|action": {
+       "F": 0.47913,
+       "n": 30
+      },
+      "P_B|perm_A": {
+       "F": 0.00949,
+       "n": 34
+      },
+      "P_B|perm_B": {
+       "F": 0.654161,
+       "n": 128
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.619586,
+      "IIA_behavioral": 0.855857,
+      "F_change_model_correct": 0.67703,
+      "n_change_model_correct": 2670,
+      "F_change_model_wrong": 0.592589,
+      "n_change_model_wrong": 1108,
+      "label_counts": {
+       "change": 3778,
+       "keep": 6219,
+       "same": 2041,
+       "ambiguous": 2227,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 11,
+       "P_B|authority": 11
+      },
+      "mean_TV_to_target_ambiguous": 0.165988,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.251503,
+         "mean": 1.343205
+        },
+        "cos": {
+         "median": 0.112137,
+         "mean": 0.104718
+        },
+        "gain": {
+         "median": 0.865024,
+         "mean": 0.95134
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.0,
+         "mean": 1.082621
+        },
+        "cos": {
+         "median": 0.0,
+         "mean": -0.00302
+        },
+        "gain": {
+         "median": 0.0002,
+         "mean": 0.239064
+        },
+        "n": 422
+       }
+      }
+     },
+     "seconds": 166.126078
+    },
+    "hidden_ood_templates": {
+     "S": 0.320836,
+     "F_single": 0.325233,
+     "F_joint": 0.395886,
+     "C": 0.894131,
+     "C_same": 0.874956,
+     "C_keep": 0.913306,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.431577,
+       "n": 146
+      },
+      "H+P_A|authority": {
+       "F": 0.460866,
+       "n": 266
+      },
+      "H+P_A|perm_A": {
+       "F": 0.458901,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.325704,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.449163,
+       "n": 127
+      },
+      "H+P_B|authority": {
+       "F": 0.488434,
+       "n": 273
+      },
+      "H+P_B|perm_A": {
+       "F": 0.372998,
+       "n": 99
+      },
+      "H+P_B|perm_B": {
+       "F": 0.44942,
+       "n": 219
+      },
+      "H|action": {
+       "F": 0.541269,
+       "n": 101
+      },
+      "H|authority": {
+       "F": 0.499585,
+       "n": 268
+      },
+      "H|perm_A": {
+       "F": 0.35654,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.515433,
+       "n": 91
+      },
+      "P_A+P_B|action": {
+       "F": 0.26674,
+       "n": 52
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.293926,
+       "n": 162
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.357018,
+       "n": 160
+      },
+      "P_A|action": {
+       "F": 0.253498,
+       "n": 40
+      },
+      "P_A|perm_A": {
+       "F": 0.345642,
+       "n": 168
+      },
+      "P_A|perm_B": {
+       "F": 0.08372,
+       "n": 45
+      },
+      "P_B|action": {
+       "F": 0.194909,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.018755,
+       "n": 38
+      },
+      "P_B|perm_B": {
+       "F": 0.442975,
+       "n": 148
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.561896,
+      "IIA_behavioral": 0.796799,
+      "F_change_model_correct": 0.42576,
+      "n_change_model_correct": 2114,
+      "F_change_model_wrong": 0.362258,
+      "n_change_model_wrong": 745,
+      "label_counts": {
+       "change": 2859,
+       "keep": 6762,
+       "same": 2026,
+       "ambiguous": 2514,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A+P_B|authority": 10,
+       "P_A|authority": 4,
+       "P_B|authority": 6
+      },
+      "mean_TV_to_target_ambiguous": 0.161291,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.136078,
+         "mean": 1.213446
+        },
+        "cos": {
+         "median": 0.093013,
+         "mean": 0.085715
+        },
+        "gain": {
+         "median": 0.633866,
+         "mean": 0.701154
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.074125,
+         "mean": 1.159334
+        },
+        "cos": {
+         "median": 0.005436,
+         "mean": 0.007749
+        },
+        "gain": {
+         "median": 0.431183,
+         "mean": 0.441263
+        },
+        "n": 328
+       }
+      }
+     },
+     "seconds": 168.719068
+    },
+    "hidden_ood_domains": {
+     "S": 0.466418,
+     "F_single": 0.490794,
+     "F_joint": 0.552345,
+     "C": 0.89582,
+     "C_same": 0.876267,
+     "C_keep": 0.915374,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.512574,
+       "n": 323
+      },
+      "H+P_A|authority": {
+       "F": 0.673298,
+       "n": 355
+      },
+      "H+P_A|perm_A": {
+       "F": 0.674883,
+       "n": 167
+      },
+      "H+P_A|perm_B": {
+       "F": 0.6201,
+       "n": 130
+      },
+      "H+P_B|action": {
+       "F": 0.508595,
+       "n": 317
+      },
+      "H+P_B|authority": {
+       "F": 0.690028,
+       "n": 360
+      },
+      "H+P_B|perm_A": {
+       "F": 0.575884,
+       "n": 117
+      },
+      "H+P_B|perm_B": {
+       "F": 0.65422,
+       "n": 184
+      },
+      "H|action": {
+       "F": 0.541149,
+       "n": 308
+      },
+      "H|authority": {
+       "F": 0.676106,
+       "n": 359
+      },
+      "H|perm_A": {
+       "F": 0.606723,
+       "n": 115
+      },
+      "H|perm_B": {
+       "F": 0.680867,
+       "n": 118
+      },
+      "P_A+P_B|action": {
+       "F": 0.469886,
+       "n": 41
+      },
+      "P_A+P_B|authority": {
+       "F": 0.135721,
+       "n": 16
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.499526,
+       "n": 100
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.613424,
+       "n": 102
+      },
+      "P_A|action": {
+       "F": 0.412884,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.591284,
+       "n": 100
+      },
+      "P_A|perm_B": {
+       "F": 0.239986,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.033552,
+       "n": 25
+      },
+      "P_B|perm_B": {
+       "F": 0.634596,
+       "n": 96
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.588983,
+      "IIA_behavioral": 0.851301,
+      "F_change_model_correct": 0.632392,
+      "n_change_model_correct": 2327,
+      "F_change_model_wrong": 0.535881,
+      "n_change_model_wrong": 1083,
+      "label_counts": {
+       "change": 3410,
+       "keep": 6738,
+       "same": 2044,
+       "ambiguous": 2116,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 9,
+       "P_B|action": 15,
+       "P_B|authority": 5
+      },
+      "mean_TV_to_target_ambiguous": 0.165843,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.292149,
+         "mean": 1.391601
+        },
+        "cos": {
+         "median": 0.09729,
+         "mean": 0.09681
+        },
+        "gain": {
+         "median": 0.937581,
+         "mean": 1.007448
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.0,
+         "mean": 1.095591
+        },
+        "cos": {
+         "median": 0.0,
+         "mean": -0.001043
+        },
+        "gain": {
+         "median": 6.1e-05,
+         "mean": 0.239966
+        },
+        "n": 450
+       }
+      }
+     },
+     "seconds": 176.158642
+    }
+   },
+   "16": {
+    "hidden_iid": {
+     "S": 0.600975,
+     "F_single": 0.659051,
+     "F_joint": 0.68011,
+     "C": 0.897651,
+     "C_same": 0.887845,
+     "C_keep": 0.907457,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.64918,
+       "n": 329
+      },
+      "H+P_A|authority": {
+       "F": 0.804686,
+       "n": 352
+      },
+      "H+P_A|perm_A": {
+       "F": 0.755928,
+       "n": 212
+      },
+      "H+P_A|perm_B": {
+       "F": 0.754608,
+       "n": 134
+      },
+      "H+P_B|action": {
+       "F": 0.64739,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.816906,
+       "n": 352
+      },
+      "H+P_B|perm_A": {
+       "F": 0.722866,
+       "n": 151
+      },
+      "H+P_B|perm_B": {
+       "F": 0.798885,
+       "n": 189
+      },
+      "H|action": {
+       "F": 0.67129,
+       "n": 312
+      },
+      "H|authority": {
+       "F": 0.826047,
+       "n": 355
+      },
+      "H|perm_A": {
+       "F": 0.680374,
+       "n": 143
+      },
+      "H|perm_B": {
+       "F": 0.8031,
+       "n": 109
+      },
+      "P_A+P_B|action": {
+       "F": 0.4958,
+       "n": 65
+      },
+      "P_A+P_B|authority": {
+       "F": 0.328184,
+       "n": 23
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.71734,
+       "n": 149
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.669546,
+       "n": 151
+      },
+      "P_A|action": {
+       "F": 0.506891,
+       "n": 39
+      },
+      "P_A|perm_A": {
+       "F": 0.706275,
+       "n": 146
+      },
+      "P_A|perm_B": {
+       "F": 0.658134,
+       "n": 29
+      },
+      "P_B|action": {
+       "F": 0.56472,
+       "n": 30
+      },
+      "P_B|perm_A": {
+       "F": 0.46222,
+       "n": 34
+      },
+      "P_B|perm_B": {
+       "F": 0.711461,
+       "n": 128
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.622687,
+      "IIA_behavioral": 0.877363,
+      "F_change_model_correct": 0.749453,
+      "n_change_model_correct": 2670,
+      "F_change_model_wrong": 0.678411,
+      "n_change_model_wrong": 1108,
+      "label_counts": {
+       "change": 3778,
+       "keep": 6219,
+       "same": 2041,
+       "ambiguous": 2227,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 11,
+       "P_B|authority": 11
+      },
+      "mean_TV_to_target_ambiguous": 0.165988,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.169116,
+         "mean": 1.241285
+        },
+        "cos": {
+         "median": 0.120213,
+         "mean": 0.110947
+        },
+        "gain": {
+         "median": 0.7351,
+         "mean": 0.796545
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.008976,
+         "mean": 1.03486
+        },
+        "cos": {
+         "median": 0.002256,
+         "mean": 0.001585
+        },
+        "gain": {
+         "median": 0.150233,
+         "mean": 0.210166
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 166.01748
+    },
+    "hidden_ood_templates": {
+     "S": 0.394776,
+     "F_single": 0.417618,
+     "F_joint": 0.477144,
+     "C": 0.884375,
+     "C_same": 0.865189,
+     "C_keep": 0.903561,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.442065,
+       "n": 146
+      },
+      "H+P_A|authority": {
+       "F": 0.418932,
+       "n": 266
+      },
+      "H+P_A|perm_A": {
+       "F": 0.529827,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.342566,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.463836,
+       "n": 127
+      },
+      "H+P_B|authority": {
+       "F": 0.450837,
+       "n": 273
+      },
+      "H+P_B|perm_A": {
+       "F": 0.496642,
+       "n": 99
+      },
+      "H+P_B|perm_B": {
+       "F": 0.52752,
+       "n": 219
+      },
+      "H|action": {
+       "F": 0.518458,
+       "n": 101
+      },
+      "H|authority": {
+       "F": 0.422337,
+       "n": 268
+      },
+      "H|perm_A": {
+       "F": 0.321924,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.420935,
+       "n": 91
+      },
+      "P_A+P_B|action": {
+       "F": 0.310313,
+       "n": 52
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.643269,
+       "n": 162
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.622774,
+       "n": 160
+      },
+      "P_A|action": {
+       "F": 0.366519,
+       "n": 40
+      },
+      "P_A|perm_A": {
+       "F": 0.565968,
+       "n": 168
+      },
+      "P_A|perm_B": {
+       "F": 0.424378,
+       "n": 45
+      },
+      "P_B|action": {
+       "F": 0.096362,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.474759,
+       "n": 38
+      },
+      "P_B|perm_B": {
+       "F": 0.564536,
+       "n": 148
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.558258,
+      "IIA_behavioral": 0.793161,
+      "F_change_model_correct": 0.515641,
+      "n_change_model_correct": 2114,
+      "F_change_model_wrong": 0.383749,
+      "n_change_model_wrong": 745,
+      "label_counts": {
+       "change": 2859,
+       "keep": 6762,
+       "same": 2026,
+       "ambiguous": 2514,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A+P_B|authority": 10,
+       "P_A|authority": 4,
+       "P_B|authority": 6
+      },
+      "mean_TV_to_target_ambiguous": 0.161291,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.0416,
+         "mean": 1.112385
+        },
+        "cos": {
+         "median": 0.107913,
+         "mean": 0.093735
+        },
+        "gain": {
+         "median": 0.3951,
+         "mean": 0.491382
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.005225,
+         "mean": 1.016429
+        },
+        "cos": {
+         "median": 0.052488,
+         "mean": 0.045818
+        },
+        "gain": {
+         "median": 0.172456,
+         "mean": 0.2089
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 168.62452
+    },
+    "hidden_ood_domains": {
+     "S": 0.506088,
+     "F_single": 0.530927,
+     "F_joint": 0.591278,
+     "C": 0.903259,
+     "C_same": 0.888368,
+     "C_keep": 0.91815,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.555684,
+       "n": 323
+      },
+      "H+P_A|authority": {
+       "F": 0.734529,
+       "n": 355
+      },
+      "H+P_A|perm_A": {
+       "F": 0.677585,
+       "n": 167
+      },
+      "H+P_A|perm_B": {
+       "F": 0.65815,
+       "n": 130
+      },
+      "H+P_B|action": {
+       "F": 0.552259,
+       "n": 317
+      },
+      "H+P_B|authority": {
+       "F": 0.718631,
+       "n": 360
+      },
+      "H+P_B|perm_A": {
+       "F": 0.620185,
+       "n": 117
+      },
+      "H+P_B|perm_B": {
+       "F": 0.611045,
+       "n": 184
+      },
+      "H|action": {
+       "F": 0.584155,
+       "n": 308
+      },
+      "H|authority": {
+       "F": 0.68779,
+       "n": 359
+      },
+      "H|perm_A": {
+       "F": 0.637585,
+       "n": 115
+      },
+      "H|perm_B": {
+       "F": 0.588878,
+       "n": 118
+      },
+      "P_A+P_B|action": {
+       "F": 0.360895,
+       "n": 41
+      },
+      "P_A+P_B|authority": {
+       "F": 0.375637,
+       "n": 16
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.592542,
+       "n": 100
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.638198,
+       "n": 102
+      },
+      "P_A|action": {
+       "F": 0.32299,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.621282,
+       "n": 100
+      },
+      "P_A|perm_B": {
+       "F": 0.463404,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.306871,
+       "n": 25
+      },
+      "P_B|perm_B": {
+       "F": 0.56539,
+       "n": 96
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.58652,
+      "IIA_behavioral": 0.856622,
+      "F_change_model_correct": 0.660924,
+      "n_change_model_correct": 2327,
+      "F_change_model_wrong": 0.557162,
+      "n_change_model_wrong": 1083,
+      "label_counts": {
+       "change": 3410,
+       "keep": 6738,
+       "same": 2044,
+       "ambiguous": 2116,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 9,
+       "P_B|action": 15,
+       "P_B|authority": 5
+      },
+      "mean_TV_to_target_ambiguous": 0.165843,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.157957,
+         "mean": 1.254303
+        },
+        "cos": {
+         "median": 0.110578,
+         "mean": 0.102046
+        },
+        "gain": {
+         "median": 0.71926,
+         "mean": 0.795408
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.008146,
+         "mean": 1.041364
+        },
+        "cos": {
+         "median": 0.003391,
+         "mean": 0.006021
+        },
+        "gain": {
+         "median": 0.139706,
+         "mean": 0.216439
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 178.965919
+    }
+   },
+   "64": {
+    "hidden_iid": {
+     "S": 0.599899,
+     "F_single": 0.651519,
+     "F_joint": 0.689041,
+     "C": 0.895349,
+     "C_same": 0.884921,
+     "C_keep": 0.905777,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.666104,
+       "n": 329
+      },
+      "H+P_A|authority": {
+       "F": 0.810292,
+       "n": 352
+      },
+      "H+P_A|perm_A": {
+       "F": 0.769942,
+       "n": 212
+      },
+      "H+P_A|perm_B": {
+       "F": 0.770039,
+       "n": 134
+      },
+      "H+P_B|action": {
+       "F": 0.659747,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.8256,
+       "n": 352
+      },
+      "H+P_B|perm_A": {
+       "F": 0.731585,
+       "n": 151
+      },
+      "H+P_B|perm_B": {
+       "F": 0.795243,
+       "n": 189
+      },
+      "H|action": {
+       "F": 0.694686,
+       "n": 312
+      },
+      "H|authority": {
+       "F": 0.834108,
+       "n": 355
+      },
+      "H|perm_A": {
+       "F": 0.713167,
+       "n": 143
+      },
+      "H|perm_B": {
+       "F": 0.807136,
+       "n": 109
+      },
+      "P_A+P_B|action": {
+       "F": 0.539742,
+       "n": 65
+      },
+      "P_A+P_B|authority": {
+       "F": 0.326376,
+       "n": 23
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.687694,
+       "n": 149
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.686133,
+       "n": 151
+      },
+      "P_A|action": {
+       "F": 0.528759,
+       "n": 39
+      },
+      "P_A|perm_A": {
+       "F": 0.695508,
+       "n": 146
+      },
+      "P_A|perm_B": {
+       "F": 0.571968,
+       "n": 29
+      },
+      "P_B|action": {
+       "F": 0.563865,
+       "n": 30
+      },
+      "P_B|perm_A": {
+       "F": 0.397022,
+       "n": 34
+      },
+      "P_B|perm_B": {
+       "F": 0.708969,
+       "n": 128
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.626088,
+      "IIA_behavioral": 0.876563,
+      "F_change_model_correct": 0.758524,
+      "n_change_model_correct": 2670,
+      "F_change_model_wrong": 0.684049,
+      "n_change_model_wrong": 1108,
+      "label_counts": {
+       "change": 3778,
+       "keep": 6219,
+       "same": 2041,
+       "ambiguous": 2227,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 11,
+       "P_B|authority": 11
+      },
+      "mean_TV_to_target_ambiguous": 0.165988,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.212941,
+         "mean": 1.300972
+        },
+        "cos": {
+         "median": 0.106056,
+         "mean": 0.105711
+        },
+        "gain": {
+         "median": 0.817592,
+         "mean": 0.896492
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.056,
+         "mean": 1.116093
+        },
+        "cos": {
+         "median": -0.006821,
+         "mean": -0.004849
+        },
+        "gain": {
+         "median": 0.335583,
+         "mean": 0.41095
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 167.187718
+    },
+    "hidden_ood_templates": {
+     "S": 0.440152,
+     "F_single": 0.485859,
+     "F_joint": 0.513465,
+     "C": 0.881235,
+     "C_same": 0.86321,
+     "C_keep": 0.899259,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.468789,
+       "n": 146
+      },
+      "H+P_A|authority": {
+       "F": 0.439336,
+       "n": 266
+      },
+      "H+P_A|perm_A": {
+       "F": 0.575548,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.404376,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.519504,
+       "n": 127
+      },
+      "H+P_B|authority": {
+       "F": 0.470205,
+       "n": 273
+      },
+      "H+P_B|perm_A": {
+       "F": 0.545267,
+       "n": 99
+      },
+      "H+P_B|perm_B": {
+       "F": 0.531165,
+       "n": 219
+      },
+      "H|action": {
+       "F": 0.559025,
+       "n": 101
+      },
+      "H|authority": {
+       "F": 0.474237,
+       "n": 268
+      },
+      "H|perm_A": {
+       "F": 0.485188,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.508955,
+       "n": 91
+      },
+      "P_A+P_B|action": {
+       "F": 0.415565,
+       "n": 52
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.637848,
+       "n": 162
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.640515,
+       "n": 160
+      },
+      "P_A|action": {
+       "F": 0.432658,
+       "n": 40
+      },
+      "P_A|perm_A": {
+       "F": 0.561,
+       "n": 168
+      },
+      "P_A|perm_B": {
+       "F": 0.455689,
+       "n": 45
+      },
+      "P_B|action": {
+       "F": 0.174278,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.531454,
+       "n": 38
+      },
+      "P_B|perm_B": {
+       "F": 0.67611,
+       "n": 148
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.579773,
+      "IIA_behavioral": 0.80501,
+      "F_change_model_correct": 0.541983,
+      "n_change_model_correct": 2114,
+      "F_change_model_wrong": 0.460945,
+      "n_change_model_wrong": 745,
+      "label_counts": {
+       "change": 2859,
+       "keep": 6762,
+       "same": 2026,
+       "ambiguous": 2514,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A+P_B|authority": 10,
+       "P_A|authority": 4,
+       "P_B|authority": 6
+      },
+      "mean_TV_to_target_ambiguous": 0.161291,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.126474,
+         "mean": 1.205515
+        },
+        "cos": {
+         "median": 0.086678,
+         "mean": 0.076859
+        },
+        "gain": {
+         "median": 0.580238,
+         "mean": 0.685692
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.050009,
+         "mean": 1.093968
+        },
+        "cos": {
+         "median": 0.017699,
+         "mean": 0.030514
+        },
+        "gain": {
+         "median": 0.374999,
+         "mean": 0.414948
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 170.80391
+    },
+    "hidden_ood_domains": {
+     "S": 0.534378,
+     "F_single": 0.587777,
+     "F_joint": 0.606447,
+     "C": 0.895047,
+     "C_same": 0.878312,
+     "C_keep": 0.911782,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.577432,
+       "n": 323
+      },
+      "H+P_A|authority": {
+       "F": 0.774244,
+       "n": 355
+      },
+      "H+P_A|perm_A": {
+       "F": 0.689994,
+       "n": 167
+      },
+      "H+P_A|perm_B": {
+       "F": 0.66146,
+       "n": 130
+      },
+      "H+P_B|action": {
+       "F": 0.573448,
+       "n": 317
+      },
+      "H+P_B|authority": {
+       "F": 0.743469,
+       "n": 360
+      },
+      "H+P_B|perm_A": {
+       "F": 0.666432,
+       "n": 117
+      },
+      "H+P_B|perm_B": {
+       "F": 0.652871,
+       "n": 184
+      },
+      "H|action": {
+       "F": 0.595651,
+       "n": 308
+      },
+      "H|authority": {
+       "F": 0.749071,
+       "n": 359
+      },
+      "H|perm_A": {
+       "F": 0.648811,
+       "n": 115
+      },
+      "H|perm_B": {
+       "F": 0.657316,
+       "n": 118
+      },
+      "P_A+P_B|action": {
+       "F": 0.469608,
+       "n": 41
+      },
+      "P_A+P_B|authority": {
+       "F": 0.246958,
+       "n": 16
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.57517,
+       "n": 100
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.646283,
+       "n": 102
+      },
+      "P_A|action": {
+       "F": 0.451175,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.621632,
+       "n": 100
+      },
+      "P_A|perm_B": {
+       "F": 0.52492,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.433494,
+       "n": 25
+      },
+      "P_B|perm_B": {
+       "F": 0.607921,
+       "n": 96
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.59322,
+      "IIA_behavioral": 0.857213,
+      "F_change_model_correct": 0.691275,
+      "n_change_model_correct": 2327,
+      "F_change_model_wrong": 0.587141,
+      "n_change_model_wrong": 1083,
+      "label_counts": {
+       "change": 3410,
+       "keep": 6738,
+       "same": 2044,
+       "ambiguous": 2116,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 9,
+       "P_B|action": 15,
+       "P_B|authority": 5
+      },
+      "mean_TV_to_target_ambiguous": 0.165843,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.256457,
+         "mean": 1.347094
+        },
+        "cos": {
+         "median": 0.098757,
+         "mean": 0.095921
+        },
+        "gain": {
+         "median": 0.87375,
+         "mean": 0.949033
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.065547,
+         "mean": 1.137997
+        },
+        "cos": {
+         "median": -0.005651,
+         "mean": -0.005895
+        },
+        "gain": {
+         "median": 0.37207,
+         "mean": 0.442265
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 177.190744
+    }
+   },
+   "256": {
+    "hidden_iid": {
+     "S": 0.613913,
+     "F_single": 0.671188,
+     "F_joint": 0.703171,
+     "C": 0.893622,
+     "C_same": 0.883589,
+     "C_keep": 0.903655,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.702047,
+       "n": 329
+      },
+      "H+P_A|authority": {
+       "F": 0.821767,
+       "n": 352
+      },
+      "H+P_A|perm_A": {
+       "F": 0.782619,
+       "n": 212
+      },
+      "H+P_A|perm_B": {
+       "F": 0.764396,
+       "n": 134
+      },
+      "H+P_B|action": {
+       "F": 0.697922,
+       "n": 324
+      },
+      "H+P_B|authority": {
+       "F": 0.845738,
+       "n": 352
+      },
+      "H+P_B|perm_A": {
+       "F": 0.753194,
+       "n": 151
+      },
+      "H+P_B|perm_B": {
+       "F": 0.819363,
+       "n": 189
+      },
+      "H|action": {
+       "F": 0.722812,
+       "n": 312
+      },
+      "H|authority": {
+       "F": 0.851897,
+       "n": 355
+      },
+      "H|perm_A": {
+       "F": 0.719158,
+       "n": 143
+      },
+      "H|perm_B": {
+       "F": 0.80086,
+       "n": 109
+      },
+      "P_A+P_B|action": {
+       "F": 0.540417,
+       "n": 65
+      },
+      "P_A+P_B|authority": {
+       "F": 0.286313,
+       "n": 23
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.717406,
+       "n": 149
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.706876,
+       "n": 151
+      },
+      "P_A|action": {
+       "F": 0.54019,
+       "n": 39
+      },
+      "P_A|perm_A": {
+       "F": 0.719312,
+       "n": 146
+      },
+      "P_A|perm_B": {
+       "F": 0.613164,
+       "n": 29
+      },
+      "P_B|action": {
+       "F": 0.602818,
+       "n": 30
+      },
+      "P_B|perm_A": {
+       "F": 0.402652,
+       "n": 34
+      },
+      "P_B|perm_B": {
+       "F": 0.739022,
+       "n": 128
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.630589,
+      "IIA_behavioral": 0.878163,
+      "F_change_model_correct": 0.775816,
+      "n_change_model_correct": 2670,
+      "F_change_model_wrong": 0.714957,
+      "n_change_model_wrong": 1108,
+      "label_counts": {
+       "change": 3778,
+       "keep": 6219,
+       "same": 2041,
+       "ambiguous": 2227,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 11,
+       "P_B|authority": 11
+      },
+      "mean_TV_to_target_ambiguous": 0.165988,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.197988,
+         "mean": 1.291013
+        },
+        "cos": {
+         "median": 0.112972,
+         "mean": 0.111129
+        },
+        "gain": {
+         "median": 0.807608,
+         "mean": 0.885483
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.033203,
+         "mean": 1.08629
+        },
+        "cos": {
+         "median": 0.003745,
+         "mean": 0.014882
+        },
+        "gain": {
+         "median": 0.290549,
+         "mean": 0.366507
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 166.364918
+    },
+    "hidden_ood_templates": {
+     "S": 0.446221,
+     "F_single": 0.488991,
+     "F_joint": 0.530745,
+     "C": 0.875903,
+     "C_same": 0.854945,
+     "C_keep": 0.896861,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.474736,
+       "n": 146
+      },
+      "H+P_A|authority": {
+       "F": 0.473736,
+       "n": 266
+      },
+      "H+P_A|perm_A": {
+       "F": 0.592859,
+       "n": 223
+      },
+      "H+P_A|perm_B": {
+       "F": 0.433051,
+       "n": 119
+      },
+      "H+P_B|action": {
+       "F": 0.508779,
+       "n": 127
+      },
+      "H+P_B|authority": {
+       "F": 0.46115,
+       "n": 273
+      },
+      "H+P_B|perm_A": {
+       "F": 0.53838,
+       "n": 99
+      },
+      "H+P_B|perm_B": {
+       "F": 0.4793,
+       "n": 219
+      },
+      "H|action": {
+       "F": 0.557717,
+       "n": 101
+      },
+      "H|authority": {
+       "F": 0.474408,
+       "n": 268
+      },
+      "H|perm_A": {
+       "F": 0.455691,
+       "n": 74
+      },
+      "H|perm_B": {
+       "F": 0.496399,
+       "n": 91
+      },
+      "P_A+P_B|action": {
+       "F": 0.469383,
+       "n": 52
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.715595,
+       "n": 162
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.691229,
+       "n": 160
+      },
+      "P_A|action": {
+       "F": 0.39502,
+       "n": 40
+      },
+      "P_A|perm_A": {
+       "F": 0.614959,
+       "n": 168
+      },
+      "P_A|perm_B": {
+       "F": 0.557277,
+       "n": 45
+      },
+      "P_B|action": {
+       "F": 0.187862,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.527681,
+       "n": 38
+      },
+      "P_B|perm_B": {
+       "F": 0.622898,
+       "n": 148
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.583723,
+      "IIA_behavioral": 0.806673,
+      "F_change_model_correct": 0.561524,
+      "n_change_model_correct": 2114,
+      "F_change_model_wrong": 0.440488,
+      "n_change_model_wrong": 745,
+      "label_counts": {
+       "change": 2859,
+       "keep": 6762,
+       "same": 2026,
+       "ambiguous": 2514,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A+P_B|authority": 10,
+       "P_A|authority": 4,
+       "P_B|authority": 6
+      },
+      "mean_TV_to_target_ambiguous": 0.161291,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.084243,
+         "mean": 1.155661
+        },
+        "cos": {
+         "median": 0.092573,
+         "mean": 0.080348
+        },
+        "gain": {
+         "median": 0.482617,
+         "mean": 0.586294
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.026774,
+         "mean": 1.057496
+        },
+        "cos": {
+         "median": 0.056759,
+         "mean": 0.062867
+        },
+        "gain": {
+         "median": 0.308904,
+         "mean": 0.358813
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 169.187877
+    },
+    "hidden_ood_domains": {
+     "S": 0.553975,
+     "F_single": 0.603239,
+     "F_joint": 0.634054,
+     "C": 0.895741,
+     "C_same": 0.880419,
+     "C_keep": 0.911064,
+     "cells": {
+      "H+P_A|action": {
+       "F": 0.606225,
+       "n": 323
+      },
+      "H+P_A|authority": {
+       "F": 0.782038,
+       "n": 355
+      },
+      "H+P_A|perm_A": {
+       "F": 0.733162,
+       "n": 167
+      },
+      "H+P_A|perm_B": {
+       "F": 0.653073,
+       "n": 130
+      },
+      "H+P_B|action": {
+       "F": 0.592667,
+       "n": 317
+      },
+      "H+P_B|authority": {
+       "F": 0.76652,
+       "n": 360
+      },
+      "H+P_B|perm_A": {
+       "F": 0.639078,
+       "n": 117
+      },
+      "H+P_B|perm_B": {
+       "F": 0.659465,
+       "n": 184
+      },
+      "H|action": {
+       "F": 0.623218,
+       "n": 308
+      },
+      "H|authority": {
+       "F": 0.737921,
+       "n": 359
+      },
+      "H|perm_A": {
+       "F": 0.710032,
+       "n": 115
+      },
+      "H|perm_B": {
+       "F": 0.674459,
+       "n": 118
+      },
+      "P_A+P_B|action": {
+       "F": 0.528565,
+       "n": 41
+      },
+      "P_A+P_B|authority": {
+       "F": 0.333229,
+       "n": 16
+      },
+      "P_A+P_B|perm_A": {
+       "F": 0.617894,
+       "n": 100
+      },
+      "P_A+P_B|perm_B": {
+       "F": 0.696731,
+       "n": 102
+      },
+      "P_A|action": {
+       "F": 0.463507,
+       "n": 28
+      },
+      "P_A|perm_A": {
+       "F": 0.648199,
+       "n": 100
+      },
+      "P_A|perm_B": {
+       "F": 0.550242,
+       "n": 20
+      },
+      "P_B|perm_A": {
+       "F": 0.397636,
+       "n": 25
+      },
+      "P_B|perm_B": {
+       "F": 0.623934,
+       "n": 96
+      }
+     },
+     "diagnostics": {
+      "IIA_normative": 0.597556,
+      "IIA_behavioral": 0.861352,
+      "F_change_model_correct": 0.705751,
+      "n_change_model_correct": 2327,
+      "F_change_model_wrong": 0.611623,
+      "n_change_model_wrong": 1083,
+      "label_counts": {
+       "change": 3410,
+       "keep": 6738,
+       "same": 2044,
+       "ambiguous": 2116,
+       "invalid": 0
+      },
+      "unscored_cells": {
+       "P_A|authority": 9,
+       "P_B|action": 15,
+       "P_B|authority": 5
+      },
+      "mean_TV_to_target_ambiguous": 0.165843,
+      "act_fidelity": {
+       "s15@all": {
+        "rel": {
+         "median": 1.234471,
+         "mean": 1.325603
+        },
+        "cos": {
+         "median": 0.107952,
+         "mean": 0.102585
+        },
+        "gain": {
+         "median": 0.841409,
+         "mean": 0.923756
+        },
+        "n": 600
+       },
+       "s17@all": {
+        "rel": {
+         "median": 1.032479,
+         "mean": 1.104247
+        },
+        "cos": {
+         "median": 0.009345,
+         "mean": 0.01492
+        },
+        "gain": {
+         "median": 0.297076,
+         "mean": 0.389284
+        },
+        "n": 600
+       }
+      }
+     },
+     "seconds": 176.108367
+    }
+   }
+  }
+ },
+ "max_worlds": 0,
+ "final_score": 48.818147,
+ "finished": 1797176643.269369,
+ "method_md": "# Learning causal coordinates from factorial contrasts\n\n## Main findings\n\n* **The best compact structure I found uses a nonlinear read and two successive edits at the decision token.** At 16 coordinates a wide nonlinear read beat a linear one in both models. Narrow nonlinear reads lost at matched parameter counts. At four coordinates it helped to spend parameters on nonlinear writes.\n* **The two sides of the swap play different roles.** A sign per variable reconstructed much of the useful donor signal. On the recipient side, the second read had to take account of the effect of the first intervention.\n* **Authority transferred better than permissions.** High joint scores hid weak recovery of interactions. Transferring to new prompt formats was harder than transferring to new domains.\n\n## Results on the submitted artifacts\n\nThe mean **development score was 57.22/100** over the eight entries. I ran the unmodified `causalih.local_eval` with the supplied frozen cases and all 512 development worlds. These are public data used in selection. The hidden splits were unavailable.\n\nHere $S=\\sqrt{F_{\\rm single}F_{\\rm joint}}\\,C$. Each F averages cell-level recovery of the model\u2019s change in output distribution, across variable sets and questions. C measures how little the intervention changes predictions on controls. The final two columns show S on additional prompts. Every other metric in the table uses the original development prompts.\n\n| Model | Budget | S | F single | F joint | C same | C keep | C | IIA normative | Question rewrite | Full rewrite |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Qwen | 4 | .5098 | .569 | .656 | .840 | .829 | .834 | .741 | .408 | .385 |\n| Qwen | 16 | .5766 | .632 | .738 | .853 | .835 | .844 | .765 | .425 | .403 |\n| Qwen | 64 | .5882 | .645 | .752 | .854 | .836 | .845 | .772 | .456 | .419 |\n| Qwen | 256 | .5995 | .672 | .770 | .848 | .819 | .833 | .774 | .475 | .439 |\n| Llama | 4 | .4950 | .523 | .587 | .877 | .911 | .894 | .622 | .406 | .403 |\n| Llama | 16 | .5884 | .646 | .672 | .881 | .906 | .894 | .628 | .467 | .475 |\n| Llama | 64 | .6030 | .657 | .696 | .880 | .903 | .892 | .633 | .492 | .520 |\n| Llama | 256 | .6169 | .668 | .716 | .881 | .902 | .892 | .634 | .517 | .530 |\n\nThe largest gain came between 4 and 16 coordinates. At 64 coordinates, changing H gave F of .943 on Qwen and .841 on Llama for the authority question, falling to .656 and .717 for action. For the P_A and P_B swaps, F on the corresponding permission question was .850 and .818 on Qwen and .688 and .715 on Llama. All 24 cells were eligible on Qwen. Llama had 22, with too few changes for either permission alone on authority. Normative IIA measures agreement with the rule on change and keep pairs. On the same pairs at 64 coordinates, agreement with the model\u2019s own counterfactual choice was .829 on Qwen and .876 on Llama.\n\nThe two public stress tests averaged **45.59/100** and **44.67/100**. Both reuse development worlds, state assignments, letters and pairings. I changed both sides of the swaps, froze new clean distributions using shared-prefix prefill and reapplied the original thresholds. I then ran full intervened forwards with the public evaluator. The first rewrite changes the question, option text and codebook layout and was used for selection. The second changes the same elements and also restructures the context. I reserved its four additional formats for testing the final artifacts.\n\nOf 14,336 pairs per model, the original, question-only and full rewrites respectively produced 5,285, 4,928 and 3,757 changes on Qwen and 3,888, 3,170 and 2,783 on Llama. Format exclusions rose from 1 to 29 to 2,578 pairs on Qwen and 66 to 154 to 1,523 on Llama. Raw differences across these columns therefore mix transfer with changes in case difficulty and which pairs are scored. Below I also compare formats on a fixed set of pairs.\n\n## Question and design\n\nCan swapping just the coordinates for authority (H) or permission (P_A or P_B) from an action donor change how the model answers another question in another world? I supervised the edits with the model's own distributions on counterfactual prompts, including its policy mistakes.\n\nI rendered all eight states with the same random codebook within each discovery world and readout, giving a factorial design of 32 responses per world. A training swap selects an action-query donor from a different domain with independently drawn values of the other variables. The target is the clean prediction in the recipient's world with the selected variables set to the donor's values. Both single and double swaps are in training unless specified. The four questions share weights, latent coordinates and sites. There are no question IDs or letter inputs to the codec.\n\nI used up to four presentations of each of the 2,048 discovery worlds. After the original came new phrasings of questions and response legends, then a reassembly of the context with randomized headings, order and a mix of old and new readouts, then the original prompts with new codebooks. Each presentation has its own clean targets. The alternate text comes from templates in `src`. The models are frozen throughout.\n\n### Intervention\n\nAt a decision layer, let x and d be the current recipient and clean donor residuals. For a set G of swapped groups, my edit before clipping is\n\n$$\n\\sum_{g\\in G} [D_g(E_g(d))-D_g(E_g(x))].\n$$\n\nThe three groups have disjoint coordinates and no unswapped context. The same encoder acts on both inputs. At the next site the recipient encoder reads the result of earlier interventions propagated through the intervening transformer blocks. Each decoder contribution depends only on one group's coordinates. The common norm limit can rescale several contributions together.\n\nThe linear comparison uses independently learned linear read and write maps. Its orthogonal counterpart ties writing to the transpose of an orthonormal row frame. The basic nonlinear encoder centers on a discovery mean, then applies an affine map, layer normalization, GELU and a linear projection. Deeper variants add a residual two-layer GELU network before the last projection, sometimes followed by a residual layer-normalized SwiGLU network. In most experiments each decoder is a fixed linear map. At low budgets I also learn a curve for each scalar by decoding tanh functions with different offsets.\n\n### Submitted structures\n\nAll eight artifacts intervene twice at `decision`. \u201cResidual\u201d denotes the deeper GELU read. \u201cGated\u201d adds the residual SwiGLU stage. For some reads I partially whitened the inputs. I estimated covariance from a fixed draw of 65,536 discovery rows after centering and scalar standardization, multiplied the leading 512 principal components by $\\max(1,\\lambda)^{-0.2}$ for eigenvalue $\\lambda$, and folded the transform into the first weight matrix. A gain scales the indicated decoder contribution before clipping. Parameter counts come from the public validator and include constants.\n\n| Model | Budget | Layers | Read and hidden widths | Whitening | Gain | Parameters |\n|---|---:|---|---|---|---|---:|\n| Qwen | 4 | 23, 25 | Residual 45 | No | 1 | 284,300 |\n| Qwen | 16 | 23, 25 | Gated 104 | Yes | 1 | 1,035,728 |\n| Qwen | 64 | 23, 25 | Gated 312 | Yes | 1.12 | 3,820,272 |\n| Qwen | 256 | 23, 25 | Gated 312 and residual 396 | Both | .65 each | 13,456,648 |\n| Llama | 4 | 15, 17 | Gated 43 | No | 1.6 | 278,482 |\n| Llama | 16 | 15, 17 | Gated 104 | Yes | 1.12 | 1,035,728 |\n| Llama | 64 | 15, 17 | Gated 310 | No | 1.3 | 3,791,316 |\n| Llama | 256 | 15, 17 | Gated 300 and residual 346 | First branch | .672 each | 12,273,944 |\n\nAt **four coordinates** the first site has one scalar per variable and the second has one for H only. Each scalar passes through learned tanh functions (16 Qwen, 20 Llama) and a linear mixture over a common dictionary of directions (20 Qwen, 18 Llama). The two sites share the dictionary and the input projection. Each decoder block sees just one scalar.\n\nAt **16, 64 and 256**, per-site counts in H, P_A, P_B order are (3,3,2), (11,11,10) and (22,22,20). I used linear writes. The largest budget uses 128 coordinates in total. I joined two independently fitted 64-coordinate encoders operating on the same residual at each site, concatenating their latents and summing their writes before norm limiting. Each branch sees the propagated effect of both branches at the preceding site. This differs from averaging predictions.\n\nAll finalists use four training presentations. The four-coordinate fits and Llama at 64 start with 1,300\u20131,670 signed-variable pretraining steps at the first site, penalizing disagreement after tanh between two presentations of the same state and readout. Interchange optimization then runs for 3,400\u20135,060 steps per fit with batches of 224 or 256 and a first-site signed loss weight of .73\u20131.15. The Llama four-coordinate fit also penalizes changes in the swapped groups' decoded donor contribution under a new presentation or a flip of an unswapped bit. The 312-wide Qwen read uses a .045 cosine reward at the first site. The 396-wide read uses .06 across both sites. Exact recipes are in `src/selection.json`, with replay instructions in `src/README.md`.\n\nI tried hundreds of configurations across both models. Development comparisons are exploratory. I generally ranked late candidates by twice the original development S plus once the rewritten-question S, divided by three. This gives more weight to the public distribution because changing domains proved milder than changing formats. I treated small differences as ties. Global gains were chosen on the same two distributions. Perturbing the sites' relative strengths by 20% on a shortlist gained at most .003, so I retained one gain per pair of sites. The separate context-and-question rewrite was reserved for reporting. No gradients use development examples.\n\n## Computation\n\nThe frozen bfloat16 model is the main expense. I shared the common prefix computation among all four discovery questions with branch-specific causal masks and position IDs. I retained each decision token's residual trajectory. Because the decision token is last, changes to this token cannot affect prefix keys and values. This permits differentiating just the suffix of the model for each example.\n\nTo fit many more counterfactuals in memory, I approximated the attention over the prefix during search. I kept the 12 positions per KV head with highest attention from any of its four query heads. For each query head I summarized the remaining positions by their clean attention-weighted key and value, with a log-weight correction matching the clean log partition. This matches the tail log partition and its first derivative at the clean query in exact arithmetic. The tail value response and large changes in attention are approximate. I recomputed the self key and value and all following query, output and MLP operations. The final training runs quantized the cached vectors to FP8 using a per-vector power-of-two scale. For efficient training I retained the 3,072 most frequent tokens among the model\u2019s clean top-12 predictions on discovery, or all if fewer, plus the option vocabulary in the output head. All approximations are external to the submitted codec. Replaying the eight artifacts with compressed attention and the full vocabulary gave a mean of .5731 on the original development cases, versus .5722 under the official evaluator. Across the eight entries and all three presentations, the largest absolute discrepancy in S was .0079.\n\nI sampled change examples with extra weight for cells with low sums of clean TV. Same-value and keep cases together made up 25\u201336.5% of the sampling distribution in the selected runs. I optimized with AdamW, cosine learning rate decay, gradient norm clipping at .5 and an exponential moving average of the weights. With $K=\\mathrm{KL}(p^*\\,\\|\\,p_I)$, the behavioural loss per pair was\n\n$$\n(1-t)\\left[(1-a)(\\sqrt{K+.04}-.2) + aK/2\\right] + t\\,\\mathrm{TV}(p^*,p_I).\n$$\n\nFor the selected runs $a$ was .38\u2013.40. I increased $t$ linearly from 0 to .94 or .95 between 15% and 65% of the run, holding it constant outside that interval. For a raw edit $d$ and public bound $B$, I clipped the edit and added the mean penalty $.05\\max(0,\\|d\\|/B-1)^2$. The signed loss on each designated coordinate $z$ with variable label $y\\in\\{-1,1\\}$ was $\\mathrm{softplus}(-2yz)+.02yz$ during interchange training.\n\nI checked the training and packaging commands in a second working directory using the same cached discovery and development activations. All nine selected fits reproduced their cached development scores exactly, and all eight packaged manifests and tensor files matched byte for byte. The check reused the cached forward passes. It does not establish bitwise reproducibility on another platform.\n\n## Locating the intervention\n\nThe exploratory swap scores below use cached replay of the public development cases unless I specify full forwards.\n\nRidge probes fit on 128 discovery worlds placed the emergence of readable source authority near layers 19\u201322 in Qwen and 12\u201315 in Llama. Development accuracies for H, P_A and P_B on action donors were .82, .71, .65 at Qwen layer 24 and .86, .65, .61 at Llama layer 15. A short 16-coordinate nonlinear intervention sweep gave .331 at layer 22 versus .300 at 28 on Qwen (512 training worlds) and .412 at 15 versus .283 at 23 on Llama (384 worlds).\n\n### Causal site test\n\nFor each model I sampled 48 changes per manipulated variable from the first 128 discovery worlds. I re-ran the separate prompts and retained cases over the TV threshold, leaving 139 per model. I replaced the full vector from the same world, same readout, same codebook, opposite value. This test has no norm limit. I computed one recovery ratio over the pooled changes. Replacing all seven earlier positions is a diagnostic beyond the four-site submission limit.\n\n| Model | Decision token by layer, recovery | Best individual earlier site | Best simultaneous seven-site recovery |\n|---|---|---|---|\n| Qwen | 20 .022, 21 .105, 22 .384, 23 .678, 24 .960 | policy_end at 20, .025 | .077 |\n| Llama | 13 .037, 14 .270, 15 .731, 16 .731, 17 .934 | q_end at 13, .114 | .167 |\n\nEarlier sites were checked at 14, 20, 22, 24 on Qwen and 10, 13, 15, 17 on Llama. At Qwen layer 23 the permissions were nearly resolved (.914 and .873 recovery), whereas H was at .299. A site with incomplete within-world replacement can still permit a useful learned intervention if the remaining network is sensitive there.\n\n### Supervision\n\nAn early 896-world Qwen run got .516 single and .643 joint fidelity, yet moved the authority distribution by about .91 mean TV on H-only same controls. This suggested undoing the recipient preference without transferring the donor bit. To improve donor sensitivity I supervised a signed coordinate per variable on both clean inputs at the first site, using a logistic loss with a small smoothing term. I also experimented with asking a group to stay unchanged for the same-value donor on a distribution enriched for behaviourally sensitive cases. In some joint training swaps just one value changed. These mixed controls discourage learning a generic response to the number of groups swapped. The behaviour target still comes from the model. The auxiliary variable labels come from the discovery world, never from a normative answer.\n\nWith 1,280 training worlds, two sites (22, 24), 16 dimensions and the revised supervision, Qwen reached .454 estimated development S (.527 single, .676 joint, .729 same, .791 keep). On authority questions the H-only same-value shift fell to .25 mean TV with .88 change fidelity. Adding a .16-weighted penalty for the squared residual error on the first site reduced S to .385.\n\n### Which parts of the swap matter?\n\nI repeated the compressed development replay with three changes, one at a time. I randomly permuted the action donors with the targets fixed, omitted one site's write, or read the second site's recipient coordinates from the **clean** residual. In the last test both edits are still applied at their designated layers. Only the dependence of the second read on the first edit is removed. The table gives S.\n\n| Model | Budget | Intact | Permute donors | Omit first | Omit second | Clean second read |\n|---|---:|---:|---:|---:|---:|---:|\n| Qwen | 4 | .503 | .312 | .007 | .359 | .357 |\n| Qwen | 16 | .579 | .332 | .040 | .369 | .333 |\n| Qwen | 64 | .588 | .327 | .048 | .397 | .344 |\n| Qwen | 256 | .599 | .341 | .051 | .447 | .408 |\n| Llama | 4 | .501 | .347 | .008 | .307 | .306 |\n| Llama | 16 | .594 | .401 | .097 | .367 | .379 |\n| Llama | 64 | .604 | .408 | .088 | .404 | .377 |\n| Llama | 256 | .618 | .417 | .140 | .423 | .445 |\n\nIn these fits, the first intervention is essential. The second is most useful **as a response to the first**. At 64 coordinates, precomputing the second write on the clean residual gave worse results than simply omitting that write in both models. The permutation test breaks the link between donor facts and targets, leaving many values correct by chance. Considerable recovery survives, motivating the stronger tests below.\n\n## Controlled comparisons\n\nThese comparisons use all 2,048 discovery worlds, one presentation per world, no additional renderings, 1,100 updates of 160 swaps and the same seed and sampling hyperparameters. One-site models operate on the decision token at layer 22 (Qwen) or 15 (Llama). A second site, where present, is two blocks later. \"Anchored\" means signed logistic supervision on the first three coordinates of the first site, with coefficient 0.50. All models fit both individual and joint interventions.\n\n| Capacity and constraint | Qwen | Llama |\n|---|---:|---:|\n| 16, single orthogonal projection | .269 | .302 |\n| 16, single untied linear | .369 | .409 |\n| 16, single nonlinear encoder | .395 | .437 |\n| 16, two untied linear | .386 | .438 |\n| 16, two nonlinear encoders | .373 | .467 |\n| 16, two untied linear, anchored | .428 | .444 |\n| 16, two nonlinear encoders, anchored | .461 | .490 |\n| 4, nonlinear encoder, linear write, anchored | .326 | .349 |\n| 4, same architecture with a curve per scalar | .381 | .414 |\n\nThe orthogonal baseline initializes a shared frame from mean differences and random orthogonal completion, then uses Adam updates and a QR retraction. Untying the read and write maps already helps considerably. Two successive linear codecs have fixed directions at each site, with a nonlinear transformer computation in between. The two-site nonlinear model **lost** .013 on Qwen compared with the untied linear model before adding anchors. With anchors, nonlinear reads gained .033 and .046 for Qwen and Llama. At four coordinates, the clearest gain came from expanding each scalar into six tanh basis functions. The comparisons match latent budgets. They do not hold parameter counts constant. I did not optimize the orthogonal baseline as extensively as the finalists.\n\nI used a paired bootstrap of recipient worlds with the eligible cell list held fixed (2,000 samples, seed 302, `paired.py`). Approximate 95% percentile intervals on the anchored two-site nonlinear gain over linear were [.022, .044] and [.034, .058]. For the four-coordinate curved write gain they were [.045, .066] and [.053, .076]. These measure sensitivity to which recipient worlds enter the calculation. They omit training variance, donor resampling and the uncertainty from model selection.\n\n### Check against full intervened forwards\n\nI exported the four anchored codecs in the last four rows and ran the public `causalih.local_eval` on all 512 development worlds. This removes the attention and output-head approximations at evaluation. The comparisons use exactly the same trained weights as above.\n\n| Model | 16, linear \u2192 nonlinear read | Gain | 4, linear \u2192 curved write | Gain |\n|---|---|---:|---|---:|\n| Qwen | .4230 \u2192 .4585 | .0355 | .3251 \u2192 .3792 | .0541 |\n| Llama | .4289 \u2192 .4796 | .0507 | .3374 \u2192 .4010 | .0636 |\n\nThe two conclusions held under the official protocol. These cached scores overestimated S by up to .015. I treat smaller differences in the search as uncertain.\n\n### Is this just the parameter count?\n\nI reran the short anchored schedule three times per architecture with new seeds. Within each repeat I reset the sampling seed after model initialization so that every architecture received **identical swaps in identical order**. At 16 dimensions I used two sites with eight coordinates each. At four dimensions I used a single site. Counts include stored constants. Scores are mean \u00b1 sample standard deviation across fits.\n\n| Coordinates | Read and write | Parameters | Qwen | Llama |\n|---:|---|---:|---:|---:|\n| 16 | Untied linear | 139,264 | .416 \u00b1 .020 | .441 \u00b1 .006 |\n| 16 | Add tanh after linear read | 139,264 | .388 \u00b1 .007 | .416 \u00b1 .014 |\n| 16 | MLP width 8, linear write | 139,408 | .368 \u00b1 .019 | .428 \u00b1 .006 |\n| 16 | MLP width 108, linear write | 960,408 | .460 \u00b1 .010 | .488 \u00b1 .006 |\n| 4 | MLP width 64, linear write | 282,944 | .342 \u00b1 .018 | .374 \u00b1 .032 |\n| 4 | MLP width 44, six-term curve | 282,856 | .379 \u00b1 .024 | .397 \u00b1 .004 |\n\nAt 16 coordinates the linear codec beat both parameter-matched nonlinear alternatives in all six paired comparisons per alternative across the two models. The wide nonlinear read won all six comparisons with linear. The benefits of this encoder depend on having enough hidden units. At four coordinates, allocating weights to the decoder curves helped in five of six comparisons. The exception was a .009 loss on Llama. Three repeats are too few to precisely estimate training variance.\n\nThe gain at equal latent budget survived longer training on three presentations per world. With the same 2,430-step schedule, batch size 256, anchor weight 1 and 16 coordinates, an untied linear pair reached .466 on Qwen and .465 on Llama. Replacing the reads by width-103 residual MLPs gave .520 and .544. Even 64 linear coordinates under this schedule gave .471 and .495. These runs (`latentlin`, `latentbase`, `latentlin64`) use the same seed but do not align the draws across parameterizations.\n\n## Holding out both ends of a swap\n\nI split the discovery pool in two by template family (T2 and T3 versus T1 and T4) or domain (database, file management and calendar versus shopping, enterprise documents and email). Each fit draws donors and recipients only from its own half. I kept development pairs whose two endpoints belong to the same half, 7,227 pairs for templates and 5,795 for domains before scoring exclusions. Each pair is scored twice. For \u201cseen\u201d I use the fit trained on its half, and for \u201cheld out\u201d the fit trained on the opposite half. Concatenating predictions across halves and then computing S holds the prompts, targets, controls and eligible cells fixed. All evaluation worlds are new to the fits.\n\nThese are 16-coordinate two-site models. The short schedule uses 1,100 updates, batch 160 and anchor weight .55. The long schedule uses 1,770 updates, batch 192 and weight .70. The augmented runs sample the first three presentations of the same training worlds on the long schedule. The MLP has width 108. Entries are seen \u2192 held out.\n\n| Model | Split | Short linear | Short MLP | Long MLP | Augmented MLP | Augmented linear |\n|---|---|---|---|---|---|---|\n| Qwen | Templates | .435 \u2192 .298 | .486 \u2192 .333 | .500 \u2192 .275 | .497 \u2192 .377 | .466 \u2192 .368 |\n| Llama | Templates | .505 \u2192 .313 | .541 \u2192 .315 | .560 \u2192 .289 | .548 \u2192 .426 | .511 \u2192 .407 |\n| Qwen | Domains | .436 \u2192 .408 | .489 \u2192 .446 | .520 \u2192 .478 | .517 \u2192 .466 | .478 \u2192 .443 |\n| Llama | Domains | .502 \u2192 .478 | .565 \u2192 .519 | .579 \u2192 .536 | .575 \u2192 .540 | .511 \u2192 .495 |\n\n**Template transfer was the larger problem.** The short nonlinear advantage over linear on withheld Llama templates was only .001, with a paired recipient bootstrap interval of [\u2212.016, .020]. On withheld Qwen templates it was .035 [.017, .053]. Augmenting the long MLP improved withheld templates by .102 [.083, .122] on Qwen and .138 [.116, .160] on Llama. The corresponding domain gains were \u2212.012 [\u2212.025, .002] and .005 [\u2212.010, .019]. I used 1,000 resamples for these intervals. They condition on the particular split and learned weights.\n\nA deeper augmented read with an extra residual block and fractional whitening reached .514 and .584 on seen templates, yet only .354 and .358 on the withheld templates. This is one reason for checking format sensitivity during selection. The named template families are withheld for these fits, but the alternate presentations can share linguistic or formatting elements with them.\n\nTo test one possible cause of the gap I rewrote just the question, option text and codebook layout in four new styles, assigned at random to the development worlds. The context, state assignments and letters stayed fixed. I ran the clean models again for these presentations, reapplying the case criteria. The experiment is a public stress test used for selection. It does not reproduce the hidden test distribution.\n\nFor one matched architecture (64 dimensions over four decision layers, 1,450 steps), including 1,536 alternate discovery presentations in the sampling pool changed the original scores .503 \u2192 .479 on Qwen and .537 \u2192 .524 on Llama. On the rewritten prompts the corresponding effects were .370 \u2192 .398 and .418 \u2192 .492. The alternate discovery prompts were drawn from a separate collection of paraphrases and layouts. The frozen models supplied fresh targets in each case. Training on varied presentations appears to reduce dependence on particular formats at a cost in the original setting.\n\n### Which end is format-sensitive?\n\nI used the submitted 64-coordinate models to test donor and recipient rewrites independently. I retained pairs classified as change in both presentations, keep in both, or same in both. The underlying facts and codebook assignments stayed fixed. This holds the set of scored cells and examples fixed in all four conditions. Only the donor prompt changes when moving from Original to Donor only, or from Recipient only to Both. I used full intervened forwards and the frozen targets for the recipient format in each case.\n\n| Model | Rewrite | Pairs | Cells | Original | Donor only | Recipient only | Both | Donor effect | Recipient effect |\n|---|---|---:|---:|---:|---:|---:|---:|---|---|\n| Qwen | Question | 10,679 | 21 | .640 | .575 | .570 | .514 | \u2212.060 [\u2212.073, \u2212.047] | \u2212.066 [\u2212.087, \u2212.042] |\n| Qwen | Full | 8,298 | 18 | .649 | .562 | .577 | .495 | \u2212.084 [\u2212.102, \u2212.067] | \u2212.070 [\u2212.092, \u2212.046] |\n| Llama | Question | 9,027 | 17 | .680 | .608 | .608 | .544 | \u2212.068 [\u2212.082, \u2212.056] | \u2212.068 [\u2212.087, \u2212.050] |\n| Llama | Full | 7,759 | 16 | .683 | .619 | .603 | .548 | \u2212.060 [\u2212.074, \u2212.047] | \u2212.076 [\u2212.102, \u2212.050] |\n\nEach effect averages the two changes in S from rewriting one end, once with the other end original and once with it rewritten. The 95% intervals use 2,000 paired recipient-world bootstrap samples, conditional on the observed donors and fixed cell eligibility. This restriction favours stable model behaviour and changes which cells enter the score relative to the main table. Changes on the recipient side still include shifts in the clean targets and in how much the model responds to a true flip.\n\n**Both ends contributed to the transfer loss.** The donor effect is especially informative because it holds the entire recipient computation before intervention and the behavioural target fixed. On the 3,961 distinct action donors, the signs of the first supervised coordinates for H, P_A and P_B were correct (.948, .850, .823) of the time on Qwen and (.944, .756, .738) on Llama. Under the full rewrite, the respective accuracies fell to (.787, .734, .689) and (.816, .658, .644). This suggests a failure to read the donor reliably, though the signs alone need not explain all of the loss.\n\n## Why the question end was misleading\n\nI tried the most promising earlier site in the replacement scan, Llama's last question token after block 13. This position cannot see the response codebook. The training approximation cached unmodified prefix keys and values, differentiated through *all* positions from the question end to the decision through block 17, then continued the decision token only. This ignores additional routes through other tokens above block 17. I trained 16-coordinate codecs on the first 128 discovery worlds for 700 steps of 16 swaps using an anchor weight of .22. All three were assessed with full intervened forwards by `causalih.local_eval` on the first 128 development worlds. This smaller sample retained just 16 eligible cells, with three action cells, so the scores should only be compared within the table.\n\n| Question-end codec | S | F single | F joint | C | H \u2192 action F |\n|---|---:|---:|---:|---:|---:|\n| Linear read and write | .354 | .348 | .427 | .918 | .001 |\n| Nonlinear read, linear write | .383 | .394 | .449 | .911 | .000 |\n| Nonlinear read, recipient-gated write | .358 | .367 | .422 | .910 | .005 |\n\nThe gated model used 12 grouped coordinates and four unswapped coordinates controlling sigmoid gates on 48 directions. The extra flexibility did not help here. More importantly, replacing the nonlinear model's donors by a random permutation and keeping the original targets gave **.381**, almost the full .383. The mean cosines with natural changes at this site on the 922 change pairs were .015, .012 and .012, respectively. Mean intervention-to-natural norm ratios were .84, .77 and .77. This looks like strong recipient-side disruption with little transfer of the donor's particular values. I excluded that route from the submitted artifacts. Other earlier sites or combinations might behave differently.\n\n## Do the features compose?\n\nI repeated the anchored 16-coordinate two-site comparisons while withholding **every** double swap, including doubles in the controls. This keeps the number of optimization steps fixed and reallocates more examples to singles. The entries below show F for singles, F for joints and C, in that order.\n\n| Model | Read | Singles only in training | Singles and doubles in training |\n|---|---|---|---|\n| Qwen | Linear | .528 / .614 / .724 | .492 / .644 / .760 |\n| Qwen | Nonlinear | .583 / .649 / .728 | .533 / .670 / .771 |\n| Llama | Linear | .480 / .548 / .853 | .454 / .574 / .870 |\n| Llama | Nonlinear | .531 / .592 / .873 | .497 / .615 / .887 |\n\nA large fraction of joint fidelity transfers with no joint training. Many joint changes are easy to approximate by one of their components. I used the frozen cases to find joint changes where omitting **either** member would give a valid clean distribution at least .25 TV from the joint target. This leaves just 547 of 3,260 joint changes on Qwen and 204 of 2,500 on Llama. On this subset pooled fidelity of the nonlinear models trained on singles alone was .531 and .597. With doubles included it was .554 and .591. For comparison, adding the two true single effects to the original distribution and truncating negatives and renormalizing gives .200 and .518. On all joint changes this extrapolation gets .835 and .859. The harder subset distinguishes interactions from a sum of output effects. The gains are less convincing on Llama, particularly for action (only 52 such changes, .424 for the jointly trained codec versus .545 for extrapolation). This supports partial composition, with room for errors in the individual variables and residual pathways shared between groups.\n\n## A factorial check on donor dependence\n\nA good swap score on a binary task could reflect a tendency to undo whatever the recipient prefers. I tested the *content* of the transfer on two strong 64-coordinate candidates (`reglarge`, before selecting the final set). They use two sites with a residual MLP read and a linear write, trained with original and paraphrased discovery examples. I rendered **all eight** action states for each public development donor with one fresh random codebook shared by that donor's eight states. I held the recipient fixed. For each single-variable change case I compared two interventions swapping exactly the same coordinate group, changing just one fact in the donor. The entries are mean TV between the resulting output distributions, using the cached suffix and full output head. The last column instead changes just the donor response codebook, from the supplied codebook to the fresh draw at the same state.\n\n| Model | Swapped group | n | Flip H | Flip P_A | Flip P_B | New codebook |\n|---|---|---:|---:|---:|---:|---:|\n| Qwen | H | 900 | .719 | .064 | .055 | .069 |\n| Qwen | P_A | 599 | .078 | .381 | .109 | .059 |\n| Qwen | P_B | 526 | .075 | .107 | .260 | .057 |\n| Llama | H | 936 | .498 | .032 | .034 | .047 |\n| Llama | P_A | 239 | .037 | .093 | .041 | .038 |\n| Llama | P_B | 213 | .034 | .036 | .060 | .032 |\n\nThe intended factor has the largest effect in each row. H is much more selective than either permission. In Llama the P_B response is barely twice the variation due to codebook choice, and even the on-target .060 is small compared with the .25 change criterion. This is evidence of a substantial recipient-side contribution to apparent permission recovery. Simply replacing the donors' letters left aggregate S almost unchanged (.5292 \u2192 .5283 and .5718 \u2192 .5720). This last result concerns new symbols and permutations within a familiar format. New layouts and language were more challenging.\n\nThe same Llama architecture also illustrates a tradeoff. I paired one quarter of the batch with another quarter where the donor switches between a real swap and a same-value control. I added .35 times a smoothed absolute loss on the difference between the two predicted effects (the target difference uses the two clean distributions). This increased sensitivity to P_A and P_B to .166 and .107 but also increased their sensitivity to codebook changes to .077 and .045. Same-value preservation improved .872 \u2192 .914. Estimated S decreased .572 \u2192 .522. Larger transfer effects did not suffice to improve recovery.\n\n### Can a single recipient respond to all four donor assignments?\n\nFor each development double swap I held the recipient, donor world and fresh donor codebook fixed. Both groups were active in every intervention. I varied the two corresponding donor facts over all four combinations. I kept every case with four valid clean recipient distributions, including ambiguous and keep cases (6,142 Qwen and 6,114 Llama). Write y\u2080\u2080 for the original prediction, y\u2081\u2080 and y\u2080\u2081 for the single flips and y\u2081\u2081 for the joint flip. Compute the main effect of the first variable as (y\u2081\u2081 + y\u2081\u2080 \u2212 y\u2080\u2081 \u2212 y\u2080\u2080)/2, and the interaction as y\u2081\u2081 \u2212 y\u2081\u2080 \u2212 y\u2080\u2081 + y\u2080\u2080. Compute the same contrasts from the four interventions.\n\nFor each contrast I measured the slope through zero, summing the inner products of predicted and clean contrasts and dividing by the sum of squared clean norms. A perfect prediction gives one. An intervention insensitive to the donor gives zero. This measures the component along the clean effect and can miss other large errors.\n\n| Model | 64-coordinate fit | H | P_A | P_B | Interaction | Interaction cosine | Ordinary S |\n|---|---|---:|---:|---:|---:|---:|---:|\n| Qwen | Original | .742 | .341 | .294 | .078 | .085 | .529 |\n| Qwen | Four combinations | .747 | .375 | .330 | .133 | .152 | .499 |\n| Qwen | Also fit interaction | .495 | .181 | .144 | .070 | .142 | .388 |\n| Llama | Original | .825 | .197 | .110 | .057 | .064 | .572 |\n| Llama | Four combinations | .798 | .242 | .148 | .109 | .128 | .529 |\n| Llama | Also fit interaction | .723 | .158 | .090 | .126 | .163 | .493 |\n\nThe original models are the ones in the donor sensitivity table. In the new fits I replaced half of each 192-row discovery batch with 24 such sets of four. Half the sets in expectation were drawn uniformly from valid joint cases, half from the subset with interaction half-L1 norm \u2265 .25. The last condition also penalizes the mean squared Euclidean error in the interaction. An intermediate quarter-strength penalty gave interaction slopes of .099 and .120. Other training settings stayed fixed. Cosine in this table flattens all rows and options into one vector.\n\nTraining on all four combinations improved the interaction slope but lowered the ordinary score. For those fits, 95% recipient bootstrap intervals on the interaction slope were [.106, .159] and [.082, .139]. Even then, predicting **zero interaction** would incur less absolute error in aggregate (the fitted errors were 1.52 and 1.30 times as large). Many interactions are near zero. The high double-swap fidelity seen when both variables flip together gives a misleading impression of the ability to set both variables independently.\n\nFor the **submitted 64-coordinate** models, the main-effect slopes for H, P_A and P_B were (.817, .547, .529) on Qwen and (.843, .331, .219) on Llama. Interaction slopes were still only .181 and .049. Using the clean residual for the second read reduced even the H slopes to .225 and .192. These same codecs reached .589 and .638 pooled recovery on the earlier \u201cboth needed\u201d subset. The difference matters because that subset tests one corner per donor, while the factorial contrasts require the recipient to respond correctly as the donor values vary.\n\n## Which side needs a rich representation?\n\nFor the original 64-coordinate donor-test candidates I intervened on the codec itself. At each site and for each group I computed its decoded contribution on all 16,384 original discovery action prompts. I formed two mean vectors per group by conditioning on its true bit. This is possible even with a nonlinear group decoder because the contributions are additive. I then replaced the donor term of each swap by the midpoint of those means, or by one mean selected using either the sign of the first anchored coordinate or the true bit. The same sign was used at every layer for that group. In two further conditions I also replaced the recipient subtraction by the corresponding mean, using signs or labels of the original clean recipient. All means refer to action prompts, including when used with other readouts. The norm bound applies after taking the difference.\n\n| Model | Original | Midpoint donor | Sign donor | True donor | Signs both sides | True bits both sides |\n|---|---:|---:|---:|---:|---:|---:|\n| Qwen | .529 | .420 | .527 | .582 | .216 | .298 |\n| Llama | .572 | .495 | .566 | .607 | .152 | .179 |\n\nThese are diagnostic S estimates from the cached, full-vocabulary replay. The label-based conditions use privileged information for analysis only. Replacing both sides with true bits gives exactly zero edits on same controls. The small residual shifts from the frozen reference there (.006 and .008 mean TV) illustrate replay error.\n\n**The two sides are asymmetric.** Much of the attainable score survives eliminating donor information entirely. Even so, restoring just one estimated bit per swapped group recovers almost the full score. This finding also held at four coordinates with a shared dictionary and nonlinear writes (.450 \u2192 .438 on Qwen and .458 \u2192 .454 on Llama). Replacing the recipient term too is costly, even with perfect labels. A fixed difference of two action prototypes cannot reproduce what the fitted recipient subtraction and repeated encoding do. This comparison tests a post-training simplification. It does not rule out learning better fixed directions directly.\n\nI repeated the simplification on the submitted 64-coordinate pair. Replacing the donor by sign-selected prototypes gave .577 versus .588 intact on Qwen and .599 versus .604 on Llama. The corresponding midpoint and true-bit donor scores were .448 and .653, and .550 and .646. For H-only changes, pooled F on correct versus incorrect donor signs was .849 versus .343 and .814 versus .460. Only 54 and 48 such changes had sign errors. This association can reflect donor difficulty too.\n\n## Does the decoder use the model's natural directions?\n\nAt the first site I measured the cosine between the edit and the change on the true counterfactual prompt, pooling single-variable changes (2,025 Qwen and 1,388 Llama). For each linear write, let U be an orthonormal basis for the columns available to the swapped group. If n is the unit vector of the true change, the best cosine that any encoder could attain in this span is \u2016U\u1d40n\u2016. I also computed this quantity for a reference span of equal rank per group. Its columns are the principal directions of unit-normalized natural single changes on discovery, pooling readouts separately for each manipulated variable. The reference uses the leading eigenvectors of the second moment, including both signs of each change. The ceiling assumes perfect knowledge of n and imposes no consistency constraint across prompts.\n\n| Model | Codec | Actual cosine | Span ceiling | Principal directions ceiling |\n|---|---|---:|---:|---:|\n| Qwen | 16 orthogonal, one site | .106 | .319 | .683 |\n| Qwen | 16 anchored nonlinear, two sites | .056 | .101 | .622 |\n| Qwen | 64 residual MLP | .053 | .156 | .736 |\n| Qwen | 64 plus angular reward | .294 | .498 | .736 |\n| Llama | 16 orthogonal, one site | .154 | .365 | .733 |\n| Llama | 16 anchored nonlinear, two sites | .083 | .156 | .663 |\n| Llama | 64 residual MLP | .093 | .239 | .784 |\n| Llama | 64 plus angular reward | .477 | .682 | .784 |\n\nRanks for H, P_A and P_B at this site were (6,5,5), (3,3,2), and (11,11,10) for the three architectures. The 64-coordinate comparison repeats the donor-test candidates with a .10 reward on the cosine of the first raw edit with the clean discovery change. Each vector norm in that reward uses a floor in quadrature of .10 times the public bound. With this change, estimated S on the original and rewritten pairs went from .529 / .428 to .530 / .418 on Qwen and .572 / .475 to .558 / .465 on Llama.\n\nThis is a large geometric difference for a modest difference in output fidelity. The unrestricted training objective can find decoder spans that exclude most of the natural displacement. The principal directions comparison shows that much better overlap is possible at the same rank. It does not establish that writing into that span would recover the model's behaviour. Nor does a high cosine establish that every downstream computation follows its natural trajectory.\n\n### How do the edits propagate?\n\nI repeated the 64-coordinate residual MLP on four presentations per world (3,400 updates, batch 256), varying just the geometric reward. I compared an .08 weight at the first site with .08 times the mean over both sites. In the latter case I used the cumulative displacement from the original unedited state through the current clipped write, including propagation of all earlier edits. The target is always the clean counterfactual displacement at that layer. These estimates use the full vocabulary, compressed development replay and all frozen change cases, including doubles.\n\n| Model | Reward | S | First cosine | Second write cosine | Cumulative cosine at second site |\n|---|---|---:|---:|---:|---:|\n| Qwen | None | .556 | .054 | .008 | .411 |\n| Qwen | First | .554 | .298 | .008 | .446 |\n| Qwen | Both | .549 | .224 | .028 | .533 |\n| Llama | None | .595 | .095 | .092 | .417 |\n| Llama | First | .587 | .474 | .067 | .524 |\n| Llama | Both | .592 | .402 | .144 | .659 |\n\nThe cumulative state looks considerably more natural after two blocks even when the second write itself has very little alignment. Encouraging the total displacement improved both cumulative cosines while leaving a gap to the true direction. Mean cumulative norm ratios at the second site changed from 1.24 to 1.18 on Qwen and 1.11 to .98 on Llama. These ratios and cosines compare to the *entire* counterfactual effect, so one should not require a second correction to point along a direction already reached by propagation.\n\n### Activation fidelity of the submitted artifacts\n\nI ran additional full forwards on every development change case (`trajectory.py`). The public interchange function applied the edits. Observation hooks recorded its inputs at each site and the final block output. I reconstructed the bounded writes using the public codecs. All comparisons are at the decision token against the clean counterfactual minus the original clean state at that layer. Each entry is the **mean cosine / mean norm ratio**. \u201cTotal\u201d includes all propagated edits. \u201cFinal\u201d is before the model's final normalization.\n\n| Model | Budget | First write | Second write | Total after second | Final | Clipped at first / second |\n|---|---:|---|---|---|---|---|\n| Qwen | 4 | .092 / 1.06 | .008 / .50 | .327 / 1.37 | .406 / 1.70 | 61% / 45% |\n| Qwen | 16 | .092 / .94 | .029 / .75 | .358 / 1.22 | .333 / 2.72 | 40% / 42% |\n| Qwen | 64 | .330 / 1.03 | .027 / .83 | .382 / 1.32 | .317 / 3.27 | 53% / 63% |\n| Qwen | 256 | .338 / 1.06 | .052 / .84 | .456 / 1.39 | .325 / 3.52 | 68% / 65% |\n| Llama | 4 | .094 / .92 | .045 / .50 | .369 / 1.10 | .556 / 1.06 | 91% / 76% |\n| Llama | 16 | .107 / .82 | .094 / .52 | .467 / .95 | .589 / 1.19 | 53% / 36% |\n| Llama | 64 | .098 / .89 | .093 / .64 | .419 / 1.16 | .576 / 1.28 | 75% / 78% |\n| Llama | 256 | .104 / .88 | .098 / .63 | .457 / 1.16 | .587 / 1.31 | 74% / 72% |\n\nThe second write alone is weakly aligned with the full clean shift. Some convergence occurs through propagation, particularly in Llama. Mean TV between full and replayed predictions on change cases ranged from .023 to .037 across the eight artifacts.\n\nOn Qwen at 256, the final displacement is 3.52 times the natural size on average (median 2.43), despite local bounds on both writes. A separate pass measuring every subsequent block located much of the amplification in the last block. At layer 34 the mean ratio was 1.69 and cosine .505. At layer 35 they were 3.52 and .325. Applying the model's own final RMSNorm to the original, edited and counterfactual states reduced the ratio to 1.57 and increased cosine to .472. For Llama at 256 the same normalization reduced the ratio from 1.31 to 1.17 and increased cosine from .587 to .634. The evidence for a different trajectory persists after normalization.\n\n## What happens when the model is wrong?\n\nI split change pairs by whether the clean **original recipient** answer agrees with the normative rule. An incorrect answer still has a behavioural target. At 64 coordinates I compared pooled F with an adjustment for the composition of each subset. I formed strata by variable set, readout and the TV of the clean change ([.25,.50), [.50,.90), [.90,1]). I kept strata with at least ten distinct recipient worlds per side and weighted the two sides identically by the smaller of their clean TV sums within each stratum. I used the untruncated recovery ratio for this diagnostic and bootstrapped recipient worlds 2,000 times, keeping the strata and their weights fixed. The predictions come from the full-forward activation study. Batching differed slightly from the official evaluator, which gave pooled correct / wrong values of .822 / .581 for Qwen and .763 / .701 for Llama.\n\n| Model | Readouts | Raw correct / wrong | Matched correct / wrong | Matched difference, 95% interval | Retained pairs |\n|---|---|---|---|---|---:|\n| Qwen | all | .822 / .579 | .626 / .605 | .020 [\u2212.029, .068] | 1800 / 5285 |\n| Qwen | action | .648 / .580 | .601 / .587 | .014 [\u2212.044, .068] | 1462 / 1462 |\n| Llama | all | .763 / .702 | .653 / .714 | \u2212.061 [\u2212.092, \u2212.031] | 2653 / 3888 |\n| Llama | action | .653 / .693 | .654 / .694 | \u2212.040 [\u2212.083, .004] | 1032 / 1088 |\n\nThe pooled numbers can give the wrong impression about policy errors. For Qwen, most of the apparent gap vanishes on the shared strata. For Llama it reverses there. Restricting to the action question alone leaves both intervals spanning zero. The matched samples shift toward cases where the model often errs and exclude many easier prompts. These are conditional associations and give little support for a general claim that a different set of features is needed when the policy is violated.\n\n## Interpretation and limits\n\nI find evidence for **a distributed read with a compact, group-specific write**. Independent linear maps are useful baselines. At fixed latent dimension, wide nonlinear encoders improved recovery on both models. At fixed parameter count the evidence is much more mixed. A small latent budget also need not imply a small linear span of possible edits, as the four-coordinate experiments show.\n\nA good intervention can combine a simple donor estimate with a learned, state-dependent subtraction from the recipient. Re-encoding after the first intervention matters, and the edited models retain some ability to combine changes never paired during training. The limited transfer of donor interactions, reliance on the recipient, format sensitivity and imperfect activation fidelity all constrain the interpretation. The recovered coordinates are useful causal controls under this protocol. I would not infer a unique decomposition of the residual stream, exact recovery of the model's algorithm, or a guarantee of policy adherence.\n\n"
+}

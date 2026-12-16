@@ -1,0 +1,8 @@
+OK       qwen3-8b       k=4    params=    273606/294944     latent=4  
+OK       qwen3-8b       k=16   params=    910960/1081472    latent=16  
+OK       qwen3-8b       k=64   params=   3541792/4227584    latent=64  
+OK       qwen3-8b       k=256  params=   9570560/16812032   latent=256  
+OK       llama3.1-8b    k=4    params=    286900/294944     latent=4  
+OK       llama3.1-8b    k=16   params=   1045232/1081472    latent=16  
+OK       llama3.1-8b    k=64   params=   3684224/4227584    latent=64  
+OK       llama3.1-8b    k=256  params=   9570560/16812032   latent=256  

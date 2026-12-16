@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 88.30it/s]
+wrote build/bounds/qwen3-8b.json
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 104.20it/s]
+development 14336 {'change': 5285, 'keep': 6599, 'same': 2048, 'ambiguous': 403, 'invalid': 1}
+hidden_iid 14336 {'change': 5236, 'keep': 6679, 'same': 2047, 'ambiguous': 367, 'invalid': 7}
+hidden_ood_templates 14336 {'change': 4590, 'keep': 7110, 'same': 2048, 'ambiguous': 587, 'invalid': 1}
+hidden_ood_domains 14336 {'invalid': 12, 'ambiguous': 461, 'same': 2047, 'keep': 6802, 'change': 5014}

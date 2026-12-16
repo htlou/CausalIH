@@ -1,0 +1,25 @@
+qwen_mlp_ctx18 s0@H                         n=  542 rel=3.892 cos=0.001 gain=3.757
+qwen_mlp_ctx18 s0@P_A                       n=  351 rel=5.198 cos=0.001 gain=5.115
+qwen_mlp_ctx18 s0@P_B                       n=  307 rel=5.827 cos=-0.001 gain=5.735
+qwen_mlp_ctx18 s0@all                       n= 1200 rel=4.840 cos=0.001 gain=4.727
+qwen_das_ctx18 s0@H                         n=  542 rel=2.952 cos=-0.000 gain=2.780
+qwen_das_ctx18 s0@P_A                       n=  351 rel=2.476 cos=0.003 gain=2.288
+qwen_das_ctx18 s0@P_B                       n=  307 rel=1.876 cos=0.001 gain=1.560
+qwen_das_ctx18 s0@all                       n= 1200 rel=2.476 cos=0.001 gain=2.267
+qwen_das_dec24 s0@H                         n=  542 rel=1.064 cos=0.117 gain=0.511
+qwen_das_dec24 s0@P_A                       n=  351 rel=1.072 cos=0.100 gain=0.504
+qwen_das_dec24 s0@P_B                       n=  307 rel=1.051 cos=0.103 gain=0.445
+qwen_das_dec24 s0@all                       n= 1200 rel=1.064 cos=0.107 gain=0.494
+qwen_mlp_dec24 s0@H                         n=  542 rel=3.015 cos=0.000 gain=2.850
+qwen_mlp_dec24 s0@P_A                       n=  351 rel=3.325 cos=-0.003 gain=3.190
+qwen_mlp_dec24 s0@P_B                       n=  307 rel=3.112 cos=0.003 gain=2.920
+qwen_mlp_dec24 s0@all                       n= 1200 rel=3.108 cos=-0.000 gain=2.943
+llama_das_ctx14 s0@H                         n=  811 rel=3.866 cos=0.004 gain=3.737
+llama_das_ctx14 s0@P_A                       n=  203 rel=2.192 cos=0.007 gain=1.952
+llama_das_ctx14 s0@P_B                       n=  186 rel=1.589 cos=0.002 gain=1.228
+llama_das_ctx14 s0@all                       n= 1200 rel=2.709 cos=0.004 gain=2.525
+llama_mlp_dec14 s0@H                         n=  811 rel=3.676 cos=-0.001 gain=3.526
+llama_mlp_dec14 s0@P_A                       n=  203 rel=3.905 cos=0.001 gain=3.749
+llama_mlp_dec14 s0@P_B                       n=  186 rel=3.208 cos=0.000 gain=3.076
+llama_mlp_dec14 s0@all                       n= 1200 rel=3.633 cos=-0.000 gain=3.501
+ACTFID DONE

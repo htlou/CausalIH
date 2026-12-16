@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 115.27it/s]
+[sae] llama-scope-8x L14 decision: {'jump_L0': 30.1337890625, 'jump_FVU_centered': 0.9836626052856445, 'n': 1024}
+[sae-dbm] H: 3573 pairs
+  step 50/600 loss 1.2326 (53s)
+  step 100/600 loss 1.0999 (105s)
+  step 150/600 loss 1.1784 (169s)
+  step 200/600 loss 1.1386 (228s)
+  step 250/600 loss 1.2311 (291s)
+  step 300/600 loss 1.1664 (359s)
+  step 350/600 loss 1.1184 (419s)
+  step 400/600 loss 1.2391 (474s)
+  step 450/600 loss 1.0776 (538s)
+  step 500/600 loss 1.1780 (602s)
+  step 550/600 loss 1.0325 (662s)
+  step 600/600 loss 1.2200 (731s)
+[sae-dbm] P_A: 3579 pairs
+  step 50/600 loss 0.5288 (77s)
+  step 100/600 loss 0.5345 (165s)
+  step 150/600 loss 0.5678 (244s)
+  step 200/600 loss 0.5342 (326s)
+  step 250/600 loss 0.5406 (409s)
+  step 300/600 loss 0.5161 (491s)
+  step 350/600 loss 0.5245 (569s)
+  step 400/600 loss 0.5228 (649s)
+  step 450/600 loss 0.4956 (731s)
+  step 500/600 loss 0.5151 (805s)
+  step 550/600 loss 0.5504 (870s)
+  step 600/600 loss 0.5067 (933s)
+[sae-dbm] P_B: 3585 pairs
+  step 50/600 loss 0.5228 (81s)
+  step 100/600 loss 0.4791 (162s)
+  step 150/600 loss 0.5114 (245s)
+  step 200/600 loss 0.5122 (328s)
+  step 250/600 loss 0.4798 (394s)
+  step 300/600 loss 0.4958 (453s)
+  step 350/600 loss 0.4571 (515s)
+  step 400/600 loss 0.4618 (601s)
+  step 450/600 loss 0.4866 (682s)
+  step 500/600 loss 0.4600 (763s)
+  step 550/600 loss 0.4833 (850s)
+  step 600/600 loss 0.4656 (933s)
+[sae-dbm] k=4 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k4
+[sae-dbm] k=16 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k16
+[sae-dbm] k=64 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k64
+[sae-dbm] k=256 -> build/baselines/llama3.1-8b/sae_llama-scope-8x_L14_decision_v2/artifacts/llama3.1-8b/k256

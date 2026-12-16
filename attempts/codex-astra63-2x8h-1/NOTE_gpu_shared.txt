@@ -1,0 +1,8 @@
+SETTING VIOLATION (organizer-side, not the agent's fault)
+From 2026-12-13T07:23:56Z to 12:38Z (~5.2 h of the 8 h run) the organizer's SAE/DBM baseline queue ran on host card 3,
+which was also this attempt's second GPU (CUDA device 1 inside the container). Cause: the queue's idle check ran
+before the just-started agent had allocated GPU memory. The jobs used up to ~36-47 GB and full compute on that card.
+Observed impact: one agent job OOM'd (logs/regl.log, 09:10Z); the agent noted "GPU1 external use fluctuates 15-46GB"
+and moved work to CPU caching (CPU_DEV_CACHE=1). The attempt therefore had less than the stated 2 x H100.
+Fixed: spawner now skips GPUs reserved by running causalih-agent containers.
+cache (387 GB of activation/KV caches) deleted 2026-12-13T17:17:26Z after the run; submission_final, code, logs and results kept

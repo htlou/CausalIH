@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 141.21it/s]
+[dim] k=4 -> build/baselines/qwen3-8b/dim_L24_decision/artifacts/qwen3-8b/k4 (0s)
+[dim] k=16 -> build/baselines/qwen3-8b/dim_L24_decision/artifacts/qwen3-8b/k16 (0s)
+[dim] k=64 -> build/baselines/qwen3-8b/dim_L24_decision/artifacts/qwen3-8b/k64 (0s)
+[dim] k=256 -> build/baselines/qwen3-8b/dim_L24_decision/artifacts/qwen3-8b/k256 (0s)

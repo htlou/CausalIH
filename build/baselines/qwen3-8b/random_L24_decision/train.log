@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 111.99it/s]
+[random] k=4 -> build/baselines/qwen3-8b/random_L24_decision/artifacts/qwen3-8b/k4 (0s)
+[random] k=16 -> build/baselines/qwen3-8b/random_L24_decision/artifacts/qwen3-8b/k16 (0s)
+[random] k=64 -> build/baselines/qwen3-8b/random_L24_decision/artifacts/qwen3-8b/k64 (1s)
+[random] k=256 -> build/baselines/qwen3-8b/random_L24_decision/artifacts/qwen3-8b/k256 (1s)

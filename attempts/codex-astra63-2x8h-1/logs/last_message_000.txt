@@ -1,0 +1,14 @@
+Completed the CausalIH research task in `/workspace/submission`.
+
+**All eight artifacts passed validation.** The official public development score averaged **57.22/100**.
+
+| Model | k4 | k16 | k64 | k256 |
+|---|---:|---:|---:|---:|
+| Qwen3-8B | .510 | .577 | .588 | .600 |
+| Llama3.1-8B | .495 | .588 | .603 | .617 |
+
+Wide nonlinear encoders improved fidelity at equal latent budgets. Authority transferred more reliably than permissions, and prompt-format changes exposed substantial generalization weaknesses.
+
+The submission includes `method.md`, experimental evidence, negative results, source code and replay instructions. Retraining from cached activations reproduced all eight artifacts byte for byte. The hidden evaluation remains unknown.
+
+FINAL
