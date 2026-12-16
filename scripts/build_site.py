@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Build the CausalIH project page (docs/index.html, served by GitHub Pages at https://htlou.com/CausalIH/).
+"""Build the CausalIH project page (docs/index.html), published at https://lab.htlou.com/CausalIH/.
+
+`~/bin/lab-sync docs CausalIH` mirrors docs/ to the R2 bucket behind lab.htlou.com (timer lab-sync@CausalIH, every 5 min).
 
 The one-pager Claude Doc is the source of truth. To sync the page after editing the doc:
   1. export the doc as Markdown to docs/one-pager.md and as PDF to ONE_PAGER.pdf
@@ -238,7 +240,6 @@ def main() -> None:
     body, date = render_body(md)
     (DOCS / "index.html").write_text(PAGE.format(body=body, date=html.escape(date), repo=REPO, blob=BLOB))
     shutil.copyfile(ROOT / "ONE_PAGER.pdf", DOCS / "ONE_PAGER.pdf")
-    (DOCS / ".nojekyll").write_text("")
     print(f"wrote {DOCS / 'index.html'} ({date})")
 
 

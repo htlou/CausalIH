@@ -54,7 +54,7 @@ CausalIH is anchored on fundamental problem 01 (OpenRSI #40) and does not overla
 
 ## Status and open items
 
-The grader, the baselines and two frontier-agent runs are done. The repository is public at [github.com/htlou/CausalIH](https://github.com/htlou/CausalIH), this one-pager is also published at [htlou.com/CausalIH](https://htlou.com/CausalIH/), and every OpenRSI gate is addressed.
+The grader, the baselines and two frontier-agent runs are done. The repository is public at [github.com/htlou/CausalIH](https://github.com/htlou/CausalIH), this one-pager is also published at [lab.htlou.com/CausalIH](https://lab.htlou.com/CausalIH/), and every OpenRSI gate is addressed.
 
 - **Done.** 311 CPU tests pass. The grader has scored every baseline and both agent submissions. The gate threshold τ = 0.20 is frozen for both models. The release builder checks that no hidden data is in the agent bundle.
 - **Proposal.** Drafted in the OpenRSI template (PROPOSAL.md in the repository). The two sections below summarize its fields and the status of each review gate.

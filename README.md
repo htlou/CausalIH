@@ -5,7 +5,7 @@ Author: Hantao Lou <hantaolou@berkeley.edu>
 **Task:** *Discovering Compositional Causal Feature Structures in Language Model Alignment.*
 The agent-facing statement is [`public/TASK.md`](public/TASK.md). This README is for organizers.
 
-Reviewers, start with the one-pager (project page https://htlou.com/CausalIH/, same content as `ONE_PAGER.pdf`), then [`PROPOSAL.md`](PROPOSAL.md) (OpenRSI template) and [`SUBMISSION.md`](SUBMISSION.md) (ALE task components, grading harness, scores, limitations).
+Reviewers, start with the one-pager (project page https://lab.htlou.com/CausalIH/, same content as `ONE_PAGER.pdf`), then [`PROPOSAL.md`](PROPOSAL.md) (OpenRSI template) and [`SUBMISSION.md`](SUBMISSION.md) (ALE task components, grading harness, scores, limitations).
 
 ```
 causal-ih/
@@ -94,7 +94,7 @@ container needs a host with the nvidia container runtime.
 
 ## Project page
 
-`docs/` is served by GitHub Pages at https://htlou.com/CausalIH/. The one-pager doc is the source: export it as Markdown to
+`docs/` is published at https://lab.htlou.com/CausalIH/ (login required) by `lab-sync`, which mirrors it every 5 min. The one-pager doc is the source: export it as Markdown to
 `docs/one-pager.md` and as PDF to `ONE_PAGER.pdf`, then run `python3 scripts/build_site.py` (needs `markdown`).
 
 ## License

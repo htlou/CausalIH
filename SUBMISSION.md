@@ -94,7 +94,7 @@ Development split, normalised to [0, 1]; p is localization precision (Qwen / Lla
 
 | path | contents |
 |---|---|
-| `ONE_PAGER.pdf` | One-pager for reviewers: question, task, results, ALE fit, status, OpenRSI proposal fields and gate status. The same content is the project page https://htlou.com/CausalIH/ (`docs/`, built by `scripts/build_site.py`) |
+| `ONE_PAGER.pdf` | One-pager for reviewers: question, task, results, ALE fit, status, OpenRSI proposal fields and gate status. The same content is the project page https://lab.htlou.com/CausalIH/ (`docs/`, built by `scripts/build_site.py`) |
 | `PROPOSAL.md` | OpenRSI proposal in the proposal-agent template; repository URL, commit SHA and homepage are placeholders |
 | `research/candidate-card.md` | Task card: why it matters, how it becomes a task, what broke, fixes |
 | `PILOT_REPORT.md` | Pilot report: model competence, where the causal signal is, all baselines, frontier agent, localization precision (§4.7), risks |
