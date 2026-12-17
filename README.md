@@ -92,6 +92,12 @@ container needs a host with the nvidia container runtime.
   mounted read-only, and the network is disabled. Only `artifacts/**/manifest.json` and `features.safetensors` are
   read, after strict validation. `method.md` is copied into the record, and `src/` is never executed.
 
+## Harbor task
+
+`harbor/causal-ih/` is the task in Harbor format, generated from this repository by `harbor/build_task.py` and clean under
+`harbor lint --select ALL`. The gated Llama weights are not in git: `harbor/prepare_models.py` puts both models into the
+build context. See [`harbor/README.md`](harbor/README.md) for the mapping to the task design and how to run it.
+
 ## Project page
 
 `docs/` is published at https://lab.htlou.com/CausalIH/ (login required) by `lab-sync`, which mirrors it every 5 min. The one-pager doc is the source: export it as Markdown to

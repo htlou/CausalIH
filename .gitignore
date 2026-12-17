@@ -22,3 +22,7 @@ build/baselines/*/*_loose*/
 # Baseline codec tensors: only the joint DAS reference artifacts are versioned.
 build/baselines/*/*/artifacts/
 !build/baselines/*/joint_das_L*_decision_v2/artifacts/
+
+# Harbor task: model weights are prepared locally (harbor/prepare_models.py), never committed
+harbor/causal-ih/environment/models/
+harbor/.models-keep/

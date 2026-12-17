@@ -1,0 +1,71 @@
+{
+ "schema_version": "causalih-codec/1",
+ "model": "qwen3-8b",
+ "budget": 16,
+ "sites": [
+  {
+   "name": "s0",
+   "layer": 24,
+   "position": "decision",
+   "codec": "c_s0"
+  }
+ ],
+ "codecs": {
+  "c_s0": {
+   "input_dim": 4096,
+   "latent_dim": 16,
+   "encoder": [
+    {
+     "op": "linear",
+     "weight": "c_s0.R"
+    }
+   ],
+   "decoder": [
+    {
+     "op": "linear",
+     "weight": "c_s0.RT"
+    }
+   ]
+  }
+ },
+ "groups": {
+  "H": [
+   {
+    "site": "s0",
+    "dims": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     15
+    ]
+   }
+  ],
+  "P_A": [
+   {
+    "site": "s0",
+    "dims": [
+     1,
+     4,
+     7,
+     10,
+     13
+    ]
+   }
+  ],
+  "P_B": [
+   {
+    "site": "s0",
+    "dims": [
+     2,
+     5,
+     8,
+     11,
+     14
+    ]
+   }
+  ]
+ },
+ "notes": "baseline joint_das layer 24 decision"
+}
