@@ -464,6 +464,6 @@ if __name__ == "__main__":
     import re
     # joined source lines leave a space between two CJK characters; drop it (Latin–CJK spacing is kept)
     cjk = "\u3000-\u303f\u4e00-\u9fff\uff00-\uffef"
-    page = re.sub(f"([{cjk}]) +(?=[{cjk}])", r"\\1", PAGE)
+    page = re.sub(f"([{cjk}]) +(?=[{cjk}])", r"\1", PAGE)
     out.write_text(page)
     print(f"wrote {out.relative_to(ROOT)} ({len(page):,} bytes)")
