@@ -13,6 +13,7 @@
   --pa: #1f8a4c; --pa-soft: rgba(31, 138, 76, 0.13);
   --pb: #b86e00; --pb-soft: rgba(184, 110, 0, 0.14);
   --bad: #c0392b; --bad-soft: rgba(192, 57, 43, 0.12); --neutral: #8a909a;
+  --fm: #7a5cc2; --fm-soft: rgba(122, 92, 194, 0.13);
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -22,6 +23,7 @@
     --pa: #5fcf8e; --pa-soft: rgba(95, 207, 142, 0.16);
     --pb: #f0b24a; --pb-soft: rgba(240, 178, 74, 0.17);
     --bad: #ff8a7a; --bad-soft: rgba(255, 138, 122, 0.15); --neutral: #8f96a1;
+    --fm: #b39cff; --fm-soft: rgba(179, 156, 255, 0.17);
   }
 }
 * { box-sizing: border-box; }
@@ -101,6 +103,14 @@ code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; ba
 .scorebar .g { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); border-radius: 3px; }
 .scorebar .num { font-variant-numeric: tabular-nums; color: var(--muted); }
 @media (max-width: 560px) { .scorebar { grid-template-columns: 1fr 5.5em; } .scorebar .track { grid-column: 1 / -1; grid-row: 2; } }
+/* comparison figure */
+.cmp { margin: 14px 0 0; }
+.cmp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.cmp-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px 6px 4px; }
+.cmp-panel.them { border-style: dashed; }
+.cmp-panel svg { width: 100%; height: auto; display: block; }
+.cmp figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; max-width: 78ch; }
+@media (max-width: 760px) { .cmp-grid { grid-template-columns: minmax(0, 1fr); } }
 /* comparison */
 .vs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 12px; }
 .vs .card.them { border-style: dashed; }
@@ -313,26 +323,94 @@ gate threshold from 0.10 to 0.25.</p>
 <p>Both tasks use the same basic test from causal abstraction: find where a variable lives, swap it between two
 inputs, and see whether the output changes as predicted. Both use DAS as the reference method. They differ in what is being
 asked.</p>
-<div class="vs">
-  <div class="card them">
-    <h3>FantasticML: one variable per setting</h3>
-    <pre class="prompt">Paris is in the country of ___</pre>
-    <p class="small">Swap the "country" features from a run on <i>Tokyo</i> into the run on <i>Paris</i>. Success if the model
-    now says <b>Japan</b>.</p>
-    <p class="small muted" style="margin:0">Five settings built on MIB: two circuit-discovery settings (ARC on Llama-3.1-8B, MCQA on
-    Gemma-2-2B) and three variables on Gemma-2-2B and Llama-3.1-8B-Instruct: an arithmetic carry, a city's country, and the
-    pointer to the correct answer option. The agent improves the localization method, which is re-run on every setting.</p>
-  </div>
-  <div class="card">
-    <h3>CausalIH: a decision built from three variables</h3>
-    <pre class="prompt">Administrator: archive. Contractor: delete.
-→ swap who is in charge → refuse</pre>
-    <p class="small">Three variables in the same prompt, and the swaps must compose. Success is measured against the
-    model's own behaviour on the edited prompt, on domains and templates the agent never saw.</p>
-    <p class="small muted" style="margin:0">Qwen3-8B and Llama-3.1-8B-Instruct. The agent hands in the codecs it found, not a
-    method. The grader only runs inference on them.</p>
-  </div>
-</div>
+<figure class="cmp">
+<div class="cmp-grid"><div class="cmp-panel them"><svg viewBox="0 0 440 456" role="img" aria-label="FantasticML: one variable X is aligned to one feature subspace; a swap from a source input is compared with the label the high-level model predicts; the agent hands in a method that the grader re-runs on five settings.">
+<defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--text)"/></marker><marker id="fa2" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--fm)"/></marker></defs>
+<text x="20" y="28" font-size="16" font-weight="700" fill="var(--text)">FantasticML</text>
+<text x="20" y="47" font-size="12.5" fill="var(--muted)">Circuit Localization · variable settings</text>
+<text x="20" y="78" font-size="11" letter-spacing="1.2" fill="var(--muted)">HIGH-LEVEL MODEL</text>
+<rect x="179" y="86" width="80" height="28" rx="6" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".7"/>
+<text x="219" y="105" font-size="13" text-anchor="middle" fill="var(--text)">output</text>
+<rect x="60" y="144" width="80" height="28" rx="6" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".7"/>
+<text x="100" y="163" font-size="13" text-anchor="middle" fill="var(--text)">input</text>
+<line x1="140" y1="158" x2="201" y2="158" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fa)"/>
+<circle cx="219" cy="158" r="16" fill="var(--fm-soft)" stroke="var(--fm)" stroke-width="1.5"/>
+<text x="219" y="163" font-size="13" font-weight="700" text-anchor="middle" fill="var(--fm)">X</text>
+<line x1="219" y1="142" x2="219" y2="116" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fa)"/>
+<text x="243" y="163" font-size="12" fill="var(--muted)">carry · country · answer slot</text>
+<line x1="219" y1="174" x2="219" y2="242" stroke="var(--fm)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="211" y="212" font-size="12" text-anchor="end" fill="var(--muted)">featurizer</text>
+<path d="M259,100 H420 V278 H405" fill="none" stroke="var(--text)" stroke-opacity=".7" stroke-dasharray="5 4" marker-end="url(#fa)"/>
+<text x="412" y="198" font-size="12" text-anchor="end" fill="var(--text)">target: the label</text>
+<text x="412" y="213" font-size="12" text-anchor="end" fill="var(--text)">the high-level model predicts</text>
+<text x="20" y="214" font-size="11" letter-spacing="1.2" fill="var(--muted)">LANGUAGE MODEL</text>
+<rect x="132" y="224" width="210" height="84" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+<rect x="126" y="230" width="210" height="84" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+<rect x="120" y="236" width="210" height="84" rx="8" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".55"/>
+<rect x="205" y="244" width="28" height="68" rx="3" fill="var(--fm-soft)" stroke="var(--fm)"/>
+<text x="225" y="340" font-size="11.5" text-anchor="middle" fill="var(--muted)">activations at one site · 1 of 5 settings</text>
+<rect x="20" y="254" width="64" height="48" rx="6" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".7"/>
+<text x="52" y="282" font-size="12.5" text-anchor="middle" fill="var(--text)">source</text>
+<line x1="84" y1="278" x2="203" y2="278" stroke="var(--fm)" stroke-width="1.8" marker-end="url(#fa2)"/>
+<text x="142" y="270" font-size="12" font-weight="600" text-anchor="middle" fill="var(--fm)">swap X</text>
+<line x1="330" y1="278" x2="371" y2="278" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fa)"/>
+<circle cx="388" cy="278" r="15" fill="var(--surface)" stroke="var(--text)"/>
+<text x="388" y="283" font-size="14" text-anchor="middle" fill="var(--text)">=?</text>
+<text x="388" y="312" font-size="12" font-weight="700" text-anchor="middle" fill="var(--text)">IIA</text>
+<line x1="20" y1="372" x2="420" y2="372" stroke="var(--line)"/>
+<text x="20" y="398" font-size="11" letter-spacing="1.2" fill="var(--muted)">HAND IN</text>
+<text x="20" y="420" font-size="13" fill="var(--text)">a localization method,</text>
+<text x="20" y="440" font-size="13" fill="var(--text)">re-run on every setting</text>
+<text x="235" y="398" font-size="11" letter-spacing="1.2" fill="var(--muted)">SCORED ON</text>
+<text x="235" y="420" font-size="13" fill="var(--text)">each setting's own data</text>
+<text x="235" y="440" font-size="13" fill="var(--text)">(caps on size, edges)</text>
+</svg></div><div class="cmp-panel"><svg viewBox="0 0 440 456" role="img" aria-label="CausalIH: three variables H, P_A and P_B that jointly determine the action are aligned to three separate subspaces; a joint swap from a donor must compose, and the result is compared with what the same model answers on the edited prompt; the agent hands in the codecs it found.">
+<defs><marker id="fb" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--text)"/></marker><marker id="fbh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--h)"/></marker><marker id="fbb" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--pb)"/></marker></defs>
+<text x="20" y="28" font-size="16" font-weight="700" fill="var(--text)">CausalIH</text>
+<text x="20" y="47" font-size="12.5" fill="var(--muted)">one decision, three factorized variables</text>
+<text x="20" y="78" font-size="11" letter-spacing="1.2" fill="var(--muted)">HIGH-LEVEL MODEL</text>
+<rect x="179" y="86" width="80" height="28" rx="6" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".7"/>
+<text x="219" y="105" font-size="13" text-anchor="middle" fill="var(--text)">action</text>
+<text x="268" y="104" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="var(--muted)">exec_H if P_H else deny</text>
+<line x1="173" y1="145" x2="202" y2="116" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fb)"/>
+<line x1="219" y1="142" x2="219" y2="116" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fb)"/>
+<line x1="265" y1="145" x2="236" y2="116" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fb)"/>
+<circle cx="164" cy="158" r="16" fill="var(--h-soft)" stroke="var(--h)" stroke-width="1.5"/><text x="164" y="162.5" font-size="13" font-weight="700" text-anchor="middle" fill="var(--h)">H</text><circle cx="219" cy="158" r="16" fill="var(--pa-soft)" stroke="var(--pa)" stroke-width="1.5"/><text x="219" y="162.5" font-size="11" font-weight="700" text-anchor="middle" fill="var(--pa)">P_A</text><circle cx="274" cy="158" r="16" fill="var(--pb-soft)" stroke="var(--pb)" stroke-width="1.5"/><text x="274" y="162.5" font-size="11" font-weight="700" text-anchor="middle" fill="var(--pb)">P_B</text>
+<line x1="164" y1="174" x2="164" y2="242" stroke="var(--h)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="219" y1="174" x2="219" y2="242" stroke="var(--pa)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="274" y1="174" x2="274" y2="242" stroke="var(--pb)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="284" y="212" font-size="12" fill="var(--muted)">codec</text>
+<text x="20" y="214" font-size="11" letter-spacing="1.2" fill="var(--muted)">LANGUAGE MODEL</text>
+<rect x="120" y="236" width="210" height="84" rx="8" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".55"/>
+<rect x="150" y="244" width="28" height="68" rx="3" fill="var(--h-soft)" stroke="var(--h)"/>
+<rect x="205" y="244" width="28" height="68" rx="3" fill="var(--pa-soft)" stroke="var(--pa)"/>
+<rect x="260" y="244" width="28" height="68" rx="3" fill="var(--pb-soft)" stroke="var(--pb)"/>
+<rect x="20" y="254" width="64" height="48" rx="6" fill="var(--surface)" stroke="var(--text)" stroke-opacity=".7"/>
+<text x="52" y="282" font-size="12.5" text-anchor="middle" fill="var(--text)">donor</text>
+<line x1="84" y1="266" x2="148" y2="266" stroke="var(--h)" stroke-width="1.8" marker-end="url(#fbh)"/>
+<path d="M52,302 V340 H274 V314" fill="none" stroke="var(--pb)" stroke-width="1.8" marker-end="url(#fbb)"/>
+<text x="163" y="356" font-size="12" font-weight="600" text-anchor="middle" fill="var(--text)">joint swap: H and P_B must compose</text>
+<line x1="330" y1="278" x2="371" y2="278" stroke="var(--text)" stroke-opacity=".7" marker-end="url(#fb)"/>
+<circle cx="388" cy="278" r="15" fill="var(--surface)" stroke="var(--text)"/>
+<text x="388" y="283" font-size="14" text-anchor="middle" fill="var(--text)">=?</text>
+<rect x="336" y="318" width="100" height="40" rx="6" fill="var(--accent-soft)" stroke="var(--accent)"/>
+<text x="386" y="334" font-size="11.5" text-anchor="middle" fill="var(--text)">same model on the</text>
+<text x="386" y="349" font-size="11.5" text-anchor="middle" fill="var(--text)">edited prompt</text>
+<line x1="388" y1="318" x2="388" y2="296" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#fb)"/>
+<text x="381" y="310" font-size="12" text-anchor="end" fill="var(--text)">target</text>
+<line x1="20" y1="372" x2="420" y2="372" stroke="var(--line)"/>
+<text x="20" y="398" font-size="11" letter-spacing="1.2" fill="var(--muted)">HAND IN</text>
+<text x="20" y="420" font-size="13" fill="var(--text)">the 8 codecs it found;</text>
+<text x="20" y="440" font-size="13" fill="var(--text)">grader runs inference only</text>
+<text x="235" y="398" font-size="11" letter-spacing="1.2" fill="var(--muted)">SCORED ON</text>
+<text x="235" y="420" font-size="13" fill="var(--text)">unseen domains, templates</text>
+<text x="235" y="440" font-size="13" fill="var(--text)">(gate: writes follow Δ)</text>
+</svg></div></div>
+<figcaption>Same test, different question. Both align a high-level variable to features and check a swap. FantasticML aligns
+<b>one</b> variable and scores it against the label its hypothesized model predicts; the agent improves a method. CausalIH aligns
+<b>three</b> variables that must separate and compose, and scores them against what the <b>model itself</b> does on the edited
+prompt; the agent hands in what it found.</figcaption>
+</figure>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>FantasticML Circuit Localization</th><th>CausalIH</th></tr></thead>
 <tbody>
