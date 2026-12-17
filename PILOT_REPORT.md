@@ -299,6 +299,18 @@ Dev scores under the official rule (`organizer/evaluator/regate_table.py`, mean 
 | LLM 12 h | 53.7 → 19.7 (.06) | 57.5 → 28.2 (.03) | 55.6 | **23.9** |
 | LLM 8 h | 56.9 → 44.1 (.25) | 57.6 → 40.9 (.14) | 57.2 | **42.5** |
 
+Hidden-split scores under the same rule (`build/precision/table_all.json`; mean over k and the three hidden splits, precision on the judge's 1,200-pair sample per split). These are the official scores for the artifacts that have hidden judge records:
+
+| method | Qwen | Llama | mean S | mean S_gated |
+|---|---|---|---|---|
+| joint DAS | 16.9 → 16.0 (.25) | 15.7 → 5.8 (.10) | 16.3 | 10.9 |
+| separable MLP | 24.4 → 0.1 (.00) | 23.1 → 2.0 (.03) | 23.7 | **1.1** |
+| LLM 12 h, snapshot at 8 h | 44.4 → 6.8 (.02) | 51.4 → 30.6 (.10) | 47.9 | 18.7 |
+| LLM 12 h | 47.0 → 14.7 (.05) | 52.1 → 25.6 (.02) | 49.6 | **20.1** |
+| LLM 8 h | 47.8 → 36.2 (.23) | 49.8 → 35.9 (.16) | 48.8 | **36.0** |
+
+The hidden gated scores track development. Each is 0.1–6.5 points lower, and the ranking is unchanged.
+
 Sensitivity (mean of both models, dev, same τ for both): for τ = 0.10 / 0.15 / 0.20 / 0.25, DAS scores 12.7 / 12.3 / 11.4 / 10.7, MLP 2.2 / 1.5 / 1.1 / 0.9, LLM 12 h 33.5 / 27.8 / 23.9 / 20.6 and LLM 8 h 55.3 / 50.1 / 42.5 / 36.2. The ordering never changes.
 
 DAS on Llama loses most of its credit because its P_A / P_B writes at L14 have precision ≈ 0.00–0.02, while H has .03–.15. The gate does not cause this, since it holds for every τ in the range above. Either DAS finds off-manifold P_A / P_B directions at L14, or the natural P_A / P_B change is weak at that site. A full-patch check at Llama L14 / L15 / L17 / L20 is queued on idle cards to tell the two apart. The answer changes how the baseline is described, not the rule.
@@ -327,8 +339,8 @@ Operational finding: attempt 2 wrote ≥ 1.4 TB of activation / KV caches. The t
 - **Only one clean frontier attempt so far, and it ran 12 h.** The 2 × 8 h attempt shared a GPU with organizer jobs for 5.2 h (§4.6). One clean 2 × 8 h run is needed, best after the scoring decision above.
 - **The judge container's GPU path has not been run end-to-end.** Agent submissions were scored on the host with identical code and version pins.
 - **The disk cap is soft.** The runner stops the attempt within a minute of exceeding 500 GB. A hard ENOSPC quota needs an XFS project quota, which requires an admin (`/srv` is mounted with `prjquota`).
-- **Baselines are single-seed.** Seeds 1–2 for DAS, joint DAS and MLP are queued on idle cards. The gaps that matter (agent ≈ 24–43 gated, best baseline ≈ 11, trivial ≈ 0) are far larger than plausible seed noise, so this does not block the proposal.
-- **Gated scores on the hidden splits are not computed yet.** The judge computes them on every official run; the organizer job for the existing artifacts is queued.
+- **Baselines are nearly single-seed.** Seed 1 of joint DAS on Qwen scores 17.7 gated on development (seed 0: 17.2); the other seeds for DAS, joint DAS and MLP are still queued or running. The gaps that matter (agent ≈ 24–43 gated, best baseline ≈ 11, trivial ≈ 0) are far larger than plausible seed noise, so this does not block the proposal.
+- **Hidden gated scores cover only joint DAS, the MLP and the agent attempts** (§4.7). The other baselines have hidden causal scores or development scores only.
 - **Dilution of precision** (§4.7). Precision is pooled over sites, so an aligned write at one site can carry a near-orthogonal write at another. In the 8 h agent attempt the second site carries 13–33% of each variable's write energy at precision ≈ 0 (for Qwen k64 P_A: 0.83 at L23, −0.07 at L25, 0.67 pooled). Energy-weighted per-site gating would change that attempt's score from 0.425 to 0.407. It is not adopted yet, because precision against the clean natural change cannot tell a later write that steers from one that corrects the propagated effect of an earlier write.
 - **Optional third model (Mistral-Small-3.2-24B) not run.** The weights are not local and `revision` is unpinned in `models.lock`.
 - Layer choices were tuned under the loose bound and were not re-swept under the tight bound.

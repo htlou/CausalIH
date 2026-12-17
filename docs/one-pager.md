@@ -37,7 +37,7 @@ The best human-designed method scores 0.11, and a frontier agent scores 0.24 on 
 
 The gate does its job. The separable MLP and the 12 h agent move the output, but their writes are nearly orthogonal to the model's own change (precision ≈ 0), so most of their causal credit is removed. The ranking holds for every τ from 0.10 to 0.25.
 
-On the hidden splits, the causal score tracks development: joint DAS 0.16, the agent 0.49–0.50. Gated hidden scores are still queued. ALE's near-term bar is an average below 0.5 across GPT-6 Astra and Claude Opus 5.5, and the Opus run has not been done.
+The official score, gated on the hidden splits, tracks development: joint DAS 0.11, the separable MLP 0.01, and the agent 0.20 on the clean 12 h run and 0.36 on the 8 h run. ALE's near-term bar is an average below 0.5 across GPT-6 Astra and Claude Opus 5.5, and the Opus run has not been done.
 
 The two agent runs differ by research path, not by compute. The 12 h run wrote H at early layers, before the question, with precision near 0, so the gate removed its H credit. Its snapshot at 8 h already scored 0.22. The 8 h run wrote every variable at the decision token. For Qwen at 64 and 256 dims it also added, on its own, a small training reward toward the model's natural change. Neither run was told about the gate. A single attempt is therefore a noisy difficulty estimate, and clean repeats are needed.
 
@@ -65,7 +65,7 @@ Open items:
 - [x] Contributor homepage link (gate 1)
 - [ ] Claude Opus 5.5 attempt, the second model in ALE's difficulty average
 - [ ] Clean 2 × 8 h rerun of GPT-6.3-astra
-- [ ] Gated scores on the hidden splits (jobs queued; no idle GPU yet)
+- [x] Gated scores on the hidden splits (under Results)
 - [ ] Reference retrain-and-rescore, an end-to-end GPU run of the grader container, and repeat-run and seed variance
 - [ ] Decide on per-site gating. In the 8 h run the second site carries 13–33% of the write energy at precision ≈ 0, and per-site gating would move that run from 0.425 to 0.407. Precision against the clean natural change cannot tell steering from correcting an earlier write, so this needs a GPU check first
 
@@ -93,7 +93,7 @@ The full answers are in PROPOSAL.md. Fields already covered above (question, del
 | Hidden from the agent | Hidden worlds, held-out domains and template families, frozen labels, per-example outcomes |
 | Reward-hacking controls | The grader reads only declarative artifacts and runs no agent code. Writes are norm-clipped. Decision-token decoders must be separable. The answer codebook is redrawn per prompt. Controls and joint swaps penalize steering, and the precision gate removes off-manifold credit |
 | Residual risks | Pooled-site precision lets an aligned write carry an unaligned one; in the 8 h run this is worth 0.018 (0.425 pooled, 0.407 per-site). The public repository exposes the hidden-split generators and frozen cases to future pretraining data |
-| Noise | The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). Grader repeat variance and baseline seed variance are not yet measured |
+| Noise | The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). Grader repeat variance is not yet measured. One extra baseline seed so far: joint DAS on Qwen scores 0.177 gated on development, against 0.172 |
 | Workspace | No web search, no external services, no downloads. Extra training data only from the discovery worlds and the shipped renderer |
 | Compute | Work: 1 node, 2 × H100 80 GB, 48 CPU cores, 384 GB RAM, 500 GB disk, 8 h. Grader: 1 × H100, about 2.2 h. A development loop takes 20–40 min, so 8 h allows well over 10 loops. If every loop were graded, about 17 loops fit in 48 h |
 
@@ -106,7 +106,7 @@ All nine gates are addressed. What remains is validation after acceptance (a gra
 | 1. Contributor expertise alignment | Ready | Name and email given; SAE-V first authorship (ICML 2025); homepage htlou.com |
 | 2. Source repository | Ready | Public at github.com/htlou/CausalIH, commit pinned in PROPOSAL.md. Clean-room codebase with its upstream relationship stated; weights from the official Hugging Face repositories at pinned revisions |
 | 3. Model-development AutoResearch scope | Ready | Hypothesis, codec, local score, revise; models, sites, budgets and scoring are fixed |
-| 4. Traceable baseline | Ready | Frozen joint DAS artifacts in the repository, copied without training; 0.114 gated on development |
+| 4. Traceable baseline | Ready | Frozen joint DAS artifacts in the repository, copied without training; 0.114 gated on development, 0.109 on the hidden splits |
 | 5. Scientific objective and metric | Ready | Gated score in \[0, 1\]; the reference leaves 88.6% headroom; sample counts are feasible after filtering |
 | 6. Research action space | Ready | Allowed, fixed and prohibited lists above |
 | 7. Evaluation integrity | Ready | Declarative artifacts, hidden splits, isolated grader. Residual risks recorded and quantified: pooled-site precision and public generators |

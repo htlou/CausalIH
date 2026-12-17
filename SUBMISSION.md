@@ -48,26 +48,27 @@ A good codec lets the grader swap any one variable, or any pair, between unrelat
 | Baseline and reference scores | Table in §5 |
 | Seeds and repeats | The grading procedure is deterministic: no training, a fixed seeded sample of up to 1,200 single-variable pairs per split for precision (all of them when fewer: Llama has 1,003 and 1,198 on the OOD splits), bf16 inference. One run per submission |
 | Measured runtime | About 1.9 h for the hidden splits plus about 15 min for precision, on one H100 80 GB (shared host, not a VM) |
-| Seed variance | Grader: deterministic up to GPU numerics; a repeat run of the same artifact has not been measured yet. Baseline training: single seed so far; seeds 1 and 2 for DAS, joint DAS and MLP are queued |
+| Seed variance | Grader: deterministic up to GPU numerics; a repeat run of the same artifact has not been measured yet. Baseline training: seed 1 of joint DAS on Qwen scores 0.177 gated on development (seed 0: 0.172); the other seeds for DAS, joint DAS and MLP are still queued or running |
 
 ## 5. Scores
 
-Development split, normalised to [0, 1]; p is localization precision (Qwen / Llama).
+Normalised to [0, 1]. The official score is the gated score on the hidden splits (last column); the other columns are the development split, where p is localization precision (Qwen / Llama). Hidden scores exist only for methods with hidden judge records (`build/precision/table_all.json`).
 
-| method | causal S | **gated score** | p | hidden causal S |
-|---|---|---|---|---|
-| noop / random (trivial) | ≤ 0.004 | ≈ 0 | – | – |
-| DBM mask | 0.010 | 0.004 | .13 / .04 | – |
-| public SAE + DBM (MIB recipe, 4 public SAEs) | 0.034 | 0.029 | .43 / .28 | – |
-| difference in means (DiM) | 0.063 | 0.058 | .89 / .66 | – |
-| per-variable DAS | 0.178 | 0.114 | .24 / .08 | – |
-| joint DAS (reference) | 0.172 | **0.114** | .27 / .10 | 0.163 |
-| separable MLP | 0.239 | **0.011** | .00 / .03 | 0.237 |
-| GPT-6.3-astra, 2 × H100, 12 h | 0.556 | **0.239** | .06 / .03 | 0.496 |
-| GPT-6.3-astra, 2 × H100, 8 h (one GPU shared for part of the run; reference only) | 0.572 | **0.425** | .25 / .14 | 0.488 |
+| method | causal S | gated score | p | hidden causal S | **hidden gated score** |
+|---|---|---|---|---|---|
+| noop / random (trivial) | ≤ 0.004 | ≈ 0 | – | – | – |
+| DBM mask | 0.010 | 0.004 | .13 / .04 | – | – |
+| public SAE + DBM (MIB recipe, 4 public SAEs) | 0.034 | 0.029 | .43 / .28 | – | – |
+| difference in means (DiM) | 0.063 | 0.058 | .89 / .66 | – | – |
+| per-variable DAS | 0.178 | 0.114 | .24 / .08 | – | – |
+| joint DAS (reference) | 0.172 | 0.114 | .27 / .10 | 0.163 | **0.109** |
+| separable MLP | 0.239 | 0.011 | .00 / .03 | 0.237 | **0.011** |
+| GPT-6.3-astra, 2 × H100, 12 h | 0.556 | 0.239 | .06 / .03 | 0.496 | **0.201** |
+| GPT-6.3-astra, 2 × H100, 8 h (one GPU shared for part of the run; reference only) | 0.572 | 0.425 | .25 / .14 | 0.488 | **0.360** |
 
 - The causal score alone rewards steering: the MLP and the 12 h agent write in directions nearly orthogonal to the model's own change (p ≈ 0), and the gate removes that credit.
 - The ranking does not change for τ between 0.10 and 0.25.
+- The hidden gated scores track development: 0.114 → 0.109 for the reference and 0.239 → 0.201 and 0.425 → 0.360 for the agent attempts, so the ranking carries over to the official score.
 - The two agent attempts differ by research path, not by compute. The 12 h attempt wrote H at early layers (end of request B) with precision ≈ 0, so the gate removed its H credit; its 8 h snapshot scored 0.217. The 8 h attempt wrote every variable at the decision token, and for Qwen at 64 and 256 dims it added, on its own, a small training reward toward the model's natural change. Neither attempt was told about the gate; both prompts are identical apart from wall clock and disk.
 
 ## 6. Review criteria (§5.3)
@@ -117,7 +118,7 @@ python -m organizer.evaluator.regate_table --tau qwen3-8b=0.2,llama3.1-8b=0.2   
 
 ## 10. Known limitations
 
-- Gated scores exist only for the development split so far; the grader computes them on the hidden splits in every official run.
+- Hidden gated scores exist only for joint DAS, the MLP and the agent attempts; the other baselines were gated on development only.
 - DAS on Llama loses most of its credit under the gate: its P_A / P_B writes have precision ≈ 0. It is not yet settled whether DAS finds directions off the model's natural change or the natural P_A / P_B change is weak at L14.
 - Precision is pooled over sites, so an aligned write at one site can carry a near-orthogonal write at another. In the 8 h agent attempt the second site carries 13–33% of each variable's write energy at precision ≈ 0 (for Qwen k64 P_A: 0.83 at the first site, −0.07 at the second, 0.67 pooled). Energy-weighted per-site gating would change that attempt's score from 0.425 to 0.407. It is not adopted yet: precision against the clean natural change cannot tell a later write that steers from one that corrects the propagated effect of an earlier write, which needs a GPU check against the residual natural change.
 - A single agent attempt is a noisy difficulty estimate: the two GPT-6.3-astra attempts scored 0.217 and 0.425 at 8 h (§5).
