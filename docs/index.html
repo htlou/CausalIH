@@ -93,6 +93,7 @@ footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 
 <p class="byline"><a href="https://htlou.com">Hantao Lou</a> · updated Dec 16, 2026</p>
 <ul class="links">
 <li><a class="primary" href="https://github.com/htlou/CausalIH">Repository</a></li>
+<li><a href="pipeline.html">How it works (diagrams)</a></li>
 <li><a href="ONE_PAGER.pdf">One-pager (PDF)</a></li>
 <li><a href="https://github.com/htlou/CausalIH/blob/main/PROPOSAL.md">Proposal</a></li>
 <li><a href="https://github.com/htlou/CausalIH/blob/main/SUBMISSION.md">Submission notes</a></li>
@@ -171,7 +172,7 @@ footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 
 <h2>Status and open items</h2>
 <p>The grader, the baselines and two frontier-agent runs are done. The repository is public at <a href="https://github.com/htlou/CausalIH">github.com/htlou/CausalIH</a>, this one-pager is also published at <a href="https://lab.htlou.com/CausalIH/">lab.htlou.com/CausalIH</a>, and every OpenRSI gate is addressed.</p>
 <ul>
-<li><strong>Done.</strong> 311 CPU tests pass. The grader has scored every baseline and both agent submissions. The gate threshold τ = 0.20 is frozen for both models. The release builder checks that no hidden data is in the agent bundle.</li>
+<li><strong>Done.</strong> 311 CPU tests pass. The grader has scored every baseline and both agent submissions. The gate threshold τ = 0.20 is frozen for both models. The release builder checks that no hidden data is in the agent bundle. The task also exists in Harbor format (harbor/causal-ih in the repository); its separate verifier container scored the reference solution end to end at 0.109, the same as the host record.</li>
 <li><strong>Proposal.</strong> Drafted in the OpenRSI template (<a href="https://github.com/htlou/CausalIH/blob/main/PROPOSAL.md">PROPOSAL.md</a> in the repository). The two sections below summarize its fields and the status of each review gate.</li>
 </ul>
 <p>Open items:</p>
@@ -181,7 +182,7 @@ footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 
 <li class="task"><span class="box" aria-label="open"></span>Claude Opus 5.5 attempt, the second model in ALE's difficulty average</li>
 <li class="task"><span class="box" aria-label="open"></span>Clean 2 × 8 h rerun of GPT-6.3-astra</li>
 <li class="task done"><span class="box" aria-label="done">✓</span>Gated scores on the hidden splits (under Results)</li>
-<li class="task"><span class="box" aria-label="open"></span>Reference retrain-and-rescore, an end-to-end GPU run of the grader container, and repeat-run and seed variance</li>
+<li class="task"><span class="box" aria-label="open"></span>Reference retrain-and-rescore and baseline seed variance (the grader container has run end to end and reproduced the reference score to 2 × 10⁻⁷)</li>
 <li class="task"><span class="box" aria-label="open"></span>Decide on per-site gating. In the 8 h run the second site carries 13–33% of the write energy at precision ≈ 0, and per-site gating would move that run from 0.425 to 0.407. Precision against the clean natural change cannot tell steering from correcting an earlier write, so this needs a GPU check first</li>
 </ul>
 <p>Questions for the ALE lead:</p>
@@ -253,7 +254,7 @@ footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 
 </tr>
 <tr>
 <td>Noise</td>
-<td>The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). Grader repeat variance is not yet measured. One extra baseline seed so far: joint DAS on Qwen scores 0.177 gated on development, against 0.172</td>
+<td>The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). A repeat run of the grader, in its container, reproduced the reference score to 2 × 10⁻⁷. One extra baseline seed so far: joint DAS on Qwen scores 0.177 gated on development, against 0.172</td>
 </tr>
 <tr>
 <td>Workspace</td>

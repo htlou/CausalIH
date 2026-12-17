@@ -48,7 +48,7 @@ A good codec lets the grader swap any one variable, or any pair, between unrelat
 | Baseline and reference scores | Table in §5 |
 | Seeds and repeats | The grading procedure is deterministic: no training, a fixed seeded sample of up to 1,200 single-variable pairs per split for precision (all of them when fewer: Llama has 1,003 and 1,198 on the OOD splits), bf16 inference. One run per submission |
 | Measured runtime | About 1.9 h for the hidden splits plus about 15 min for precision, on one H100 80 GB (shared host, not a VM) |
-| Seed variance | Grader: deterministic up to GPU numerics; a repeat run of the same artifact has not been measured yet. Baseline training: seed 1 of joint DAS on Qwen scores 0.177 gated on development (seed 0: 0.172); the other seeds for DAS, joint DAS and MLP are still queued or running |
+| Seed variance | Grader: deterministic up to GPU numerics; a repeat run of the same artifact (joint DAS, in the Harbor verifier container) reproduced its hidden score to 2 × 10⁻⁷. Baseline training: seed 1 of joint DAS on Qwen scores 0.177 gated on development (seed 0: 0.172); the other seeds for DAS, joint DAS and MLP are still queued or running |
 
 ## 5. Scores
 
@@ -76,7 +76,7 @@ Normalised to [0, 1]. The official score is the gated score on the hidden splits
 | criterion | status |
 |---|---|
 | Fits a track category and tests research ability | Interpretability; the agent must form and test hypotheses about where and how the variables are represented |
-| Four components present; automated checks run | Yes. 310 CPU tests pass; the grader has scored every baseline and both agent submissions on the host. The isolated grader container's GPU path has not been run end to end |
+| Four components present; automated checks run | Yes. 311 CPU tests pass; the grader has scored every baseline and both agent submissions on the host, and the Harbor verifier container (`harbor/causal-ih`, no network, one pinned H100) scored the oracle submission end to end at 0.109008, matching the host record to 2 × 10⁻⁷ (`build/harbor_e2e/oracle_verify/`) |
 | Rerunning the reference reproduces its outputs | Scoring is deterministic; a fresh retrain-and-rescore of the reference has not been done yet |
 | Agent cannot access hidden data | The release builder runs an isolation check; the agent container mounts only `dist/public` |
 | Measured difficulty meets near-term or last-exam | GPT-6.3-astra 0.24 (near-term). Claude Opus 5.5, the other model in ALE's difficulty average, has not been run |

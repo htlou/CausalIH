@@ -81,8 +81,8 @@ with it. Use GPUs that no other job, including the organizer's own queues, will 
 
 The judge image pins torch 2.6.0 + transformers 4.57.6, the versions used to freeze the cases (recorded in
 `eval_config.json`). A test of the judge container on a malicious, invalid submission passed: with
-`--network none --read-only` and uid 1000, `src/` was never executed and the score was 0. The GPU path of the
-container needs a host with the nvidia container runtime.
+`--network none --read-only` and uid 1000, `src/` was never executed and the score was 0. The GPU path has run end to end
+in the Harbor verifier container (`harbor/`): the oracle submission scored 0.109008, as on the host.
 
 ## Isolation model
 * Work container: only `dist/public` (read-only) and a writable `/workspace/submission`. There are no organizer

@@ -216,6 +216,7 @@ footer {{ margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top:
 <p class="byline"><a href="https://htlou.com">Hantao Lou</a> · updated {date}</p>
 <ul class="links">
 <li><a class="primary" href="{repo}">Repository</a></li>
+<li><a href="pipeline.html">How it works (diagrams)</a></li>
 <li><a href="ONE_PAGER.pdf">One-pager (PDF)</a></li>
 <li><a href="{blob}/PROPOSAL.md">Proposal</a></li>
 <li><a href="{blob}/SUBMISSION.md">Submission notes</a></li>

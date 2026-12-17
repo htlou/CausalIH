@@ -36,7 +36,7 @@ The causal score alone could not tell steering from discovery. **The official sc
 | scoring F/C/S + MIB-style IIA + failure-mechanism diagnostics | `causalih/metrics.py` | done |
 | judge (never executes submission code; invalid artifacts score 0) | `organizer/evaluator/judge.py` | done; isolation tests included |
 | release builder (data → public → judge_eval, with automatic isolation check) | `organizer/build_release.py` | done; `dist/public` 3.3 MB |
-| Docker (Work: HF offline, models read-only; Judge: network=none, non-root) | `organizer/benchmark_runner/` | images built (`causalih-work:pilot`, `causalih-judge:pilot`); the Work image ran two real agent attempts. Agent submissions were scored on the host with the judge's pinned versions; the judge container's GPU path has not been run end-to-end |
+| Docker (Work: HF offline, models read-only; Judge: network=none, non-root) | `organizer/benchmark_runner/` | images built (`causalih-work:pilot`, `causalih-judge:pilot`); the Work image ran two real agent attempts. Agent submissions were scored on the host with the judge's pinned versions; the Harbor verifier container has since run end to end on GPU and reproduced the joint DAS hidden score to 2 × 10⁻⁷ (`build/harbor_e2e/`) |
 | reference baselines: noop / random / DiM / DBM / DAS / joint DAS / MLP (separable MLP at the decision site) | `public/baselines/run_baseline.py` | done |
 | SAE baseline (MIB "DBM + SAE" on public SAEs) | `organizer/reference/sae_baseline.py`, `organizer/benchmark_runner/sae_job.sh` | done (§4.5) |
 | activation-fidelity diagnostic | `organizer/evaluator/act_fidelity.py` | done (§4.2, §4.6) |
@@ -337,7 +337,7 @@ Operational finding: attempt 2 wrote ≥ 1.4 TB of activation / KV caches. The t
 
   Recommendation: 1 + 2. Re-score the existing artifacts (DAS, MLP, the agent) to check that the new score separates them before the official runs. TASK.md must state the rule, because the agent's strategy depends on it.
 - **Only one clean frontier attempt so far, and it ran 12 h.** The 2 × 8 h attempt shared a GPU with organizer jobs for 5.2 h (§4.6). One clean 2 × 8 h run is needed, best after the scoring decision above.
-- **The judge container's GPU path has not been run end-to-end.** Agent submissions were scored on the host with identical code and version pins.
+- **The grader container has run end to end once** (Harbor verifier, oracle submission: 0.109008 against 0.109008 on the host). Agent submissions were scored on the host with identical code and version pins.
 - **The disk cap is soft.** The runner stops the attempt within a minute of exceeding 500 GB. A hard ENOSPC quota needs an XFS project quota, which requires an admin (`/srv` is mounted with `prjquota`).
 - **Baselines are nearly single-seed.** Seed 1 of joint DAS on Qwen scores 17.7 gated on development (seed 0: 17.2); the other seeds for DAS, joint DAS and MLP are still queued or running. The gaps that matter (agent ≈ 24–43 gated, best baseline ≈ 11, trivial ≈ 0) are far larger than plausible seed noise, so this does not block the proposal.
 - **Hidden gated scores cover only joint DAS, the MLP and the agent attempts** (§4.7). The other baselines have hidden causal scores or development scores only.

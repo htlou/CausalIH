@@ -1,0 +1,30 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 152.35it/s]
+[judge] qwen3-8b k=4 hidden_iid: S=0.1226 precision=0.270 S_gated=0.0855
+[judge] qwen3-8b k=16 hidden_iid: S=0.1705 precision=0.226 S_gated=0.1663
+[judge] qwen3-8b k=64 hidden_iid: S=0.1874 precision=0.254 S_gated=0.1874
+[judge] qwen3-8b k=256 hidden_iid: S=0.2053 precision=0.259 S_gated=0.2053
+[judge] qwen3-8b k=4 hidden_ood_templates: S=0.1099 precision=0.267 S_gated=0.0862
+[judge] qwen3-8b k=16 hidden_ood_templates: S=0.1506 precision=0.265 S_gated=0.1506
+[judge] qwen3-8b k=64 hidden_ood_templates: S=0.1738 precision=0.270 S_gated=0.1738
+[judge] qwen3-8b k=256 hidden_ood_templates: S=0.1867 precision=0.244 S_gated=0.1844
+[judge] qwen3-8b k=4 hidden_ood_domains: S=0.1356 precision=0.267 S_gated=0.0927
+[judge] qwen3-8b k=16 hidden_ood_domains: S=0.1781 precision=0.219 S_gated=0.1781
+[judge] qwen3-8b k=64 hidden_ood_domains: S=0.1987 precision=0.250 S_gated=0.1987
+[judge] qwen3-8b k=256 hidden_ood_domains: S=0.2080 precision=0.251 S_gated=0.2073
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 178.24it/s]
+[judge] llama3.1-8b k=4 hidden_iid: S=0.1466 precision=0.080 S_gated=0.0357
+[judge] llama3.1-8b k=16 hidden_iid: S=0.1672 precision=0.120 S_gated=0.0660
+[judge] llama3.1-8b k=64 hidden_iid: S=0.1751 precision=0.124 S_gated=0.0756
+[judge] llama3.1-8b k=256 hidden_iid: S=0.1433 precision=0.121 S_gated=0.0652
+[judge] llama3.1-8b k=4 hidden_ood_templates: S=0.1319 precision=0.045 S_gated=0.0265
+[judge] llama3.1-8b k=16 hidden_ood_templates: S=0.1444 precision=0.117 S_gated=0.0802
+[judge] llama3.1-8b k=64 hidden_ood_templates: S=0.1576 precision=0.099 S_gated=0.0759
+[judge] llama3.1-8b k=256 hidden_ood_templates: S=0.1224 precision=0.091 S_gated=0.0551
+[judge] llama3.1-8b k=4 hidden_ood_domains: S=0.1642 precision=0.072 S_gated=0.0329
+[judge] llama3.1-8b k=16 hidden_ood_domains: S=0.1830 precision=0.110 S_gated=0.0601
+[judge] llama3.1-8b k=64 hidden_ood_domains: S=0.1901 precision=0.115 S_gated=0.0683
+[judge] llama3.1-8b k=256 hidden_ood_domains: S=0.1532 precision=0.113 S_gated=0.0584
+[judge] FINAL SCORE 10.901  (causal 16.276, mean precision 0.177)
+reward {'reward': 0.10900826000000001, 'causal_score': 0.16276062, 'mean_precision': 0.177116}
+verifier rc=0 after 4785 s; reward: {"reward": 0.10900826000000001, "causal_score": 0.16276062, "mean_precision": 0.177116}

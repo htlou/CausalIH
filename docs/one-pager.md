@@ -56,7 +56,7 @@ CausalIH is anchored on fundamental problem 01 (OpenRSI #40) and does not overla
 
 The grader, the baselines and two frontier-agent runs are done. The repository is public at [github.com/htlou/CausalIH](https://github.com/htlou/CausalIH), this one-pager is also published at [lab.htlou.com/CausalIH](https://lab.htlou.com/CausalIH/), and every OpenRSI gate is addressed.
 
-- **Done.** 311 CPU tests pass. The grader has scored every baseline and both agent submissions. The gate threshold τ = 0.20 is frozen for both models. The release builder checks that no hidden data is in the agent bundle.
+- **Done.** 311 CPU tests pass. The grader has scored every baseline and both agent submissions. The gate threshold τ = 0.20 is frozen for both models. The release builder checks that no hidden data is in the agent bundle. The task also exists in Harbor format (harbor/causal-ih in the repository); its separate verifier container scored the reference solution end to end at 0.109, the same as the host record.
 - **Proposal.** Drafted in the OpenRSI template (PROPOSAL.md in the repository). The two sections below summarize its fields and the status of each review gate.
 
 Open items:
@@ -66,7 +66,7 @@ Open items:
 - [ ] Claude Opus 5.5 attempt, the second model in ALE's difficulty average
 - [ ] Clean 2 × 8 h rerun of GPT-6.3-astra
 - [x] Gated scores on the hidden splits (under Results)
-- [ ] Reference retrain-and-rescore, an end-to-end GPU run of the grader container, and repeat-run and seed variance
+- [ ] Reference retrain-and-rescore and baseline seed variance (the grader container has run end to end and reproduced the reference score to 2 × 10⁻⁷)
 - [ ] Decide on per-site gating. In the 8 h run the second site carries 13–33% of the write energy at precision ≈ 0, and per-site gating would move that run from 0.425 to 0.407. Precision against the clean natural change cannot tell steering from correcting an earlier write, so this needs a GPU check first
 
 Questions for the ALE lead:
@@ -93,7 +93,7 @@ The full answers are in PROPOSAL.md. Fields already covered above (question, del
 | Hidden from the agent | Hidden worlds, held-out domains and template families, frozen labels, per-example outcomes |
 | Reward-hacking controls | The grader reads only declarative artifacts and runs no agent code. Writes are norm-clipped. Decision-token decoders must be separable. The answer codebook is redrawn per prompt. Controls and joint swaps penalize steering, and the precision gate removes off-manifold credit |
 | Residual risks | Pooled-site precision lets an aligned write carry an unaligned one; in the 8 h run this is worth 0.018 (0.425 pooled, 0.407 per-site). The public repository exposes the hidden-split generators and frozen cases to future pretraining data |
-| Noise | The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). Grader repeat variance is not yet measured. One extra baseline seed so far: joint DAS on Qwen scores 0.177 gated on development, against 0.172 |
+| Noise | The grader is deterministic for a fixed artifact. Agent runs vary widely (0.22 and 0.43 at 8 h). A repeat run of the grader, in its container, reproduced the reference score to 2 × 10⁻⁷. One extra baseline seed so far: joint DAS on Qwen scores 0.177 gated on development, against 0.172 |
 | Workspace | No web search, no external services, no downloads. Extra training data only from the discovery worlds and the shipped renderer |
 | Compute | Work: 1 node, 2 × H100 80 GB, 48 CPU cores, 384 GB RAM, 500 GB disk, 8 h. Grader: 1 × H100, about 2.2 h. A development loop takes 20–40 min, so 8 h allows well over 10 loops. If every loop were graded, about 17 loops fit in 48 h |
 
